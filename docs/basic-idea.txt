@@ -1,0 +1,28 @@
+Working Name: Nexus-CRM (The Agentic Sales Hub)
+
+Target User (The "Solo Specialist"):
+A Solo Specialist is a freelance consultant, creative, or technical expert who works
+for themselves. They usually handle 5–10 clients at once and are constantly looking
+for new ones, but they don't have a team to help manage the sales work.
+
+The Problem:
+Solo experts spend too much time and energy on writing cold emails and following up
+with people. Their notes and plans are scattered across different tools, so they
+often forget to follow up and feel stressed about where their next paycheck is
+coming from.
+
+Hypothesized Solution:
+A simple tool that acts like a virtual teammate. It researches potential clients,
+drafts emails, and turns messy meeting notes into a clear to-do list.
+
+Why Now:
+Modern AI makes it possible to automate these high-friction tasks in a way that
+feels personal and non-robotic.
+
+Unfair Advantage:
+Unlike traditional CRMs that are just digital filing cabinets, Nexus-CRM uses
+"Agentic Workflows". The system actively suggests the next email and creates the
+next task for a solo operator.
+
+Primary Tech Stack:
+Next.js, Supabase, Vercel, Vercel AI SDK
