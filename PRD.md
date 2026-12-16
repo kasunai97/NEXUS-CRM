@@ -7,7 +7,7 @@
 | **Date** | 2026-12-16 |
 | **Owner** | Product owner / solo developer (same person, see A1) |
 | **Inputs** | `docs/basic-idea.txt`, `docs/research/claude-research.md`, `docs/research/gemini-research.md`, PM Q&A (24 answers), PM review decisions (v1.3), `FEATURES.md` (feature list, effort estimates, release plan) |
-| **Planned stack** | Next.js (App Router), Supabase (Postgres, Auth, RLS), Vercel, Vercel AI SDK 7.x, Node 24 LTS |
+| **Planned stack** | Next.js (App Router), Supabase (Postgres, Auth, RLS), Vercel, Vercel AI SDK 7.x, shadcn/ui + Tailwind, Node 24 LTS, TypeScript 6.0.x; Vitest and Playwright tests; GitHub Actions CI. Library-level choices: `CLAUDE.md` §3 |
 
 ### Changes in v1.7
 - **Release plan (new 3.5):** v1 now ships in three releases. Effort is estimated in `FEATURES.md` at about 10 hours a week of developer time, with 15% contingency:
@@ -32,6 +32,7 @@
 - **Updated:** team (10.1), critical path (10.2), budget (10.4), testing (11.1), environments (11.2), operations (11.3), release gates (11.4), assumptions (12.1), decisions (12.2), open questions (12.3) and risks (12.4).
 - **Budget:** the total cap stays at ≤ $1,000 through the v1.0 beta launch, and the budget is re-checked at checkpoint 2 with real spend data (10.4).
 - **Runtime:** the planned stack now uses Node 24 LTS instead of Node 22, because Node 22 leaves LTS support in April 2027, before v0.1 ships.
+- **Stack gaps filled (leaf-level only, no architecture change):** the planned stack, 7.1 and 7.4 now name the tooling the requirements already implied: shadcn/ui runtime packages and sonner toasts, `@ai-sdk/react` streaming hooks, Vitest coverage and component tests, lefthook and commitlint, GitHub Actions CI (new dependency in 7.4), and, for v1.0, ZIP/CSV export libraries, SMTP mail from the app and Vercel Speed Insights. TypeScript is pinned to 6.0.x until typescript-eslint supports 7.x (re-checked at checkpoint 2). OQ-14 now defaults to CAPTCHA on anonymous demo sign-in.
 
 ### Changes in v1.6
 - FR-A6 (custom email provider for magic links) approved as Must, using a provider whose free tier covers beta volume (for example Resend).
@@ -417,7 +418,8 @@ Priorities: **M** = Must (the release it belongs to cannot ship without it), **S
 - **Deployments:** the v0.1 demo and the v1.0 beta are separate Vercel deployments and Supabase projects (FR-V7). The demo uses Supabase anonymous sign-ins and Vercel Cron (keep-alive and cleanup).
 - **AI:** Vercel AI SDK 7.x with structured output (Zod schemas) for parse, brief and meeting notes, and streamed text for drafts. No tools are given to the model in v1.
 - **Long calls:** each generation is one streamed server request with `maxDuration` 300 s (Vercel Fluid compute default). **The 300 s limit depends on the Vercel plan:** research reports 300 s as the Hobby cap and the Pro default (Pro can raise it to 800 s), but the plan's maximum function duration must be verified in the infrastructure RFC (OQ-14) for both the free build-phase plan and the paid plan. The longest target (research brief, 60 s p90) leaves wide headroom either way. Durable workflows (Vercel Workflows, Inngest) are **not needed in v1**, because there are no multi-step or delayed jobs. Revisit when follow-up scheduling or web research arrives.
-- **UI kit:** shadcn/ui and Tailwind to avoid custom design-system work.
+- **UI kit:** shadcn/ui and Tailwind to avoid custom design-system work, with sonner for toasts.
+- **Tooling:** TypeScript (pinned to 6.0.x for lint compatibility), Vitest and Playwright for tests, GitHub Actions for CI, and git hooks that enforce Conventional Commits. Leaf-level libraries, their versions and their release (v0.1 or v1.0) are listed in `CLAUDE.md` §3; none of them changes this architecture.
 - **Region:** Supabase project and Vercel functions in the same EU region (for example Frankfurt); the specific region is recorded in the data RFC (OQ-4).
 
 ### 7.2 Data model (initial; all tables carry `user_id` with RLS `user_id = auth.uid()`)
@@ -458,12 +460,13 @@ Prospect email addresses are **never** sent to the model. This table is the seed
 | Dependency | Use | Risk / note |
 |---|---|---|
 | Supabase | DB, Auth (including anonymous sign-ins for the demo), RLS, daily backups | Free tier for the v0.1 demo and staging (synthetic data only; free projects pause when idle, so the demo has a daily keep-alive; no daily backups). Beta production on Pro from the end of phase B5 (≈ week 84, before alpha) |
-| Vercel | Hosting, functions, cron | Hobby for development and the v0.1 demo (non-commercial, no real users); Pro for beta production from ≈ week 84, because Hobby is for non-commercial use. Max function duration per plan verified in the infrastructure RFC |
+| Vercel | Hosting, functions, cron | Hobby for development and the v0.1 demo (non-commercial, no real users); Pro for beta production from ≈ week 84, because Hobby is for non-commercial use. Max function duration per plan verified in the infrastructure RFC. Speed Insights measures the Performance NFR (8.1) from v1.0 |
 | LLM provider(s) via AI SDK | Generation | Chosen in OQ-3; terms must exclude training on API data; need a DPA. Separate provider projects or API keys for development ($15/month) and the demo ($10/month), each with a hard spend limit. The provider must support per-project limits (OQ-3); otherwise a single $20/month limit applies (FR-V6) |
 | Email provider (Resend or similar, free tier) | Magic-link and feedback email via SMTP, from v1.0 (the demo uses anonymous sign-in) | Requires DNS (SPF, DKIM) on a sending domain; confirm in the infrastructure RFC (OQ-14) that the free-tier sending limit covers beta volume |
 | Google Cloud OAuth client | Google sign-in | Basic scopes need no security assessment; publish the consent screen (test mode caps users and lists them manually) |
 | Error monitoring (for example Sentry) | Exceptions | Must scrub request bodies; listed as a subprocessor |
 | Domain | App and email | Buy in phase A0 (weeks 1–2); subject to trademark check before paid launch |
+| GitHub | Source hosting and CI (GitHub Actions) | Never handles user or prospect data, so not a subprocessor. CI runs lint, typecheck, tests, pgTAP and the dependency audit on every PR |
 
 All prices quoted in research are secondary; re-verify before committing.
 
@@ -739,7 +742,7 @@ After each checkpoint, re-plan: remaining hours × (actual ÷ estimate) ÷ actua
 | OQ-11 | Trademark check and domain for "Nexus CRM" | Before paid launch (domain in phase A0) | Branding and legal risk |
 | OQ-12 | **New:** Is Maya's main device a laptop? If many beta users work on phones, mobile paste flows need more design time | Interviews, weeks 2–6 | Scope of FR-U4 |
 | OQ-13 | **New:** What is the reset time zone for the cap (UTC vs user local)? Default UTC | Developer, before the cap is built (phase A4) | UX clarity |
-| OQ-14 | **New (v1.5):** Infrastructure RFC: confirm the maximum function duration on Vercel Hobby (build phase and demo) and Pro (beta production, from ≈ week 84), current Vercel and Supabase plan limits and prices, and Supabase free-tier limits (project pausing, backups). **v1.7:** also Supabase anonymous sign-in limits and abuse protection (CAPTCHA, rate limits), built-in email limits for the owner's magic link, and Vercel Cron on Hobby | Developer, phase A0 (weeks 1–2) | Validates the 300 s long-running-jobs decision, the demo design and the budget |
+| OQ-14 | **New (v1.5):** Infrastructure RFC: confirm the maximum function duration on Vercel Hobby (build phase and demo) and Pro (beta production, from ≈ week 84), current Vercel and Supabase plan limits and prices, and Supabase free-tier limits (project pausing, backups). **v1.7:** also Supabase anonymous sign-in limits and abuse protection (CAPTCHA, rate limits; **default answer: CAPTCHA on anonymous demo sign-in**, unless the RFC shows another way to protect the $10/month demo budget from bots; a CAPTCHA provider is then listed in 7.4), built-in email limits for the owner's magic link, and Vercel Cron on Hobby | Developer, phase A0 (weeks 1–2) | Validates the 300 s long-running-jobs decision, the demo design and the budget |
 
 ### 12.4 Key risks
 | Risk | Likelihood / impact | Mitigation |

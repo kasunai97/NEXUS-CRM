@@ -33,22 +33,29 @@ A sales copilot for one-person businesses (freelance marketers first). The user 
 
 ## 3. Stack
 
-Versions below are **minimum majors**. At setup (phase A2), install the latest stable of each, pin exact versions in the lockfile, and record them in `docs/rfcs/infrastructure.md`. Don't upgrade majors as a side effect of other work.
+Versions below are **minimum majors**. At setup (phase A2), install the latest stable of each (except where a pin is noted), pin exact versions in the lockfile, and record them in `docs/rfcs/infrastructure.md`. Don't upgrade majors as a side effect of other work. Rows marked **v1.0** are not installed in v0.1; add them when their feature is built.
 
 | Area | Choice |
 |---|---|
 | Runtime / package manager | **Node 24 LTS**, **pnpm** (committed lockfile, `engines` field set) |
-| Language | TypeScript, `strict` + `noUncheckedIndexedAccess` |
-| Framework | Next.js 16+ App Router (no Pages Router), React 19 |
-| UI | Tailwind CSS 4, shadcn/ui (Radix), lucide-react |
+| Language | TypeScript **6.0.x, pinned**: typescript-eslint and `eslint-config-next` accept only `<6.1`. Re-check their 7.x support at checkpoint 2. `strict` + `noUncheckedIndexedAccess` |
+| Framework | Next.js 16+ App Router (no Pages Router), React 19, `server-only` |
+| UI | Tailwind CSS 4 (`@tailwindcss/postcss`), shadcn/ui and its runtime deps (`radix-ui`, `clsx`, `tailwind-merge`, `class-variance-authority`, `tw-animate-css`), lucide-react, `sonner` (toasts) |
 | Data / auth | Supabase: `@supabase/supabase-js` 2.x, `@supabase/ssr`, Supabase CLI |
-| AI | Vercel AI SDK 7.x, provider-agnostic (provider decided in OQ-3) |
+| AI | Vercel AI SDK 7.x (`ai`; `@ai-sdk/react` 4.x for streaming hooks); provider adapter (`@ai-sdk/<provider>` or AI Gateway) decided in OQ-3 |
 | Validation / forms | Zod 4 (one schema for forms, actions and AI output); react-hook-form + zod resolver |
 | Dates | date-fns; store and compute in UTC |
-| Tests | Vitest + AI SDK mock model; pgTAP via `supabase test db`; Playwright + axe (v1.0) |
-| Lint / format | ESLint (Next config, typescript-eslint strict), Prettier + Tailwind plugin |
+| Tests | Vitest 5 + `@vitest/coverage-v8`, `vite`, `@vitejs/plugin-react`, `vite-tsconfig-paths`, jsdom, `@testing-library/react` + `/dom` (alias `server-only` to an empty module); AI SDK mock model; pgTAP via `supabase test db`; Playwright + `@axe-core/playwright` (v1.0) |
+| Lint / format | ESLint (Next config, typescript-eslint strict), `eslint-config-prettier`, Prettier + Tailwind plugin |
+| Git hooks / commits | lefthook (pre-commit: format, lint, typecheck; commit-msg: `@commitlint/cli` + `@commitlint/config-conventional`) |
+| CI | GitHub Actions: `actions/checkout` v7, `actions/setup-node` v7, `pnpm/action-setup` v6, `supabase/setup-cli` v3 |
+| Scripts | `tsx` for `scripts/` (Node's type stripping doesn't resolve `@/` aliases) |
 | Error monitoring | Sentry (`@sentry/nextjs`), v1.0 |
+| Export / operator email | **v1.0:** `fflate` (streaming ZIP), `csv-stringify` (CSV), `nodemailer` over the Resend SMTP credentials |
+| Performance | **v1.0:** `@vercel/speed-insights` (PRD 8.1) |
 | Hosting | Vercel + Supabase, same EU region (OQ-4) |
+
+shadcn's generated `components/ui/sonner.tsx` imports `next-themes`: remove that import and don't add the package (no theming in the PRD).
 
 New dependencies need a one-line justification in your reply. **Not allowed:** global state libraries (Redux, Zustand), third-party analytics, an ORM over Supabase, CSS-in-JS, another UI kit, durable workflow engines.
 
