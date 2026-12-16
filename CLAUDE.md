@@ -33,7 +33,7 @@ A sales copilot for one-person businesses (freelance marketers first). The user 
 
 ## 3. Stack
 
-Versions below are **minimum majors**. At setup (phase A2), install the latest stable of each (except where a pin is noted), pin exact versions in the lockfile, and record them in `docs/rfcs/infrastructure.md`. Don't upgrade majors as a side effect of other work. Rows marked **v1.0** are not installed in v0.1; add them when their feature is built.
+Versions below are **minimum majors**. At setup (phase A2), install the latest stable of each (except where a pin is noted), pin exact versions in the lockfile, and record them in `docs/rfcs/RFC-003-infrastructure-limits-keys-and-demo-protection.md`. Don't upgrade majors as a side effect of other work. Rows marked **v1.0** are not installed in v0.1; add them when their feature is built.
 
 | Area | Choice |
 |---|---|
@@ -96,6 +96,7 @@ docs/               rfcs/, runbooks/, metrics/, data-flow.md, default-tone.md
 - Each action: validate with Zod → get the user from `auth.getUser()` (never a client-sent `user_id`) → act → return `Result<T> = { ok: true; data } | { ok: false; error: { code: ErrorCode; message } }`. Only unexpected bugs throw.
 - `ErrorCode` is a closed union in `lib/result.ts`.
 - Multi-row writes (save + stage change + activity) run in one Postgres function, so failures never leave partial state.
+  - Approved exception: the demo seed (RFC-026) is app code with deterministic IDs and an idempotent reset, not a Postgres function, so it never exists in the beta database. Don't convert it to a function.
 
 **Database**
 - Schema changes only through migrations; never in the dashboard; never edit an applied migration.

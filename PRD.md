@@ -429,11 +429,12 @@ Priorities: **M** = Must (the release it belongs to cannot ship without it), **S
 | `beta_allowlist` | `email` (PK), `invited_at`, `note` (operator-only; no client access) |
 | `tone_profiles` | `user_id` (PK), service focus, target customer, tone guidance, `banned_phrases text[]`, style prefs, `sample_emails text[]` (S) |
 | `prospects` | `id`, `user_id`, name, company, role, email, website, linkedin_url, company_details, `profile_paste`, notes, `stage` (enum), `stage_changed_at`, `last_activity_at`, timestamps |
-| `artifacts` | `id`, `user_id`, `prospect_id`, `type` (brief, first_touch, follow_up, meeting_summary), `content jsonb`, `source_generation_id`, `was_edited bool`, timestamps |
+| `artifacts` | `id`, `user_id`, `prospect_id`, `type` (brief, first_touch, follow_up, meeting_summary), `content jsonb`, `source_generation_id`, `was_edited bool`, timestamps. In a brief's `content`, each fact carries `kind` (profile, signal); `signal` marks user-supplied news, funding, hiring or posts, labelled "From your notes" (FR-R3) |
 | `activities` | `id`, `user_id`, `prospect_id`, `type` (reply, note, sent, meeting_notes, stage_change), `body`, `meta jsonb`, `occurred_at` |
 | `action_items` | `id`, `user_id`, `prospect_id`, `source_activity_id`, description, `owner` (user, prospect, unclear), `due_date`, `status` (open, done), timestamps |
 | `fact_flags` | `id`, `user_id`, `artifact_id`, `fact_text`, `reason`, `created_at` |
 | `generations` | `id`, `user_id`, `prospect_id`, `type`, `model`, tokens in/out, `cost_usd`, `latency_ms`, `outcome` (ok, error, timeout, cap_blocked), `error_code`, `created_at`. **No prompt or output text** |
+| `generation_cap_locks` | `user_id`, `usage_day` (PK together). One lock row per user and cap day, locked `FOR UPDATE` so the daily-cap check and reservation are atomic (FR-C4). Written only by the generation lifecycle function; no content |
 | `events` | `id`, `user_id`, `name`, `props jsonb`, `created_at` |
 | `feedback` | `id`, `user_id`, `route`, `body`, `created_at` |
 
@@ -443,9 +444,9 @@ All foreign keys to `prospects` use `ON DELETE CASCADE`; all user tables cascade
 | Generation | Model tier | Input sent to the model | Output | Latency target (p90) |
 |---|---|---|---|---|
 | Parse profile | Small/cheap | Pasted text only | Structured fields | 10 s |
-| Research brief | Strong | Prospect fields, `profile_paste`, company details, prospect notes, tone profile service focus and target customer | `{facts[{text, source_quote}], inferences[{text, basis}], fit_rationale, angles[]}` | 60 s, first content ≤ 5 s |
+| Research brief | Strong | Prospect fields, `profile_paste`, company details, prospect notes, tone profile service focus and target customer | `{facts[{text, source_quote, kind}], inferences[{text, basis}], fit_rationale, angles[]}` | 60 s, first content ≤ 5 s |
 | First-touch draft | Strong | Saved brief, prospect name/company/role, tone profile | Subject + body | 15 s |
-| Follow-up draft | Strong | Saved brief, last saved draft, last 10 activities, tone profile | Subject + body | 15 s |
+| Follow-up draft | Strong | Saved brief, last saved draft, last 10 activities, tone profile, prospect stage and name/company/role (never email) | Subject + body | 15 s |
 | Meeting notes (v1.1) | Strong | Notes paste, prospect name/company/stage, saved brief summary | `{summary, follow_up, action_items[], risks[]}` | 30 s |
 
 Prospect email addresses are **never** sent to the model. This table is the seed of the data-flow document (NFR "Third-party data").
