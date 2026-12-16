@@ -12,7 +12,7 @@ A sales copilot for one-person businesses (freelance marketers first). The user 
 
 - **Build only features tagged for the current release (section 0).** Never build v1.0 or v1.1 features early, and never add stubs, placeholders, empty routes, unused tables or "coming soon" UI for them. Should features only when the owner asks.
 - **No TODOs means:** a feature marked done has no placeholder code, stub functions, fake data or `TODO`/`FIXME` comments. It does **not** mean building future-release features to avoid a gap.
-- **Never commit, push or open PRs. The owner commits.** When proposing a commit message, use Conventional Commits with feature IDs: `feat(brief): add grounding check (F30)`.
+- **Commit only on feature branches, never on `main`.** Use Conventional Commits with feature IDs: `feat(brief): add grounding check (F30)`. Never push, merge, open PRs or rewrite history (no amend, rebase, reset or force-push); the owner reviews and merges to `main`. When a skill offers to merge or push (e.g. finishing-a-development-branch), offer only "keep the branch".
 - **Windows development.** Every command you give or put in docs must work in PowerShell, or be a cross-platform `package.json` script. No bash-only syntax (`&&` chains in PS 5.1, `rm -rf`, `export VAR=`, inline `VAR=x cmd`) in scripts. Use Node scripts or cross-platform tools (`rimraf`, `cross-env`) where needed.
 - **Never edit `PRD.md` or `FEATURES.md` unless asked.** If they look wrong or contradict each other, report it with both references and a proposed fix.
 - Never claim something works without running it. Report failing tests and skipped steps plainly.
@@ -56,6 +56,8 @@ Versions below are **minimum majors**. At setup (phase A2), install the latest s
 | Hosting | Vercel + Supabase, same EU region (OQ-4) |
 
 shadcn's generated `components/ui/sonner.tsx` imports `next-themes`: remove that import and don't add the package (no theming in the PRD).
+
+**Tailwind 4:** CSS-first config via `@theme` in `globals.css` and `@tailwindcss/postcss`; no `tailwind.config.js`; no Tailwind 3 syntax.
 
 New dependencies need a one-line justification in your reply. **Not allowed:** global state libraries (Redux, Zustand), third-party analytics, an ORM over Supabase, CSS-in-JS, another UI kit, durable workflow engines.
 
