@@ -7,7 +7,7 @@
 | **Date** | 2026-12-16 |
 | **Owner** | Product owner / solo developer (same person, see A1) |
 | **Inputs** | `docs/basic-idea.txt`, `docs/research/claude-research.md`, `docs/research/gemini-research.md`, PM Q&A (24 answers), PM review decisions (v1.3), `FEATURES.md` (feature list, effort estimates, release plan) |
-| **Planned stack** | Next.js (App Router), Supabase (Postgres, Auth, RLS), Vercel, Vercel AI SDK 7.x, Node 22 |
+| **Planned stack** | Next.js (App Router), Supabase (Postgres, Auth, RLS), Vercel, Vercel AI SDK 7.x, Node 24 LTS |
 
 ### Changes in v1.7
 - **Release plan (new 3.5):** v1 now ships in three releases. Effort is estimated in `FEATURES.md` at about 10 hours a week of developer time, with 15% contingency:
@@ -31,6 +31,7 @@
 - **Requirement clarifications:** FR-P5, FR-R6, FR-D4, FR-M4, FR-L5, FR-L6.
 - **Updated:** team (10.1), critical path (10.2), budget (10.4), testing (11.1), environments (11.2), operations (11.3), release gates (11.4), assumptions (12.1), decisions (12.2), open questions (12.3) and risks (12.4).
 - **Budget:** the total cap stays at ≤ $1,000 through the v1.0 beta launch, and the budget is re-checked at checkpoint 2 with real spend data (10.4).
+- **Runtime:** the planned stack now uses Node 24 LTS instead of Node 22, because Node 22 leaves LTS support in April 2027, before v0.1 ships.
 
 ### Changes in v1.6
 - FR-A6 (custom email provider for magic links) approved as Must, using a provider whose free tier covers beta volume (for example Resend).
