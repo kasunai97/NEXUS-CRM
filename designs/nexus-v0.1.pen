@@ -11314,7 +11314,17 @@
                   "strokeDash": [],
                   "descendants": {
                     "GG4cM": {
-                      "stroke": "$--border"
+                      "stroke": "$--border",
+                      "fill": "$--background"
+                    },
+                    "GG4cM/jBUbr": {
+                      "enabled": true,
+                      "icon": "check",
+                      "fill": "$--foreground"
+                    },
+                    "GG4cM/T1Nu9": {
+                      "content": "Saved",
+                      "fill": "$--foreground"
                     },
                     "khxjv": {
                       "content": "Saved 3 days ago"
@@ -11360,6 +11370,2113 @@
                       "textGrowth": "fixed-width"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vrIcR",
+              "name": "Generation and Copy Row",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YXgl5",
+                  "name": "#7 Spec",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ogC9Z",
+                      "name": "#7 Generation button/Idle",
+                      "reusable": true,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "BqkrO",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Generate Button",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "sparkles"
+                            },
+                            "qt3YF": {
+                              "content": "Generate research brief"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "Pbu5z",
+                          "name": "Remaining Counter",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "12 generations left today"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "pl7iQ",
+                      "name": "Spec Caption",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "#7 Generation button/Idle · label slot · counter tabular-nums"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CFzzp",
+                  "name": "#10 Spec",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pme1c",
+                      "name": "#10 Copy button/Default",
+                      "reusable": true,
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "MeRq7",
+                          "type": "ref",
+                          "ref": "LrJ64",
+                          "name": "Copy subject Button",
+                          "descendants": {
+                            "UYdHH": {
+                              "icon": "copy"
+                            },
+                            "K3MKe": {
+                              "content": "Copy subject"
+                            }
+                          }
+                        },
+                        {
+                          "id": "rriMl",
+                          "type": "ref",
+                          "ref": "LrJ64",
+                          "name": "Copy body Button",
+                          "descendants": {
+                            "UYdHH": {
+                              "icon": "copy"
+                            },
+                            "K3MKe": {
+                              "content": "Copy body"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "D8659S",
+                      "name": "Spec Caption",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "#10 Copy button/Default · copying an unsaved suggestion is allowed"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iBOcz",
+              "name": "Focus on tint check",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "V8H2tX",
+                  "name": "Tint Sample",
+                  "width": "fill_container",
+                  "stroke": "$--suggested",
+                  "strokeWidth": 1.5,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    6,
+                    4
+                  ],
+                  "fill": "$--suggested-surface",
+                  "cornerRadius": "$--radius-lg",
+                  "gap": 24,
+                  "padding": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "A1KubS",
+                      "name": "Focus Ring",
+                      "stroke": "$--ring",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "outer",
+                      "cornerRadius": 8,
+                      "padding": 2,
+                      "children": [
+                        {
+                          "id": "z4g00",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Save Focused",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "check"
+                            },
+                            "qt3YF": {
+                              "content": "Save"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SbZ6W",
+                      "name": "Focus Ring",
+                      "stroke": "$--ring",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "outer",
+                      "cornerRadius": 8,
+                      "padding": 2,
+                      "children": [
+                        {
+                          "id": "gCcv7",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Discard Focused",
+                          "descendants": {
+                            "okjDT": {
+                              "icon": "x"
+                            },
+                            "lNK27": {
+                              "content": "Discard"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "F8OJB",
+                      "name": "Focus Ring",
+                      "stroke": "$--ring",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "outer",
+                      "cornerRadius": 8,
+                      "padding": 2,
+                      "children": [
+                        {
+                          "id": "uV7De",
+                          "type": "ref",
+                          "ref": "LrJ64",
+                          "name": "Regenerate Focused",
+                          "descendants": {
+                            "UYdHH": {
+                              "icon": "refresh-cw"
+                            },
+                            "K3MKe": {
+                              "content": "Regenerate"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "riJ7m",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "Review Focus 3 · --ring #0F766E on --suggested-surface #EEF2FF = 4.9:1 (needs ≥ 3:1). The 2 px offset sits on the tint, not on the dashed --suggested border, so the ring never merges with it.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cdefo",
+          "x": 0,
+          "y": 11291,
+          "name": "Components/#6 #7 #10 States",
+          "width": 1280,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "bOKs1",
+              "name": "S5 Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "#6 / #7 / #10 state variations"
+            },
+            {
+              "type": "frame",
+              "id": "wp86y",
+              "name": "#6 Streaming Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "K6xnum",
+                  "type": "ref",
+                  "ref": "dsAKG",
+                  "name": "Panel — streaming",
+                  "descendants": {
+                    "khxjv": {
+                      "content": "Generating…"
+                    },
+                    "Pssmd": {
+                      "content": "Hi Lena, six cafés already serve your bread, so the spring rye and spelt range has a ready audience. I help owner-run bakeries plan short email ▍"
+                    },
+                    "OcJ0t": {
+                      "opacity": 0.5
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "XNtdC",
+                  "name": "#6 Streaming Notes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sYYHt",
+                      "name": "Row Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "#6 Streaming"
+                    },
+                    {
+                      "type": "text",
+                      "id": "i7RWNi",
+                      "name": "Row Body",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Status \"Generating…\". Text streams into the body with a caret; Save, Discard and Regenerate are disabled until the stream completes and validates. The body is a polite live region (aria-live=\"polite\", aria-busy=\"true\" while streaming). Partial output is never savable.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "L5CNb",
+              "name": "#6 Editing Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "FvT4F",
+                  "type": "ref",
+                  "ref": "dsAKG",
+                  "name": "Panel — editing",
+                  "descendants": {
+                    "t3hYMY": {
+                      "type": "frame",
+                      "id": "YGWPR",
+                      "name": "Content Slot",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "HGauo",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Subject Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Subject"
+                            },
+                            "IN2EB": {
+                              "content": "Rye and spelt launch for your café customers"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "vFs0T",
+                          "type": "ref",
+                          "ref": "smvjs",
+                          "name": "Body Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NjOmV": {
+                              "content": "Body"
+                            },
+                            "m237A": {
+                              "height": 120,
+                              "stroke": "$--ring",
+                              "strokeWidth": 2
+                            },
+                            "DQvmh": {
+                              "content": "Hi Lena, six cafés already serve your bread, so the spring rye and spelt range has a ready audience. I help owner-run bakeries plan short email and Instagram campaigns around launches like this, so the work doesn't land on the 5 a.m. shift. Would a 20-minute call next week be useful to sketch a launch plan for your wholesale customers? Best, Sam"
+                            },
+                            "wqZQA": {
+                              "content": ""
+                            },
+                            "s799Y": {
+                              "type": "frame",
+                              "id": "WHY0a",
+                              "name": "Counter Slot",
+                              "layout": "vertical",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "id": "Moy3e",
+                                  "type": "ref",
+                                  "ref": "KaCcc",
+                                  "name": "Counter",
+                                  "descendants": {
+                                    "xEwQo": {
+                                      "content": "62 words"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "HL56o",
+                  "name": "#6 Editing Notes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v3cGA7",
+                      "name": "Row Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "#6 Editing"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MAaO8",
+                      "name": "Row Body",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Edit turns the plain text into fields (Subject input, Body textarea with a live word count in the #5 counter style). Still Suggested and still unsaved: border, tint and badge stay; status stays \"Suggested: not saved yet\".",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ksxfh",
+              "name": "#6 Saving Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "GiY1e",
+                  "type": "ref",
+                  "ref": "dsAKG",
+                  "name": "Panel — saving",
+                  "descendants": {
+                    "npidS": {
+                      "opacity": 0.5
+                    },
+                    "npidS/zjkJi": {
+                      "icon": "loader-circle"
+                    },
+                    "npidS/qt3YF": {
+                      "content": "Saving…"
+                    },
+                    "TfEka": {
+                      "opacity": 0.5
+                    },
+                    "FLG9J": {
+                      "opacity": 0.5
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "Nkyr1",
+                  "name": "#6 Saving Notes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "y51xHq",
+                      "name": "Row Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "#6 Saving"
+                    },
+                    {
+                      "type": "text",
+                      "id": "en304",
+                      "name": "Row Body",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Save is busy (Spinner + \"Saving…\", disabled, aria-busy); Discard and Regenerate are disabled until the save returns. On error the edits stay and #8 Save error offers Retry save.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tr0HW",
+              "name": "#7 States Row",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Y9nTR",
+                  "name": "#7 Busy Cell",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "C4foYv",
+                      "type": "ref",
+                      "ref": "ogC9Z",
+                      "name": "#7 — busy",
+                      "descendants": {
+                        "BqkrO": {
+                          "opacity": 0.5
+                        },
+                        "BqkrO/zjkJi": {
+                          "icon": "loader-circle"
+                        },
+                        "BqkrO/qt3YF": {
+                          "content": "Generating…"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "y8dISl",
+                      "name": "Cell Caption",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "#7 Busy: disabled + aria-busy; the counter updates after the call settles"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MEH2n",
+                  "name": "#7 Disabled Cell",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "c41hUy",
+                      "type": "ref",
+                      "ref": "aY6hi",
+                      "name": "Cap Tooltip",
+                      "descendants": {
+                        "WRpK9": {
+                          "content": "Daily limit reached; resets at 00:00 UTC."
+                        }
+                      }
+                    },
+                    {
+                      "id": "ymSkU",
+                      "type": "ref",
+                      "ref": "ogC9Z",
+                      "name": "#7 — disabled at cap",
+                      "descendants": {
+                        "BqkrO": {
+                          "opacity": 0.5
+                        },
+                        "Pbu5z": {
+                          "content": "0 generations left today"
+                        }
+                      }
+                    },
+                    {
+                      "id": "O7YL0",
+                      "type": "ref",
+                      "ref": "oxP6K",
+                      "name": "#8 Notice/Cap reached",
+                      "width": 560
+                    },
+                    {
+                      "type": "text",
+                      "id": "qjQ4h",
+                      "name": "Cell Caption",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "Review Focus 5 · Disabled at the cap: aria-disabled (stays focusable, so the tooltip is reachable by keyboard), aria-describedby points to the #8 Notice/Cap reached instance below it. Counter \"0 generations left today\".",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f1gFZ",
+              "name": "#10 States Row",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "J0Xx7H",
+                  "name": "#10 Copied Cell",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "id": "qlTki",
+                      "type": "ref",
+                      "ref": "pme1c",
+                      "name": "#10 — copied",
+                      "descendants": {
+                        "MeRq7/UYdHH": {
+                          "icon": "check"
+                        },
+                        "MeRq7/K3MKe": {
+                          "content": "Copied"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Uyqqu",
+                      "type": "ref",
+                      "ref": "plkv0",
+                      "name": "Copied Toast",
+                      "descendants": {
+                        "ePJic": {
+                          "icon": "check"
+                        },
+                        "FQzjK": {
+                          "content": "Subject copied"
+                        },
+                        "lgSBM": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "j2SkRN",
+                      "name": "Cell Caption",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "Copied: check + \"Copied\" for 2 s, then back to Copy subject; plus a toast"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Oqh3e",
+                  "name": "#10 Fallback Cell",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "KSj5h",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "smvjs",
+                      "name": "#10 Copy fallback",
+                      "width": "fill_container",
+                      "descendants": {
+                        "NjOmV": {
+                          "content": "Body"
+                        },
+                        "m237A": {
+                          "height": 120,
+                          "fill": "$--muted"
+                        },
+                        "DQvmh": {
+                          "content": "Hi Lena, six cafés already serve your bread, so the spring rye and spelt range has a ready audience. I help owner-run bakeries plan short email and Instagram campaigns around launches like this, so the work doesn't land on the 5 a.m. shift. Would a 20-minute call next week be useful to sketch a launch plan for your wholesale customers? Best, Sam"
+                        },
+                        "wqZQA": {
+                          "content": "Copy isn't available here. Select the text and copy it."
+                        },
+                        "s799Y": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "y2zwk3",
+                      "name": "Cell Caption",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "Fallback when the Clipboard API is unavailable or denied: a read-only, selectable textarea (readonly, not disabled), text pre-selected on focus",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HNgty",
+              "name": "Reduced motion — #6/#7/#10",
+              "width": "fill_container",
+              "fill": "$--muted",
+              "cornerRadius": "$--radius-lg",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "tQDog",
+                  "name": "Notes Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "Reduced motion"
+                },
+                {
+                  "type": "text",
+                  "id": "ZxhdJ",
+                  "name": "Notes Body",
+                  "width": "fill_container",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "Under prefers-reduced-motion: reduce, there is no shimmer or pulse on streaming or skeletons, the Spinner (loader-circle) is drawn static (no rotation), the caret does not blink, and the \"Copied\" swap has no transition. Status text (\"Generating…\", \"Saving…\") carries the state on its own.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZEozf",
+              "name": "Notes — #6/#7/#10",
+              "width": "fill_container",
+              "fill": "$--muted",
+              "cornerRadius": "$--radius-lg",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "o87eNW",
+                  "name": "Notes Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "Notes — #6/#7/#10 · 360 px"
+                },
+                {
+                  "type": "text",
+                  "id": "YD3dF",
+                  "name": "Notes Body",
+                  "width": "fill_container",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "At 360 px the action bar wraps onto two rows, buttons are 44 px, and copy buttons are full width.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Wa4wr",
+          "x": 0,
+          "y": 13273,
+          "name": "Components/#8 #9 #11 Notices, dialog, page states",
+          "width": 1280,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "Wu4GO",
+              "name": "S6 Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "#8 Failure notices · #9 Unsaved-suggestion dialog · #11 Page states"
+            },
+            {
+              "type": "text",
+              "id": "nvwIE",
+              "name": "S6 Intro",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Cap reached and demo limit are their own warning states, not errors. Errors keep saved work unchanged and offer Retry. Notices are 760 wide to sit inside the record's main column.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "Q2gqp1",
+              "name": "#8 Cap reached Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "oxP6K",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "ozad1",
+                  "name": "#8 Notice/Cap reached",
+                  "width": 760,
+                  "descendants": {
+                    "tGzWj": {
+                      "icon": "clock-3"
+                    },
+                    "YQX7k": {
+                      "content": "Daily limit reached; resets at 00:00 UTC."
+                    },
+                    "WOrH3": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "gPdQX",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#8 Notice/Cap reached · Alert/Warning + clock · role=\"status\" · its own state, not an error; generation buttons get aria-disabled + aria-describedby to this notice",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fL8KP",
+              "name": "#8 Demo limit Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "w7S6Zw",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "ozad1",
+                  "name": "#8 Notice/Demo limit",
+                  "width": 760,
+                  "descendants": {
+                    "tGzWj": {
+                      "icon": "gauge"
+                    },
+                    "YQX7k": {
+                      "content": "Demo limit reached, try again later"
+                    },
+                    "WOrH3": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "xpZSk",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#8 Notice/Demo limit · Alert/Warning + gauge · provider quota on the demo deployment maps here (demo_limit_reached)",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Q0ky5S",
+              "name": "#8 Generation error Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "Wgif5",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "H6tIwN",
+                  "name": "#8 Notice/Generation error",
+                  "width": 760,
+                  "descendants": {
+                    "M2RdZ": {
+                      "icon": "circle-alert"
+                    },
+                    "KwCct": {
+                      "content": "Couldn't generate this. Your saved work is unchanged."
+                    },
+                    "yPX1r": {
+                      "enabled": false
+                    },
+                    "hx3uC": {
+                      "enabled": true
+                    },
+                    "YxJX9/UYdHH": {
+                      "icon": "refresh-cw"
+                    },
+                    "YxJX9/K3MKe": {
+                      "content": "Retry"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "zierD",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#8 Notice/Generation error · Alert/Destructive · role=\"alert\" · focus moves to the alert; Retry reuses the same request settings with a new requestId",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DGTF8",
+              "name": "#8 Save error Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "h45Gf",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "H6tIwN",
+                  "name": "#8 Notice/Save error",
+                  "width": 712,
+                  "descendants": {
+                    "M2RdZ": {
+                      "icon": "circle-alert"
+                    },
+                    "KwCct": {
+                      "content": "Couldn't save. Your edits are still here."
+                    },
+                    "yPX1r": {
+                      "enabled": false
+                    },
+                    "hx3uC": {
+                      "enabled": true
+                    },
+                    "YxJX9/UYdHH": {
+                      "icon": "refresh-cw"
+                    },
+                    "YxJX9/K3MKe": {
+                      "content": "Retry save"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "MSLzU",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#8 Notice/Save error · inline inside a panel (712 = 760 − 2 × 24 padding), directly above the panel's action bar; the edits are kept",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qvTPs",
+              "name": "#9 Dialog Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "tBvEZ",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "sWpOA",
+                  "name": "#9 Unsaved suggestions dialog",
+                  "descendants": {
+                    "ZfaeA": {
+                      "content": "Leave without saving?"
+                    },
+                    "G19bu": {
+                      "content": "You have unsaved suggestions: Research brief, First-touch draft. They'll be lost."
+                    },
+                    "ktkfO/K3MKe": {
+                      "content": "Stay"
+                    },
+                    "cpcfH": {
+                      "id": "W2t9fY",
+                      "type": "ref",
+                      "ref": "En7th",
+                      "name": "Leave Action",
+                      "descendants": {
+                        "g6P4E": {
+                          "enabled": false
+                        },
+                        "r1ai5": {
+                          "content": "Leave and discard"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "MueIB",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#9 Unsaved suggestions dialog · lists each open suggestion by name · focus starts on Stay, is trapped, Esc = Stay, focus returns to the trigger",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OyAcU",
+              "name": "#11 Skeleton/List Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Uyzc0",
+                  "name": "#11 Skeleton/List",
+                  "width": 1152,
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "reusable": true,
+                  "layout": "vertical",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xpQsd",
+                      "name": "Skeleton Row 1",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": "$--border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "gap": 24,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "reDqJ",
+                          "name": "Name Col",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "tPHUw",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 200,
+                              "height": 14
+                            },
+                            {
+                              "id": "ThTVw",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 128,
+                              "height": 12
+                            }
+                          ]
+                        },
+                        {
+                          "id": "CBPna",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 96,
+                          "height": 22,
+                          "cornerRadius": "$--radius-full"
+                        },
+                        {
+                          "id": "ED1Mx",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 88,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xBxTW",
+                      "name": "Skeleton Row 2",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": "$--border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "gap": 24,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kpZ7J",
+                          "name": "Name Col",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "fJi5o",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 168,
+                              "height": 14
+                            },
+                            {
+                              "id": "V82Rwr",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 112,
+                              "height": 12
+                            }
+                          ]
+                        },
+                        {
+                          "id": "iEB1b",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 96,
+                          "height": 22,
+                          "cornerRadius": "$--radius-full"
+                        },
+                        {
+                          "id": "mvhyU",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 88,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bTJW6",
+                      "name": "Skeleton Row 3",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": "$--border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "gap": 24,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "RyLm4",
+                          "name": "Name Col",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "ijazI",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 224,
+                              "height": 14
+                            },
+                            {
+                              "id": "hCxZp",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 144,
+                              "height": 12
+                            }
+                          ]
+                        },
+                        {
+                          "id": "g9LSw",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 96,
+                          "height": 22,
+                          "cornerRadius": "$--radius-full"
+                        },
+                        {
+                          "id": "tdhg6",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 88,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "A0l2j",
+                      "name": "Skeleton Row 4",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": "$--border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "gap": 24,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "quKyq",
+                          "name": "Name Col",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "fgpaz",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 184,
+                              "height": 14
+                            },
+                            {
+                              "id": "lJZ5n",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 120,
+                              "height": 12
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n7qos",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 96,
+                          "height": 22,
+                          "cornerRadius": "$--radius-full"
+                        },
+                        {
+                          "id": "M3d4Bw",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 88,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S4PIw",
+                      "name": "Skeleton Row 5",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": "$--border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "gap": 24,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pEiOK",
+                          "name": "Name Col",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "RZe76",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 208,
+                              "height": 14
+                            },
+                            {
+                              "id": "RiPmA",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 136,
+                              "height": 12
+                            }
+                          ]
+                        },
+                        {
+                          "id": "wjgXB",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 96,
+                          "height": 22,
+                          "cornerRadius": "$--radius-full"
+                        },
+                        {
+                          "id": "FbWvF",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 88,
+                          "height": 12
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "m86Po",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#11 Skeleton/List · 5 rows of 56 · aria-busy on the list, a visually hidden \"Loading prospects\" · static under reduced motion (no shimmer)",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "I4mG2k",
+              "name": "#11 Skeleton/Record Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "P7IU9",
+                  "name": "#11 Skeleton/Record",
+                  "width": 1152,
+                  "reusable": true,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GoFcJ",
+                      "name": "Record Header Skel",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wpLZf",
+                          "name": "Title Skel",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "Y9s4O2",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 280,
+                              "height": 28
+                            },
+                            {
+                              "id": "wQXJI",
+                              "type": "ref",
+                              "ref": "ORa2z",
+                              "name": "Skel",
+                              "width": 360,
+                              "height": 14
+                            }
+                          ]
+                        },
+                        {
+                          "id": "dGjqv",
+                          "type": "ref",
+                          "ref": "ORa2z",
+                          "name": "Skel",
+                          "width": 132,
+                          "height": 40,
+                          "cornerRadius": "$--radius-md"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vHCcl",
+                      "name": "Record Columns Skel",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KB7yW",
+                          "name": "Main Col Skel",
+                          "width": 760,
+                          "layout": "vertical",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "id": "wVRMd",
+                              "type": "ref",
+                              "ref": "ZzDNq",
+                              "name": "Skel Block",
+                              "width": 760,
+                              "height": 200
+                            },
+                            {
+                              "id": "r6r9M",
+                              "type": "ref",
+                              "ref": "ZzDNq",
+                              "name": "Skel Block",
+                              "width": 760,
+                              "height": 160
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L4HOaZ",
+                          "name": "Side Col Skel",
+                          "width": 368,
+                          "layout": "vertical",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "id": "djFqy",
+                              "type": "ref",
+                              "ref": "ZzDNq",
+                              "name": "Skel Block",
+                              "width": 368,
+                              "height": 240
+                            },
+                            {
+                              "id": "h7FNYs",
+                              "type": "ref",
+                              "ref": "ZzDNq",
+                              "name": "Skel Block",
+                              "width": 368,
+                              "height": 120
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "bRUpi",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#11 Skeleton/Record · header + 760 / 368 columns · static under reduced motion",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tirnT",
+              "name": "Page States Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tPqcP",
+                  "name": "#11 Error boundary Spec",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FnY1J",
+                      "name": "#11 Error boundary",
+                      "width": "fill_container",
+                      "height": 280,
+                      "fill": "$--surface",
+                      "cornerRadius": "$--radius-lg",
+                      "reusable": true,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "ecSvN",
+                          "type": "ref",
+                          "ref": "r63zQ",
+                          "name": "Error Card",
+                          "width": 360,
+                          "descendants": {
+                            "kFocj": {
+                              "content": "Something went wrong loading this page.",
+                              "fontSize": 16,
+                              "lineHeight": 1.5
+                            },
+                            "bCEPG": {
+                              "enabled": false
+                            },
+                            "AeD5G": {
+                              "enabled": false
+                            },
+                            "r28MPT": {
+                              "justifyContent": "start"
+                            },
+                            "i8MshD/zjkJi": {
+                              "enabled": true,
+                              "icon": "refresh-cw"
+                            },
+                            "i8MshD/qt3YF": {
+                              "content": "Retry"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "fnrlh",
+                      "name": "Spec Caption",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "#11 Error boundary · centred card · Retry re-renders the route segment (reset())",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "j1JIPm",
+                  "name": "#11 Not found Spec",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "X6GUD1",
+                      "name": "#11 Not found",
+                      "width": "fill_container",
+                      "height": 280,
+                      "fill": "$--surface",
+                      "cornerRadius": "$--radius-lg",
+                      "reusable": true,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CLvY9",
+                          "name": "Not Found Text",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "This prospect doesn't exist or isn't yours."
+                        },
+                        {
+                          "id": "ZIUOg",
+                          "type": "ref",
+                          "ref": "qb8Jy",
+                          "name": "Back Link",
+                          "descendants": {
+                            "zz3aw": {
+                              "content": "Back to prospects"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "UxcFC",
+                      "name": "Spec Caption",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "#11 Not found · same copy whether the row is missing or owned by someone else (RLS), so ownership is never revealed",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Rte86",
+              "name": "Toasts Row",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "cwqlt",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "plkv0",
+                  "name": "#11 Toast/Success",
+                  "descendants": {
+                    "ePJic": {
+                      "icon": "check"
+                    },
+                    "FQzjK": {
+                      "content": "Saved"
+                    },
+                    "lgSBM": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "piR2u",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "plkv0",
+                  "name": "#11 Toast/Error",
+                  "width": 420,
+                  "descendants": {
+                    "ePJic": {
+                      "icon": "circle-alert",
+                      "fill": "$--destructive"
+                    },
+                    "FQzjK": {
+                      "content": "Something went wrong. Try again."
+                    },
+                    "lgSBM": {
+                      "enabled": false
+                    },
+                    "NAiIx": {
+                      "enabled": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "waSeZ",
+              "name": "Spec Caption",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "lineHeight": 1.3333,
+              "content": "#11 Toast/Success · #11 Toast/Error (sonner, bottom-right, role=\"status\"; error toasts carry Retry when the action can be repeated)",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bgENw",
+          "x": 0,
+          "y": 15687,
+          "name": "Components/#8 #9 #11 States",
+          "width": 1376,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "s4141",
+              "name": "S6s Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "#8 / #9 / #11 state variations"
+            },
+            {
+              "type": "frame",
+              "id": "yobHi",
+              "name": "#8 Generation error — Retry busy Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "jfvyg",
+                  "type": "ref",
+                  "ref": "Wgif5",
+                  "name": "Generation error — Retry busy",
+                  "descendants": {
+                    "YxJX9": {
+                      "opacity": 0.5
+                    },
+                    "YxJX9/UYdHH": {
+                      "icon": "loader-circle"
+                    },
+                    "YxJX9/K3MKe": {
+                      "content": "Retrying…"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "xrXj8",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "Retry busy: Spinner + \"Retrying…\", disabled, aria-busy. On success the alert is replaced by the streaming #6 panel; on failure it returns with Retry enabled.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Grz9q",
+              "name": "Stacking A Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "H2RUK",
+                  "name": "State/Stacking — cap reached in a panel",
+                  "width": 760,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cBnjb",
+                      "name": "Panel Heading Row",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xxoYM",
+                          "name": "Panel Heading",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "lineHeight": 1.5556,
+                          "content": "First-touch draft"
+                        },
+                        {
+                          "id": "lzQdV",
+                          "type": "ref",
+                          "ref": "ogC9Z",
+                          "name": "#7 — capped",
+                          "descendants": {
+                            "BqkrO": {
+                              "opacity": 0.5
+                            },
+                            "BqkrO/qt3YF": {
+                              "content": "Regenerate draft"
+                            },
+                            "Pbu5z": {
+                              "content": "0 generations left today"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "C68JYl",
+                      "type": "ref",
+                      "ref": "oxP6K",
+                      "name": "#8 Cap reached",
+                      "width": "fill_container"
+                    },
+                    {
+                      "id": "ybaGi",
+                      "type": "ref",
+                      "ref": "hcFYK",
+                      "name": "#6 Saved brief",
+                      "width": "fill_container"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "F7EBdX",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "Review Focus 2a · Fixed order inside a panel: heading + #7 → #8 notice → content. #7 shows \"0 generations left today\" and is aria-disabled; the #8 cap notice shows once; there is NO generation error, because a capped call never runs. Saved content stays visible and usable below.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VaR2q",
+              "name": "Stacking B Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "otfKP",
+                  "type": "ref",
+                  "ref": "EVT8d",
+                  "name": "State/Stacking — page notice + paste notice",
+                  "height": 520,
+                  "descendants": {
+                    "O16VhV": {
+                      "type": "frame",
+                      "id": "Fo7tS",
+                      "name": "Content Slot",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fJeih",
+                          "name": "Page Heading",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 24,
+                          "fontWeight": "600",
+                          "lineHeight": 1.3333,
+                          "content": "Add prospect"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F12Yb",
+                          "name": "Paste Column",
+                          "width": 760,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "k56Md0",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "#2 Paste notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "tuB8Q",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Profile Field",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Profile text"
+                                },
+                                "m237A": {
+                                  "height": 160
+                                },
+                                "DQvmh": {
+                                  "content": "Paste the prospect's profile or about text here",
+                                  "fill": "$--muted-foreground"
+                                },
+                                "wqZQA": {
+                                  "content": ""
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "aa0ax",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "pGvM5",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 20,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "STMPZ",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "Review Focus 2b · Page strip first (top of the page, role=\"note\"), then the header, then the paste notice directly above the paste field. Same copy in both places is intended: the strip is page-level, the paste notice is next to the field where real data could be pasted. Neither is dismissible.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YmMDc",
+              "name": "#9 single item Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "y9IjQo",
+                  "type": "ref",
+                  "ref": "tBvEZ",
+                  "name": "#9 — single item",
+                  "descendants": {
+                    "G19bu": {
+                      "content": "You have an unsaved suggestion: Research brief. It'll be lost."
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jOHim",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#9 with one open suggestion. Singular copy; the list always names each suggestion.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o9ibk",
+              "name": "Notes — #8/#9/#11",
+              "width": "fill_container",
+              "fill": "$--muted",
+              "cornerRadius": "$--radius-lg",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Uv8Lk",
+                  "name": "Notes Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "Notes — #8/#9/#11 · 360 px"
+                },
+                {
+                  "type": "text",
+                  "id": "OmJ69",
+                  "name": "Notes Body",
+                  "width": "fill_container",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "At 360 px notices are full width with Retry under the text, and dialogs are full width with stacked buttons (action on top).",
+                  "textGrowth": "fixed-width"
                 }
               ]
             }
