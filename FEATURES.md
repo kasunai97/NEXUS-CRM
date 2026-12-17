@@ -1458,6 +1458,7 @@ The two-release plan takes about 4 weeks longer through beta launch than the sin
 |---|---|---|---|
 | **v0.1** | | | |
 | A0 Decisions | 1–2 | 16 | RFCs OQ-3 (provider, no-training terms) and OQ-14 (infrastructure limits, anonymous sign-in, keep-alive); **set up separate development and demo provider projects with hard limits ($15/month and $10/month)** |
+| A0.5 UI design | 2–3 (before A2 build work) | 16 | .pen designs for the v0.1 surfaces in `designs/nexus-v0.1.pen`, from the four plans in `docs/plans/ui/`. Note: added 2026-12-17; these hours are not yet in the 7.4 totals or the week ranges below, so re-plan at checkpoint 1 |
 | A1 Interviews | **2–6** (interleaved with A2) | 8 | **3 × 1-hour interviews with freelance marketers.** Must finish before F17 and F29 start (≈ week 26 and ≈ week 29); in this plan they end by week 6 |
 | A2 Setup | 2–9 | 64 | F62 (repo, CI, Supabase, Vercel, migrations), F1 magic link (owner), F5 schema and RLS with CI tests. **Checkpoint 1 at the end of A2 (≈ week 9)** |
 | A3 Prospects and tone | 9–15 | 64 | F15, F16, F19, F18, F21, F22 |

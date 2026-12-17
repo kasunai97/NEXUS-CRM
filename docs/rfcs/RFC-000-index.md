@@ -13,6 +13,7 @@ This index covers the **v0.1 "core loop" public demo**. Sources: PRD.md v1.7, FE
 | 001 | [AI provider and model routing](RFC-001-ai-provider-and-model-routing.md) | OQ-3 (decision) | A0 | 8.0 | — |
 | 002 | [Data retention, deletion and hosting region](RFC-002-data-retention-deletion-and-hosting-region.md) | OQ-4 (decision) | A0 | 4.0 | — |
 | 003 | [Infrastructure limits, keys and demo protection](RFC-003-infrastructure-limits-keys-and-demo-protection.md) | OQ-14 (decision) | A0 | 8.0 | — |
+| — | UI design phase (`designs/nexus-v0.1.pen`; plans in `docs/plans/ui/`). Note: added 2026-12-17; not yet in the totals below | All v0.1 surfaces | A0.5 | 16.0 | — |
 | 004 | [Repository scaffold and quality toolchain](RFC-004-repository-scaffold-and-quality-toolchain.md) | F62 (part 1) | A2 | 13.8 | 003 |
 | 005 | [Environments, migrations and owner sign-in](RFC-005-environments-migrations-and-owner-sign-in.md) | F62 (part 2), F1 (magic link, owner only) | A2 | 23.0 | 002, 003, 004 |
 | 006 | [Core schema, RLS and isolation tests](RFC-006-core-schema-rls-and-isolation-tests.md) | F5 | A2 | 27.6 | 005 |
