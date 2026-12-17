@@ -1,0 +1,3557 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Tokens",
+      "children": [
+        {
+          "type": "frame",
+          "id": "P9IkF2",
+          "x": 0,
+          "y": 0,
+          "name": "Tokens/Colour",
+          "width": 1280,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "k29Gx",
+              "name": "Colour Title",
+              "fill": "$--foreground",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "content": "Colour · Quiet Ledger (light only)"
+            },
+            {
+              "type": "text",
+              "id": "JhPkk",
+              "name": "Colour Intro",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "content": "Every pair checked against WCAG 2.1 AA: text ≥ 4.5:1, control borders and focus rings ≥ 3:1. Variable names match the future globals.css @theme.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "aPxmV",
+              "name": "Swatch Row 1",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pZ5H7",
+                  "name": "Swatch --background",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "CTONl",
+                      "name": "Chip --background",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--background",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "gUzFf",
+                      "name": "Name --background",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--background"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VMplP",
+                      "name": "Hex --background",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gFgEy",
+                      "name": "Use --background",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "App background, cards",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VWkKg",
+                      "name": "Ratio --background",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vrkXP",
+                  "name": "Swatch --surface",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "P8h78",
+                      "name": "Chip --surface",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--surface",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "fYbIu",
+                      "name": "Name --surface",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--surface"
+                    },
+                    {
+                      "type": "text",
+                      "id": "b7TXTH",
+                      "name": "Hex --surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#FAFAFA"
+                    },
+                    {
+                      "type": "text",
+                      "id": "R5bJ2U",
+                      "name": "Use --surface",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Page surface behind cards",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yETSX",
+                      "name": "Ratio --surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bI65I",
+                  "name": "Swatch --foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "rTWBc",
+                      "name": "Chip --foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "B4Oaxa",
+                      "name": "Name --foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MRGn2",
+                      "name": "Hex --foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#18181B"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EIQdL",
+                      "name": "Use --foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Body text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YXY4v",
+                      "name": "Ratio --foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "17.7:1 on white"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hKsOQ",
+                  "name": "Swatch --muted",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "Ng9lU",
+                      "name": "Chip --muted",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--muted",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "ypHkX",
+                      "name": "Name --muted",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--muted"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ebR2z",
+                      "name": "Hex --muted",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#F4F4F5"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yjfWe",
+                      "name": "Use --muted",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Muted fills, skeleton base",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Jj3hw",
+                      "name": "Ratio --muted",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ipivQ",
+                  "name": "Swatch --muted-foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "osRdt",
+                      "name": "Chip --muted-foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--muted-foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "vdcMC",
+                      "name": "Name --muted-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--muted-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m9p6kQ",
+                      "name": "Hex --muted-foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#52525B"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ae44S",
+                      "name": "Use --muted-foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Secondary text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tmpqj",
+                      "name": "Ratio --muted-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "7.7:1 white · 7.0:1 muted"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vwUgi",
+              "name": "Swatch Row 2",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DmgIU",
+                  "name": "Swatch --primary",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "i8Hojp",
+                      "name": "Chip --primary",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--primary",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Hu4Da",
+                      "name": "Name --primary",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vY8dL",
+                      "name": "Hex --primary",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#18181B"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f4lWs",
+                      "name": "Use --primary",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Primary button fill",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "a3ME1",
+                      "name": "Ratio --primary",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JBMyu",
+                  "name": "Swatch --primary-foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "JnP2s",
+                      "name": "Chip --primary-foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--primary-foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q29Sl",
+                      "name": "Name --primary-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--primary-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Smr7L",
+                      "name": "Hex --primary-foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#FAFAFA"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IUkrZ",
+                      "name": "Use --primary-foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Primary button text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YafF0",
+                      "name": "Ratio --primary-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "17.0:1 on primary"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oowEO",
+                  "name": "Swatch --secondary",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "CBLiq",
+                      "name": "Chip --secondary",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--secondary",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "C7FKK",
+                      "name": "Name --secondary",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uRNFG",
+                      "name": "Hex --secondary",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#F4F4F5"
+                    },
+                    {
+                      "type": "text",
+                      "id": "y5wGr8",
+                      "name": "Use --secondary",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Secondary button",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gpoqU",
+                      "name": "Ratio --secondary",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oc8sQ",
+                  "name": "Swatch --secondary-foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "OyPIr",
+                      "name": "Chip --secondary-foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--secondary-foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ew0v6",
+                      "name": "Name --secondary-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--secondary-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iEjZw",
+                      "name": "Hex --secondary-foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#18181B"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wVKYK",
+                      "name": "Use --secondary-foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Secondary button text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oloBh",
+                      "name": "Ratio --secondary-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "16.1:1 on secondary"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u5QHF8",
+                  "name": "Swatch --accent",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "A0fZL",
+                      "name": "Chip --accent",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--accent",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "AsyT6",
+                      "name": "Name --accent",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "snIv9",
+                      "name": "Hex --accent",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#F4F4F5"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yVH2M",
+                      "name": "Use --accent",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Hover fill",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "klf33",
+                      "name": "Ratio --accent",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cBAg8",
+              "name": "Swatch Row 3",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VVWzy",
+                  "name": "Swatch --border",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "tURQ5",
+                      "name": "Chip --border",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--border",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "L6haI",
+                      "name": "Name --border",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--border"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lncgL",
+                      "name": "Hex --border",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#E4E4E7"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GZ7p9",
+                      "name": "Use --border",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Decorative borders, dividers",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ycS6C",
+                      "name": "Ratio --border",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "decorative only"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dqqUk",
+                  "name": "Swatch --input",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "GS3Ml",
+                      "name": "Chip --input",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--input",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "hqqqx",
+                      "name": "Name --input",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--input"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U70SW",
+                      "name": "Hex --input",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#8B8B94"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gZ4Iq",
+                      "name": "Use --input",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Form control borders",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gRMID",
+                      "name": "Ratio --input",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "3.4:1 (≥3:1 UI)"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Kf6Zd",
+                  "name": "Swatch --ring",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "WVbp4",
+                      "name": "Chip --ring",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--ring",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "c0p6q",
+                      "name": "Name --ring",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--ring"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W0NAw",
+                      "name": "Hex --ring",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#0F766E"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UYvbN",
+                      "name": "Use --ring",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Focus ring 2px + 2px offset",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ENlSw",
+                      "name": "Ratio --ring",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "5.5:1 · 4.9:1 on tint"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P2Vni",
+                  "name": "Swatch --brand",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "CNNOG",
+                      "name": "Chip --brand",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--brand",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "BAlvo",
+                      "name": "Name --brand",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VQPDH",
+                      "name": "Hex --brand",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#0F766E"
+                    },
+                    {
+                      "type": "text",
+                      "id": "C6Ufw",
+                      "name": "Use --brand",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Links, selected nav",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "I8IoRu",
+                      "name": "Ratio --brand",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "5.5:1 on white"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DV0n2",
+                  "name": "Swatch --destructive",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "TyQ1E",
+                      "name": "Chip --destructive",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--destructive",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "xxPP5",
+                      "name": "Name --destructive",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--destructive"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SOs2R",
+                      "name": "Hex --destructive",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#B91C1C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rtx3U",
+                      "name": "Use --destructive",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Errors, destructive",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FmXab",
+                      "name": "Ratio --destructive",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "6.5:1 · 5.9:1 on surface"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qtouL",
+              "name": "Swatch Row 4",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UkLvF",
+                  "name": "Swatch --destructive-surface",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "PiMDr",
+                      "name": "Chip --destructive-surface",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--destructive-surface",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Nx5GF",
+                      "name": "Name --destructive-surface",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--destructive-surface"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HoVS9",
+                      "name": "Hex --destructive-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#FEF2F2"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AfXMc",
+                      "name": "Use --destructive-surface",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Error alert fill",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HGaRg",
+                      "name": "Ratio --destructive-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V9Ez9",
+                  "name": "Swatch --warning-foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "b7XNOI",
+                      "name": "Chip --warning-foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--warning-foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "VXqRI",
+                      "name": "Name --warning-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--warning-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "d2cWf",
+                      "name": "Hex --warning-foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#92400E"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jyqqf",
+                      "name": "Use --warning-foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "source not found, cap notice",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w8x2v",
+                      "name": "Ratio --warning-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "6.8:1 on warning surface"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zXKUP",
+                  "name": "Swatch --warning-surface",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "f2bXAv",
+                      "name": "Chip --warning-surface",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--warning-surface",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "N3VBf",
+                      "name": "Name --warning-surface",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--warning-surface"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u2Hbh",
+                      "name": "Hex --warning-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#FFFBEB"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AWvD2",
+                      "name": "Use --warning-surface",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Chip and notice fill",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U0ynZu",
+                      "name": "Ratio --warning-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "M7qSG",
+                  "name": "Swatch --suggested",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "x2i7V",
+                      "name": "Chip --suggested",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--suggested",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "JlpUG",
+                      "name": "Name --suggested",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--suggested"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Cmhxb",
+                      "name": "Hex --suggested",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#4F46E5"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ehZcV",
+                      "name": "Use --suggested",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Suggested dashed border 1.5px",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kohxd",
+                      "name": "Ratio --suggested",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "5.6:1 on its tint"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J3Jng",
+                  "name": "Swatch --suggested-surface",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "aP857",
+                      "name": "Chip --suggested-surface",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--suggested-surface",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "XSFMr",
+                      "name": "Name --suggested-surface",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--suggested-surface"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tPdsf",
+                      "name": "Hex --suggested-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#EEF2FF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BXPW7",
+                      "name": "Use --suggested-surface",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Suggested panel tint",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bI44W",
+                      "name": "Ratio --suggested-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JDkS3",
+              "name": "Swatch Row 5",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zAKoC",
+                  "name": "Swatch --suggested-foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "x91j5",
+                      "name": "Chip --suggested-foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--suggested-foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "a0QGe",
+                      "name": "Name --suggested-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--suggested-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yLBEC",
+                      "name": "Hex --suggested-foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#3730A3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SwJR6",
+                      "name": "Use --suggested-foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Suggested badge text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "klQ0V",
+                      "name": "Ratio --suggested-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "8.9:1 on tint"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mKN1G",
+                  "name": "Swatch --verified",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "qW00t",
+                      "name": "Chip --verified",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--verified",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "eH47D",
+                      "name": "Name --verified",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--verified"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Joete",
+                      "name": "Hex --verified",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#15803D"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Gjbtl",
+                      "name": "Use --verified",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Verified 3px left bar",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "K9tWzR",
+                      "name": "Ratio --verified",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "5.0:1 on white"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JbgjE",
+                  "name": "Swatch --verified-surface",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "EOX7e",
+                      "name": "Chip --verified-surface",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--verified-surface",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "VPofw",
+                      "name": "Name --verified-surface",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--verified-surface"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n88Fa",
+                      "name": "Hex --verified-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#F0FDF4"
+                    },
+                    {
+                      "type": "text",
+                      "id": "p2YJD",
+                      "name": "Use --verified-surface",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Quote block fill",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UJlN2",
+                      "name": "Ratio --verified-surface",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "—"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lVLjp",
+                  "name": "Swatch --verified-foreground",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "zpGld",
+                      "name": "Chip --verified-foreground",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--verified-foreground",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "paLjv",
+                      "name": "Name --verified-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--verified-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QX7la",
+                      "name": "Hex --verified-foreground",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#166534"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yj0Tu",
+                      "name": "Use --verified-foreground",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Verified label, quote text",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uJfYM",
+                      "name": "Ratio --verified-foreground",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "6.8:1 on surface"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C3hSL",
+                  "name": "Swatch --inferred-border",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "AnY7L",
+                      "name": "Chip --inferred-border",
+                      "width": "fill_container",
+                      "height": 64,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "fill": "$--inferred-border",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "d8thoo",
+                      "name": "Name --inferred-border",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "--inferred-border"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ssk7m",
+                      "name": "Hex --inferred-border",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "#8B8B94"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bZkaH",
+                      "name": "Use --inferred-border",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "Inferred 1px dotted border",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QQGi1",
+                      "name": "Ratio --inferred-border",
+                      "fill": "$--foreground",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "3.4:1 (≥3:1 UI)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gyIx8",
+          "x": 0,
+          "y": 1111,
+          "name": "Tokens/Type",
+          "width": 1280,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "a1xvi2",
+              "name": "Type Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "content": "Type · Inter (app) and Inter Tight (landing display only)"
+            },
+            {
+              "type": "frame",
+              "id": "hPfMA",
+              "name": "Type Row Landing display",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zZVSH",
+                  "name": "Type Meta Landing display",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v7ysBZ",
+                      "name": "Type Label Landing display",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Landing display"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w2Eg8M",
+                      "name": "Type Spec Landing display",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "56/64 · 600 · Inter Tight"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "RqP4t",
+                  "name": "Type Sample Landing display",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-display",
+                  "fontSize": 56,
+                  "fontWeight": "600",
+                  "lineHeight": 1.1428571428571428,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tEBLn",
+              "name": "Type Row h1",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eo1Ld",
+                  "name": "Type Meta h1",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ikhw5",
+                      "name": "Type Label h1",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "h1"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CqADX",
+                      "name": "Type Spec h1",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "30/36 · 600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "yBoD0",
+                  "name": "Type Sample h1",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K40mRd",
+              "name": "Type Row h2",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZGC38",
+                  "name": "Type Meta h2",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tODrU",
+                      "name": "Type Label h2",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "h2"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xi5X2",
+                      "name": "Type Spec h2",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "24/32 · 600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "KkvzY",
+                  "name": "Type Sample h2",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 24,
+                  "fontWeight": "600",
+                  "lineHeight": 1.3333333333333333,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pYYjH",
+              "name": "Type Row h3",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "N397J",
+                  "name": "Type Meta h3",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XkKnx",
+                      "name": "Type Label h3",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "h3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "e7MZu9",
+                      "name": "Type Spec h3",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "20/28 · 600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "vQBs5",
+                  "name": "Type Sample h3",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LdFUX",
+              "name": "Type Row h4",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gaOi6",
+                  "name": "Type Meta h4",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J1y7rb",
+                      "name": "Type Label h4",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "h4"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UFxVl",
+                      "name": "Type Spec h4",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "18/28 · 600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "H53pkF",
+                  "name": "Type Sample h4",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 18,
+                  "fontWeight": "600",
+                  "lineHeight": 1.5555555555555556,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "benMu",
+              "name": "Type Row Lead",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "m0U37",
+                  "name": "Type Meta Lead",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o3YG9g",
+                      "name": "Type Label Lead",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Lead"
+                    },
+                    {
+                      "type": "text",
+                      "id": "G6riv",
+                      "name": "Type Spec Lead",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "16/24 · 400"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "OZ6Bn",
+                  "name": "Type Sample Lead",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 16,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sTaiB",
+              "name": "Type Row Body",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "R3hiYS",
+                  "name": "Type Meta Body",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "reqLa",
+                      "name": "Type Label Body",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Body"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mOd4Q",
+                      "name": "Type Spec Body",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "14/20 · 400"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "cxWU2",
+                  "name": "Type Sample Body",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "Lena Ortiz · Northwind Bakery"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K4AI0",
+              "name": "Type Row Caption",
+              "width": "fill_container",
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "gap": 24,
+              "padding": [
+                8,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DXipB",
+                  "name": "Type Meta Caption",
+                  "width": 220,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xydx9",
+                      "name": "Type Label Caption",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Caption"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JNz69",
+                      "name": "Type Spec Caption",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "12/16 · 400 · tabular numbers"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "lpBV8",
+                  "name": "Type Sample Caption",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.3333333333333333,
+                  "content": "1,234 / 10,000 · 12 generations left today"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rknqZ",
+          "x": 0,
+          "y": 1902,
+          "name": "Tokens/Spacing & radius",
+          "width": 1280,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "F9yJkn",
+              "name": "Spacing Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "content": "Spacing (4 px base) and radius"
+            },
+            {
+              "type": "frame",
+              "id": "kNx4g",
+              "name": "Spacing Bars",
+              "gap": 32,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GgbgZ",
+                  "name": "Space 4",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "nMkXF",
+                      "name": "Space Bar 4",
+                      "width": 4,
+                      "height": 4,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "gTG67",
+                      "name": "Space Label 4",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-4"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vZ7zF",
+                  "name": "Space 8",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "EGelI",
+                      "name": "Space Bar 8",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "itI1B",
+                      "name": "Space Label 8",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-8"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HmuoM",
+                  "name": "Space 12",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "EAzV4",
+                      "name": "Space Bar 12",
+                      "width": 12,
+                      "height": 12,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "l2zzu",
+                      "name": "Space Label 12",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-12"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z6b0O",
+                  "name": "Space 16",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "zcj8f",
+                      "name": "Space Bar 16",
+                      "width": 16,
+                      "height": 16,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "s2CgMl",
+                      "name": "Space Label 16",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-16"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e8Hl39",
+                  "name": "Space 24",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "qwAhg",
+                      "name": "Space Bar 24",
+                      "width": 24,
+                      "height": 24,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "k1h72",
+                      "name": "Space Label 24",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-24"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XY7M1",
+                  "name": "Space 32",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "QYvr8",
+                      "name": "Space Bar 32",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "CUfuY",
+                      "name": "Space Label 32",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-32"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H0fhbW",
+                  "name": "Space 48",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "XzWtB",
+                      "name": "Space Bar 48",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "xr5Zh",
+                      "name": "Space Label 48",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-48"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V8ZqoC",
+                  "name": "Space 64",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "CjS4m",
+                      "name": "Space Bar 64",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "$--brand",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "xRBHu",
+                      "name": "Space Label 64",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--space-64"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "n1dYVA",
+              "name": "Radius Squares",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AhkbB",
+                  "name": "Radius --radius-sm",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "bUBOs",
+                      "name": "Radius Sample --radius-sm",
+                      "width": 72,
+                      "height": 40,
+                      "stroke": "$--input",
+                      "strokeWidth": 1,
+                      "fill": "$--muted",
+                      "cornerRadius": "$--radius-sm"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gZz9U",
+                      "name": "Radius Label --radius-sm",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--radius-sm · 4 · chips"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yZyYz",
+                  "name": "Radius --radius-md",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "azkmN",
+                      "name": "Radius Sample --radius-md",
+                      "width": 72,
+                      "height": 40,
+                      "stroke": "$--input",
+                      "strokeWidth": 1,
+                      "fill": "$--muted",
+                      "cornerRadius": "$--radius-md"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uqHGI",
+                      "name": "Radius Label --radius-md",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--radius-md · 6 · controls"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XOi3f",
+                  "name": "Radius --radius-lg",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "IWGsK",
+                      "name": "Radius Sample --radius-lg",
+                      "width": 72,
+                      "height": 40,
+                      "stroke": "$--input",
+                      "strokeWidth": 1,
+                      "fill": "$--muted",
+                      "cornerRadius": "$--radius-lg"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NfilS",
+                      "name": "Radius Label --radius-lg",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--radius-lg · 8 · cards, panels, dialogs"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "W2zJfl",
+                  "name": "Radius --radius-full",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "VHAOk",
+                      "name": "Radius Sample --radius-full",
+                      "width": 120,
+                      "height": 40,
+                      "stroke": "$--input",
+                      "strokeWidth": 1,
+                      "fill": "$--muted",
+                      "cornerRadius": "$--radius-full"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hzhug",
+                      "name": "Radius Label --radius-full",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "--radius-full · 9999 · badges"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "C7KRC",
+              "name": "Control Heights",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "content": "Control height: 40 px at ≥ 768 px, 44 px below (touch targets). Header 64 px."
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "d9kTxx",
+          "x": 0,
+          "y": 2346,
+          "name": "Tokens/Trust states",
+          "width": 1280,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "hIiSP",
+              "name": "Trust Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "content": "Trust states · border style + icon + text, never colour alone"
+            },
+            {
+              "type": "frame",
+              "id": "v68cI6",
+              "name": "Trust Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AkK4z",
+                  "name": "Trust Suggested",
+                  "width": 360,
+                  "stroke": "$--suggested",
+                  "strokeWidth": 1.5,
+                  "strokeDash": [
+                    6,
+                    4
+                  ],
+                  "fill": "$--suggested-surface",
+                  "cornerRadius": "$--radius-lg",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZHLyf",
+                      "name": "Suggested Header",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vvTSQ",
+                          "name": "Suggested Badge",
+                          "stroke": "$--suggested",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": "$--radius-full",
+                          "gap": 4,
+                          "padding": [
+                            2,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Q7eeW",
+                              "name": "Suggested Icon",
+                              "width": 12,
+                              "height": 12,
+                              "library": "lucide",
+                              "icon": "sparkles",
+                              "fill": "$--suggested-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "J2KXE",
+                              "name": "Suggested Badge Label",
+                              "fill": "$--suggested-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "content": "Suggested"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "JLSPl",
+                          "name": "Suggested Status",
+                          "fill": "$--suggested-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "400",
+                          "content": "Suggested: not saved yet"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "U5fgYG",
+                      "name": "Suggested Body",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Unsaved AI output. Lives only in the browser until you click Save.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CDMt7",
+                  "name": "Trust Verified",
+                  "width": 360,
+                  "stroke": "$--verified",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "fill": "#FFFFFF",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n5zEu",
+                      "name": "Verified Header",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "GLmro",
+                          "name": "Verified Icon",
+                          "width": 16,
+                          "height": 16,
+                          "library": "lucide",
+                          "icon": "circle-check",
+                          "fill": "$--verified-foreground"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Md40m",
+                          "name": "Verified Label",
+                          "fill": "$--verified-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Verified"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "UQX1u",
+                      "name": "Verified Fact",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "Runs a three-person bakery in Leeds",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y6DkJ",
+                      "name": "Verified Quote",
+                      "width": "fill_container",
+                      "fill": "$--verified-surface",
+                      "cornerRadius": "$--radius-sm",
+                      "padding": [
+                        6,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cc1sa",
+                          "name": "Verified Quote Text",
+                          "width": "fill_container",
+                          "fill": "$--verified-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "400",
+                          "content": "Source: “We're a three-person bakery in Leeds”",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i19tU",
+                  "name": "Trust Inferred",
+                  "width": 360,
+                  "stroke": "$--inferred-border",
+                  "strokeWidth": 1,
+                  "strokeDash": [
+                    2,
+                    3
+                  ],
+                  "fill": "#FFFFFF",
+                  "cornerRadius": "$--radius-lg",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ym269",
+                      "name": "Inferred Header",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "V42qQ",
+                          "name": "Inferred Badge",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "BIhBj",
+                              "name": "Inferred Icon",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "circle-question-mark",
+                              "fill": "$--muted-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "g2VFPf",
+                              "name": "Inferred Label",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "content": "Inferred"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cObWS",
+                          "name": "Source Not Found Chip",
+                          "fill": "$--warning-surface",
+                          "cornerRadius": "$--radius-sm",
+                          "gap": 4,
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "izMEb",
+                              "name": "Source Not Found Icon",
+                              "width": 12,
+                              "height": 12,
+                              "library": "lucide",
+                              "icon": "triangle-alert",
+                              "fill": "$--warning-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vVBwu",
+                              "name": "Source Not Found Label",
+                              "fill": "$--warning-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "content": "source not found"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "xQ1uf",
+                      "name": "Inferred Fact",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Recently won a regional baking award",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "uVsqJ",
+              "name": "Trust Extras",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nRIr2",
+                  "name": "From Your Notes Tag",
+                  "stroke": "$--input",
+                  "strokeWidth": 1,
+                  "cornerRadius": "$--radius-full",
+                  "gap": 4,
+                  "padding": [
+                    2,
+                    8
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "GJfcA",
+                      "name": "From Your Notes Icon",
+                      "width": 12,
+                      "height": 12,
+                      "library": "lucide",
+                      "icon": "notebook-pen",
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DY14J",
+                      "name": "From Your Notes Label",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "content": "From your notes"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B7FZs",
+                  "name": "Checking Badge",
+                  "fill": "$--muted",
+                  "cornerRadius": "$--radius-full",
+                  "gap": 4,
+                  "padding": [
+                    2,
+                    8
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "F4sN6Q",
+                      "name": "Checking Icon",
+                      "width": 12,
+                      "height": 12,
+                      "library": "lucide",
+                      "icon": "loader-circle",
+                      "fill": "$--muted-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HlrqS",
+                      "name": "Checking Label",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "content": "Checking…"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aXYBL",
+                  "name": "Saved Badge",
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "cornerRadius": "$--radius-full",
+                  "gap": 4,
+                  "padding": [
+                    2,
+                    8
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "cf4la",
+                      "name": "Saved Icon",
+                      "width": 12,
+                      "height": 12,
+                      "library": "lucide",
+                      "icon": "check",
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZDjk4",
+                      "name": "Saved Label",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "content": "Saved"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "QX3nK",
+                  "name": "Extras Note",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "content": "“From your notes” can sit on Verified or Inferred items. “Checking…” is static under prefers-reduced-motion."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MOEcz",
+          "x": 0,
+          "y": 2718,
+          "name": "Tokens/Layout",
+          "width": 1280,
+          "stroke": "$--border",
+          "strokeWidth": 1,
+          "fill": "$--surface",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dTH9M",
+              "name": "Layout Header Band",
+              "width": "fill_container",
+              "height": 64,
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "fill": "$--background",
+              "padding": [
+                0,
+                64
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zstpk",
+                  "name": "Layout Header Label",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "500",
+                  "content": "Header · 64 high · 64 side padding"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DndUh",
+              "name": "Layout Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                32,
+                64
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X2cufz",
+                  "name": "Layout Content Label",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "500",
+                  "content": "Content max 1152 · centred · record page: main 760 + gap 24 + side 368"
+                },
+                {
+                  "type": "frame",
+                  "id": "a4GW0",
+                  "name": "Layout Columns",
+                  "width": 1152,
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rZ6cA",
+                      "name": "Layout Main Column",
+                      "width": 760,
+                      "height": 420,
+                      "stroke": "$--brand",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        4,
+                        4
+                      ],
+                      "fill": "#0F766E14",
+                      "cornerRadius": "$--radius-lg",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wRzBO",
+                          "name": "Layout Main Column Label",
+                          "fill": "$--brand",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Main column · 760 (Plan 4 panels)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TLGKA",
+                      "name": "Layout Side Column",
+                      "width": 368,
+                      "height": 420,
+                      "stroke": "$--brand",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        4,
+                        4
+                      ],
+                      "fill": "#0F766E14",
+                      "cornerRadius": "$--radius-lg",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SxrUw",
+                          "name": "Layout Side Column Label",
+                          "fill": "$--brand",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Side column · 368"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LmrXn",
+          "x": 0,
+          "y": 3377,
+          "name": "Tokens/Focus ring",
+          "width": 1280,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "x8DGV",
+              "name": "Focus Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "content": "Focus ring · 2 px --ring with 2 px offset"
+            },
+            {
+              "type": "frame",
+              "id": "lMhqP",
+              "name": "Focus Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nkhIg",
+                  "name": "Focus Tile On white",
+                  "width": "fill_container",
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DE9gk",
+                      "name": "Focus Ring On white",
+                      "stroke": "$--ring",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "outer",
+                      "cornerRadius": 8,
+                      "padding": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PmXEk",
+                          "name": "Focus Button On white",
+                          "height": 40,
+                          "fill": "$--primary",
+                          "cornerRadius": "$--radius-md",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KTmiA",
+                              "name": "Focus Button Label On white",
+                              "fill": "$--primary-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "Save brief"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZZceK",
+                      "name": "Focus Caption On white",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "On white · ring contrast 5.5:1"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P2x5Po",
+                  "name": "Focus Tile On --muted",
+                  "width": "fill_container",
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "fill": "$--muted",
+                  "cornerRadius": "$--radius-lg",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CsGkw",
+                      "name": "Focus Ring On --muted",
+                      "stroke": "$--ring",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "outer",
+                      "cornerRadius": 8,
+                      "padding": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NHeW4",
+                          "name": "Focus Button On --muted",
+                          "height": 40,
+                          "fill": "$--primary",
+                          "cornerRadius": "$--radius-md",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gFnat",
+                              "name": "Focus Button Label On --muted",
+                              "fill": "$--primary-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "Save brief"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "BitnF",
+                      "name": "Focus Caption On --muted",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "On --muted · ring contrast 5.0:1"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hZbZ4",
+                  "name": "Focus Tile On Suggested tint",
+                  "width": "fill_container",
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "fill": "$--suggested-surface",
+                  "cornerRadius": "$--radius-lg",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "W0uKWJ",
+                      "name": "Focus Ring On Suggested tint",
+                      "stroke": "$--ring",
+                      "strokeWidth": 2,
+                      "strokeAlignment": "outer",
+                      "cornerRadius": 8,
+                      "padding": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OJdv5",
+                          "name": "Focus Button On Suggested tint",
+                          "height": 40,
+                          "fill": "$--primary",
+                          "cornerRadius": "$--radius-md",
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JpAmN",
+                              "name": "Focus Button Label On Suggested tint",
+                              "fill": "$--primary-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "Save brief"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "UrtF7",
+                      "name": "Focus Caption On Suggested tint",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "content": "On Suggested tint · ring contrast 4.9:1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "lJanW",
+      "name": "Components"
+    },
+    {
+      "type": "page",
+      "id": "m3y1G",
+      "name": "Pages"
+    },
+    {
+      "type": "page",
+      "id": "ng6Hw",
+      "name": "Panels"
+    }
+  ],
+  "variables": {
+    "--background": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--surface": {
+      "type": "color",
+      "value": "#FAFAFA"
+    },
+    "--foreground": {
+      "type": "color",
+      "value": "#18181B"
+    },
+    "--muted": {
+      "type": "color",
+      "value": "#F4F4F5"
+    },
+    "--muted-foreground": {
+      "type": "color",
+      "value": "#52525B"
+    },
+    "--primary": {
+      "type": "color",
+      "value": "#18181B"
+    },
+    "--primary-foreground": {
+      "type": "color",
+      "value": "#FAFAFA"
+    },
+    "--secondary": {
+      "type": "color",
+      "value": "#F4F4F5"
+    },
+    "--secondary-foreground": {
+      "type": "color",
+      "value": "#18181B"
+    },
+    "--accent": {
+      "type": "color",
+      "value": "#F4F4F5"
+    },
+    "--border": {
+      "type": "color",
+      "value": "#E4E4E7"
+    },
+    "--input": {
+      "type": "color",
+      "value": "#8B8B94"
+    },
+    "--ring": {
+      "type": "color",
+      "value": "#0F766E"
+    },
+    "--brand": {
+      "type": "color",
+      "value": "#0F766E"
+    },
+    "--destructive": {
+      "type": "color",
+      "value": "#B91C1C"
+    },
+    "--destructive-surface": {
+      "type": "color",
+      "value": "#FEF2F2"
+    },
+    "--warning-foreground": {
+      "type": "color",
+      "value": "#92400E"
+    },
+    "--warning-surface": {
+      "type": "color",
+      "value": "#FFFBEB"
+    },
+    "--suggested": {
+      "type": "color",
+      "value": "#4F46E5"
+    },
+    "--suggested-surface": {
+      "type": "color",
+      "value": "#EEF2FF"
+    },
+    "--suggested-foreground": {
+      "type": "color",
+      "value": "#3730A3"
+    },
+    "--verified": {
+      "type": "color",
+      "value": "#15803D"
+    },
+    "--verified-surface": {
+      "type": "color",
+      "value": "#F0FDF4"
+    },
+    "--verified-foreground": {
+      "type": "color",
+      "value": "#166534"
+    },
+    "--inferred-border": {
+      "type": "color",
+      "value": "#8B8B94"
+    },
+    "--font-sans": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "--font-display": {
+      "type": "string",
+      "value": "Inter Tight"
+    },
+    "--radius-sm": {
+      "type": "number",
+      "value": 4
+    },
+    "--radius-md": {
+      "type": "number",
+      "value": 6
+    },
+    "--radius-lg": {
+      "type": "number",
+      "value": 8
+    },
+    "--radius-full": {
+      "type": "number",
+      "value": 9999
+    },
+    "--control-h": {
+      "type": "number",
+      "value": 40
+    },
+    "--control-h-touch": {
+      "type": "number",
+      "value": 44
+    },
+    "--header-h": {
+      "type": "number",
+      "value": 64
+    },
+    "--content-max": {
+      "type": "number",
+      "value": 1152
+    },
+    "--record-main": {
+      "type": "number",
+      "value": 760
+    },
+    "--record-side": {
+      "type": "number",
+      "value": 368
+    },
+    "--space-4": {
+      "type": "number",
+      "value": 4
+    },
+    "--space-8": {
+      "type": "number",
+      "value": 8
+    },
+    "--space-12": {
+      "type": "number",
+      "value": 12
+    },
+    "--space-16": {
+      "type": "number",
+      "value": 16
+    },
+    "--space-24": {
+      "type": "number",
+      "value": 24
+    },
+    "--space-32": {
+      "type": "number",
+      "value": 32
+    },
+    "--space-48": {
+      "type": "number",
+      "value": 48
+    },
+    "--space-64": {
+      "type": "number",
+      "value": 64
+    }
+  },
+  "fileToken": "eafe57eb-1ea3-4e1b-a453-359ea8f0c71c"
+}
