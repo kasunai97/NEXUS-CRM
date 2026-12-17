@@ -5753,58 +5753,67 @@
                       "reusable": true,
                       "layout": "vertical",
                       "padding": 4,
-                      "slot": [
-                        "p6pQs",
-                        "m7rln"
-                      ],
                       "children": [
                         {
-                          "id": "xcvyi",
-                          "type": "ref",
-                          "ref": "m7rln",
-                          "name": "New Item",
+                          "type": "frame",
+                          "id": "zLKJ0",
+                          "name": "Menu Items",
                           "width": "fill_container",
-                          "descendants": {
-                            "fJoHk": {
-                              "content": "New"
+                          "layout": "vertical",
+                          "slot": [
+                            "p6pQs",
+                            "m7rln"
+                          ],
+                          "children": [
+                            {
+                              "id": "xcvyi",
+                              "type": "ref",
+                              "ref": "m7rln",
+                              "name": "New Item",
+                              "width": "fill_container",
+                              "descendants": {
+                                "fJoHk": {
+                                  "content": "New"
+                                }
+                              }
+                            },
+                            {
+                              "id": "RMrS2",
+                              "type": "ref",
+                              "ref": "m7rln",
+                              "name": "Drafted Item",
+                              "width": "fill_container",
+                              "descendants": {
+                                "fJoHk": {
+                                  "content": "Drafted"
+                                }
+                              }
+                            },
+                            {
+                              "id": "qkUIe",
+                              "type": "ref",
+                              "ref": "p6pQs",
+                              "name": "Contacted Item",
+                              "width": "fill_container",
+                              "descendants": {
+                                "fJoHk": {
+                                  "content": "Contacted"
+                                }
+                              }
+                            },
+                            {
+                              "id": "A6f10K",
+                              "type": "ref",
+                              "ref": "m7rln",
+                              "name": "Replied Item",
+                              "width": "fill_container",
+                              "descendants": {
+                                "fJoHk": {
+                                  "content": "Replied"
+                                }
+                              }
                             }
-                          }
-                        },
-                        {
-                          "id": "RMrS2",
-                          "type": "ref",
-                          "ref": "m7rln",
-                          "name": "Drafted Item",
-                          "width": "fill_container",
-                          "descendants": {
-                            "fJoHk": {
-                              "content": "Drafted"
-                            }
-                          }
-                        },
-                        {
-                          "id": "qkUIe",
-                          "type": "ref",
-                          "ref": "p6pQs",
-                          "name": "Contacted Item",
-                          "width": "fill_container",
-                          "descendants": {
-                            "fJoHk": {
-                              "content": "Contacted"
-                            }
-                          }
-                        },
-                        {
-                          "id": "A6f10K",
-                          "type": "ref",
-                          "ref": "m7rln",
-                          "name": "Replied Item",
-                          "width": "fill_container",
-                          "descendants": {
-                            "fJoHk": {
-                              "content": "Replied"
-                            }
-                          }
+                          ]
                         }
                       ]
                     },
@@ -5951,6 +5960,77 @@
                       "fontWeight": "normal",
                       "lineHeight": 1.3333,
                       "content": "Alert dialog"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yvYHJ",
+                  "name": "Tooltip Spec",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aY6hi",
+                      "name": "Tooltip",
+                      "effect": [
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000000f",
+                          "offset": {
+                            "x": 0,
+                            "y": 2
+                          },
+                          "blur": 3.5
+                        },
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000001a",
+                          "offset": {
+                            "x": 0,
+                            "y": 4
+                          },
+                          "blur": 5.25
+                        }
+                      ],
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$--background",
+                      "cornerRadius": "$--radius-md",
+                      "reusable": true,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WRpK9",
+                          "name": "Tooltip Text",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "500",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Tooltip"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "izS3D",
+                      "name": "Spec Caption",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.3333,
+                      "content": "Tooltip (kit, rebound) · on hover and focus"
                     }
                   ]
                 }
@@ -9902,6 +9982,1030 @@
                   "fontWeight": "normal",
                   "lineHeight": 1.4285714285714286,
                   "content": "At 360 px the nav collapses into a `menu` icon button that opens a Sheet with the same links. Add prospect stays visible as an icon button (44 px). The demo notice wraps onto 2–3 lines and stays first.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "X1BRc",
+          "x": 0,
+          "y": 8447,
+          "name": "Components/#3 #4 #5 Stage and counter",
+          "width": 1280,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "Ji3hc",
+              "name": "Stage Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "#3 Stage badge · #4 Stage menu · #5 Character counter"
+            },
+            {
+              "type": "text",
+              "id": "fWmlu",
+              "name": "Stage Intro",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Stage badges are neutral outline badges: the icon and the word carry the stage, never colour. The stage menu trigger is a 40 px button (badge + chevron); the stage changes only when an item is clicked.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "wPBjw",
+              "name": "#3 Stage badges Spec",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B7QzM",
+                  "name": "Stage Badges",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "zSh0u",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/New",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "circle-dashed"
+                        },
+                        "T1Nu9": {
+                          "content": "New"
+                        }
+                      }
+                    },
+                    {
+                      "id": "gIeeS",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/Drafted",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "pen-line"
+                        },
+                        "T1Nu9": {
+                          "content": "Drafted"
+                        }
+                      }
+                    },
+                    {
+                      "id": "bTdOK",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/Contacted",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "mail"
+                        },
+                        "T1Nu9": {
+                          "content": "Contacted"
+                        }
+                      }
+                    },
+                    {
+                      "id": "H1Y00e",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/Replied",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "reply"
+                        },
+                        "T1Nu9": {
+                          "content": "Replied"
+                        }
+                      }
+                    },
+                    {
+                      "id": "RLLnS",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/Meeting",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "calendar"
+                        },
+                        "T1Nu9": {
+                          "content": "Meeting"
+                        }
+                      }
+                    },
+                    {
+                      "id": "UpfR5",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/Won",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "trophy"
+                        },
+                        "T1Nu9": {
+                          "content": "Won"
+                        }
+                      }
+                    },
+                    {
+                      "id": "VzJhw",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KRZAS",
+                      "name": "#3 Stage badge/Lost",
+                      "descendants": {
+                        "jBUbr": {
+                          "enabled": true,
+                          "icon": "circle-x"
+                        },
+                        "T1Nu9": {
+                          "content": "Lost"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "yZamS",
+                  "name": "Spec Caption",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#3 Stage badge/<Stage> · pipeline order · Badge/Outline + Lucide icon (aria-hidden) + text"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W22RU",
+              "name": "#4 Stage menu Spec",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "R2l3MA",
+                  "name": "Stage Menu Row",
+                  "gap": 64,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "v6YCGy",
+                      "name": "#4 Stage menu/Closed",
+                      "height": 40,
+                      "cornerRadius": "$--radius-md",
+                      "reusable": true,
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        8
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "q4zIHw",
+                          "type": "ref",
+                          "ref": "bTdOK",
+                          "name": "Stage Badge"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "Q3F79",
+                          "name": "Chevron",
+                          "width": 16,
+                          "height": 16,
+                          "library": "lucide",
+                          "icon": "chevron-down",
+                          "fill": "$--muted-foreground"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AWAwH",
+                      "name": "#4 Stage menu/Open",
+                      "reusable": true,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "B5xe8G",
+                          "type": "ref",
+                          "ref": "v6YCGy",
+                          "name": "Trigger",
+                          "fill": "$--accent"
+                        },
+                        {
+                          "id": "FsXnU",
+                          "type": "ref",
+                          "ref": "TInB1",
+                          "name": "Stage Menu",
+                          "descendants": {
+                            "zLKJ0": {
+                              "type": "frame",
+                              "id": "q6EJN",
+                              "name": "Menu Items",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "NpVPL",
+                                  "type": "ref",
+                                  "ref": "m7rln",
+                                  "name": "New Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "New"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "wcNEb",
+                                  "type": "ref",
+                                  "ref": "m7rln",
+                                  "name": "Drafted Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "Drafted"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "HkP4p",
+                                  "type": "ref",
+                                  "ref": "p6pQs",
+                                  "name": "Contacted Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "Contacted"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "X7T2T",
+                                  "type": "ref",
+                                  "ref": "m7rln",
+                                  "name": "Replied Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "Replied"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "uSPB5",
+                                  "type": "ref",
+                                  "ref": "m7rln",
+                                  "name": "Meeting Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "Meeting"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "dvw3c",
+                                  "type": "ref",
+                                  "ref": "m7rln",
+                                  "name": "Won Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "Won"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "o7fBe",
+                                  "type": "ref",
+                                  "ref": "m7rln",
+                                  "name": "Lost Item",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "fJoHk": {
+                                      "content": "Lost"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X2Ruil",
+                      "name": "Stage Menu Note",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "p4TTqP",
+                          "name": "Note Title",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Accessibility"
+                        },
+                        {
+                          "type": "text",
+                          "id": "j5CMh",
+                          "name": "Note Body",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Trigger: aria-haspopup=\"menu\", accessible name \"Change stage for {prospect name}\" (e.g. \"Change stage for Lena Ortiz\"). Menu: DropdownMenuRadioGroup in pipeline order, the current stage checked (aria-checked). Arrow keys move, Enter or Space selects, Esc closes and returns focus to the trigger.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "X5IRPn",
+                  "name": "Spec Caption",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#4 Stage menu/Closed (Contacted) · #4 Stage menu/Open"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iGZMC",
+              "name": "#5 Character counter Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HgXXg",
+                  "name": "Counter Components",
+                  "gap": 48,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KaCcc",
+                      "name": "#5 Character counter/Normal",
+                      "reusable": true,
+                      "layout": "vertical",
+                      "gap": 2,
+                      "justifyContent": "end",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ugpMW",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Message Row",
+                          "enabled": false,
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "n7tJo",
+                              "name": "Icon",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "circle-alert",
+                              "fill": "$--destructive"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E22ERI",
+                              "name": "Message",
+                              "fill": "$--destructive",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "lineHeight": 1.3333,
+                              "content": "2,104 characters over the limit"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xEwQo",
+                          "name": "Count",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "1,234 / 10,000"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "otzXP",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KaCcc",
+                      "name": "#5 Character counter/Near limit",
+                      "descendants": {
+                        "xEwQo": {
+                          "content": "9,412 / 10,000",
+                          "fill": "$--foreground",
+                          "fontWeight": "600"
+                        }
+                      }
+                    },
+                    {
+                      "id": "BbfYd",
+                      "type": "ref",
+                      "reusable": true,
+                      "ref": "KaCcc",
+                      "name": "#5 Character counter/Over limit",
+                      "descendants": {
+                        "ugpMW": {
+                          "enabled": true
+                        },
+                        "n7tJo": {
+                          "enabled": true
+                        },
+                        "E22ERI": {
+                          "enabled": true
+                        },
+                        "xEwQo": {
+                          "content": "12,104 / 10,000",
+                          "fill": "$--destructive",
+                          "fontWeight": "600"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "ljl3D",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "#5 Character counter/Normal · /Near limit (within 10%) · /Over limit. Caption 12/16, tabular numbers (font-variant-numeric: tabular-nums), right-aligned under the field. Linked to the field by aria-describedby; a polite live region announces only on entering near-limit and over-limit.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "wQ1uu",
+                  "name": "Counter Field States",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pf40N",
+                      "name": "Counter State Cell",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "hfY4z",
+                          "type": "ref",
+                          "ref": "smvjs",
+                          "name": "Company details Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NjOmV": {
+                              "content": "Company details"
+                            },
+                            "DQvmh": {
+                              "content": "Northwind Bakery is a two-site bakery in Leeds run by Lena Ortiz. They supply three cafés and want more wholesale orders before spring."
+                            },
+                            "wqZQA": {
+                              "content": ""
+                            },
+                            "s799Y": {
+                              "type": "frame",
+                              "id": "Xht7l",
+                              "name": "Counter Slot",
+                              "layout": "vertical",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "id": "ol6Vq",
+                                  "type": "ref",
+                                  "ref": "KaCcc",
+                                  "name": "Counter"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "KXlff",
+                          "name": "Cell Caption",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "Normal · 1,234",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iPlf2",
+                      "name": "Counter State Cell",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "fqvIL",
+                          "type": "ref",
+                          "ref": "smvjs",
+                          "name": "Company details Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NjOmV": {
+                              "content": "Company details"
+                            },
+                            "DQvmh": {
+                              "content": "Northwind Bakery is a two-site bakery in Leeds run by Lena Ortiz. They supply three cafés and want more wholesale orders before spring."
+                            },
+                            "wqZQA": {
+                              "content": ""
+                            },
+                            "s799Y": {
+                              "type": "frame",
+                              "id": "VQvcN",
+                              "name": "Counter Slot",
+                              "layout": "vertical",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "id": "wUmTt",
+                                  "type": "ref",
+                                  "ref": "otzXP",
+                                  "name": "Counter"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "gAwiI",
+                          "name": "Cell Caption",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "Near limit · 9,412",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pY2Y6",
+                      "name": "Counter State Cell",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "xX2f2",
+                          "type": "ref",
+                          "ref": "smvjs",
+                          "name": "Company details Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NjOmV": {
+                              "content": "Company details"
+                            },
+                            "DQvmh": {
+                              "content": "Northwind Bakery is a two-site bakery in Leeds run by Lena Ortiz. They supply three cafés and want more wholesale orders before spring."
+                            },
+                            "wqZQA": {
+                              "content": ""
+                            },
+                            "s799Y": {
+                              "type": "frame",
+                              "id": "UFnRh",
+                              "name": "Counter Slot",
+                              "layout": "vertical",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "id": "OwyW1",
+                                  "type": "ref",
+                                  "ref": "otzXP",
+                                  "name": "Counter",
+                                  "descendants": {
+                                    "xEwQo": {
+                                      "content": "10,000 / 10,000"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "CuEVI",
+                          "name": "Cell Caption",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "At the limit · 10,000 (near style, not an error)",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mJhhH",
+                      "name": "Counter State Cell",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "W7oCl",
+                          "type": "ref",
+                          "ref": "smvjs",
+                          "name": "Company details Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "NjOmV": {
+                              "content": "Company details"
+                            },
+                            "m237A": {
+                              "stroke": "$--destructive"
+                            },
+                            "DQvmh": {
+                              "content": "Northwind Bakery is a two-site bakery in Leeds run by Lena Ortiz. They supply three cafés and want more wholesale orders before spring."
+                            },
+                            "wqZQA": {
+                              "content": ""
+                            },
+                            "s799Y": {
+                              "type": "frame",
+                              "id": "WTfz3",
+                              "name": "Counter Slot",
+                              "layout": "vertical",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "id": "gMJ3s",
+                                  "type": "ref",
+                                  "ref": "BbfYd",
+                                  "name": "Counter"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "IRbLv",
+                          "name": "Cell Caption",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "Over the limit · 12,104",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XgI5Y",
+              "name": "#4 State variations Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GGvUn",
+                  "name": "Stage Menu States",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "m96cyj",
+                      "name": "Focused item Cell",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "y3jCPL",
+                          "type": "ref",
+                          "ref": "AWAwH",
+                          "name": "Stage menu — focused item",
+                          "descendants": {
+                            "X7T2T": {
+                              "fill": "$--accent"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "T0tkc",
+                          "name": "Cell Caption",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "Keyboard focus on Replied (--accent highlight); Contacted stays checked"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AomVi",
+                      "name": "Pending Cell",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "KZMPl",
+                          "type": "ref",
+                          "ref": "v6YCGy",
+                          "name": "Stage menu — pending",
+                          "opacity": 0.5,
+                          "descendants": {
+                            "Q3F79": {
+                              "icon": "loader-circle"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "YAcRc",
+                          "name": "Cell Caption",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "Pending: trigger disabled, aria-busy, Spinner replaces the chevron"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AUUWP",
+                      "name": "Error toast Cell",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "ClCjv",
+                          "type": "ref",
+                          "ref": "plkv0",
+                          "name": "Stage change error Toast",
+                          "width": 420,
+                          "descendants": {
+                            "ePJic": {
+                              "icon": "circle-alert",
+                              "fill": "$--destructive"
+                            },
+                            "FQzjK": {
+                              "content": "Couldn't change the stage. Try again."
+                            },
+                            "lgSBM": {
+                              "enabled": false
+                            },
+                            "NAiIx": {
+                              "enabled": true
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "W1zNg",
+                          "name": "Cell Caption",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "Error: stage unchanged (badge keeps the old stage); Retry repeats the same change"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BvpBQ",
+              "name": "Long text check Spec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jpbi4",
+                  "name": "Long Text Row",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Dm6hD",
+                      "name": "List Cell 240",
+                      "width": 240,
+                      "height": 56,
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$--background",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SxOKz",
+                          "name": "Company Name Box",
+                          "width": "fill_container",
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "w7gqT",
+                              "name": "Company Name",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Northwind…"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "jQWPI",
+                          "type": "ref",
+                          "ref": "v6YCGy",
+                          "name": "Stage Trigger"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ntGdy",
+                      "name": "Tooltip Column",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "UvbTk",
+                          "type": "ref",
+                          "ref": "aY6hi",
+                          "name": "Full name Tooltip",
+                          "descendants": {
+                            "WRpK9": {
+                              "content": "Northwind Bakery and Artisan Bread Wholesale Cooperative Ltd"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "P3Rgt",
+                          "name": "Tooltip Caption",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3333,
+                          "content": "The full name stays reachable: title attribute and a Tooltip on hover/focus; the record page shows it in full."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "el7ja",
+                  "name": "Spec Caption",
+                  "width": "fill_container",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.3333,
+                  "content": "Long-text check (Review Focus 1): 60-character company name in a 240 px list cell. The name truncates (min-w-0 truncate); the stage trigger never shrinks (shrink-0).",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K0gui",
+              "name": "Notes — #3/#4/#5",
+              "width": "fill_container",
+              "fill": "$--muted",
+              "cornerRadius": "$--radius-lg",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DNrIL",
+                  "name": "Notes Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "Notes — #3/#4/#5 · 360 px"
+                },
+                {
+                  "type": "text",
+                  "id": "yreci",
+                  "name": "Notes Body",
+                  "width": "fill_container",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "At 360 px the trigger stays at least 44 px tall and the menu opens as a full-width bottom-aligned dropdown. The counter sits under the field and wraps under the error text.",
                   "textGrowth": "fixed-width"
                 }
               ]
