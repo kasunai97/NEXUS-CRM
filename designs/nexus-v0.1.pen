@@ -11011,6 +11011,359 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "rqgm4",
+          "x": 0,
+          "y": 10119,
+          "name": "Components/#6 #7 #10 Suggestion, generation, copy",
+          "width": 1280,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "PoSpT",
+              "name": "Sugg Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "#6 Suggestion panel · #7 Generation button · #10 Copy"
+            },
+            {
+              "type": "text",
+              "id": "izIDn",
+              "name": "Sugg Intro",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Unsaved model output lives only in the browser and is always marked Suggested three ways: a dashed --suggested border, the --suggested-surface tint, and the sparkles \"Suggested\" badge with status text. Saved content is plain: solid --border, white, a check \"Saved\" badge.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "KQRVA",
+              "name": "Suggested Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dsAKG",
+                  "name": "#6 Suggestion panel/Suggested",
+                  "width": 760,
+                  "stroke": "$--suggested",
+                  "strokeWidth": 1.5,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    6,
+                    4
+                  ],
+                  "fill": "$--suggested-surface",
+                  "cornerRadius": "$--radius-lg",
+                  "reusable": true,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IhLH1",
+                      "name": "Header Row",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "GG4cM",
+                          "type": "ref",
+                          "ref": "KRZAS",
+                          "name": "Status Badge",
+                          "fill": "$--background",
+                          "stroke": "$--suggested",
+                          "descendants": {
+                            "jBUbr": {
+                              "enabled": true,
+                              "icon": "sparkles",
+                              "fill": "$--suggested-foreground"
+                            },
+                            "T1Nu9": {
+                              "content": "Suggested",
+                              "fill": "$--suggested-foreground"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "khxjv",
+                          "name": "Status Text",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Suggested: not saved yet"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t3hYMY",
+                      "name": "Content Slot",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "slot": [],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "d8RgoM",
+                          "name": "Subject Block",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "izaZC",
+                              "name": "Subject Label",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333,
+                              "content": "Subject"
+                            },
+                            {
+                              "type": "text",
+                              "id": "i9Qz7p",
+                              "name": "Subject Text",
+                              "width": "fill_container",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Rye and spelt launch for your café customers",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YHMcv",
+                          "name": "Body Block",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cYP2m",
+                              "name": "Body Label",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3333,
+                              "content": "Body"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Pssmd",
+                              "name": "Body Text",
+                              "width": "fill_container",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Hi Lena, six cafés already serve your bread, so the spring rye and spelt range has a ready audience. I help owner-run bakeries plan short email and Instagram campaigns around launches like this, so the work doesn't land on the 5 a.m. shift. Would a 20-minute call next week be useful to sketch a launch plan for your wholesale customers? Best, Sam",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OcJ0t",
+                      "name": "Action Bar",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "slot": [
+                        "S7AEs",
+                        "OAW8l",
+                        "LrJ64"
+                      ],
+                      "children": [
+                        {
+                          "id": "npidS",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Save Button",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "check"
+                            },
+                            "qt3YF": {
+                              "content": "Save"
+                            }
+                          }
+                        },
+                        {
+                          "id": "TfEka",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Discard Button",
+                          "descendants": {
+                            "okjDT": {
+                              "icon": "x"
+                            },
+                            "lNK27": {
+                              "content": "Discard"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VHi6c",
+                          "name": "Action Spacer",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "id": "FLG9J",
+                          "type": "ref",
+                          "ref": "LrJ64",
+                          "name": "Regenerate Button",
+                          "descendants": {
+                            "UYdHH": {
+                              "icon": "refresh-cw"
+                            },
+                            "K3MKe": {
+                              "content": "Regenerate"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UKuHc",
+                  "name": "Suggested Notes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GG85G",
+                      "name": "SN Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "#6 Suggestion panel/Suggested"
+                    },
+                    {
+                      "type": "text",
+                      "id": "O7vNhF",
+                      "name": "SN Body",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "760 wide (record main column), 24 padding, --radius-lg. Body is plain text: no links, no Markdown, no HTML (rendered as text nodes; URLs stay inert). Status text values exactly: \"Generating…\" (streaming), \"Suggested: not saved yet\" (suggested), \"Saved\" (saved). Callers add Replace to the Action Bar slot.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zIdT5",
+              "name": "Saved Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "hcFYK",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "dsAKG",
+                  "name": "#6 Suggestion panel/Saved",
+                  "fill": "$--background",
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeDash": [],
+                  "descendants": {
+                    "GG4cM": {
+                      "stroke": "$--border"
+                    },
+                    "khxjv": {
+                      "content": "Saved 3 days ago"
+                    },
+                    "npidS": {
+                      "enabled": false
+                    },
+                    "TfEka": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "Au0bJ",
+                  "name": "Saved Notes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zvLYt",
+                      "name": "SV Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "#6 Suggestion panel/Saved"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yCMRM",
+                      "name": "SV Body",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Shown next to Suggested so the difference is checkable: solid 1 px --border instead of dashed, white instead of tint, check \"Saved\" instead of sparkles \"Suggested\". Regenerate on saved content opens a new Suggested panel next to it; it never overwrites (only Replace does).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
