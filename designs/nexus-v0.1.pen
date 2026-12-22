@@ -16004,9 +16004,9 @@
               "width": "fill_container",
               "gap": 24,
               "padding": [
-                80,
+                48,
                 64,
-                64,
+                24,
                 64
               ],
               "children": [
@@ -16226,6 +16226,37 @@
                         },
                         {
                           "type": "frame",
+                          "id": "vFg6z",
+                          "name": "Annotation",
+                          "stroke": "#C026D3",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "strokeDash": [
+                            3,
+                            2
+                          ],
+                          "fill": "#FDF4FF",
+                          "cornerRadius": 4,
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VgCH9",
+                              "name": "Annotation Text",
+                              "fill": "#86198F",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4545454545454546,
+                              "content": "Disabled + aria-busy from the click until success or error (no double start)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "BKs4q",
                           "name": "Proof",
                           "width": "fill_container",
@@ -16294,37 +16325,6 @@
                                   "content": "[Assumes RFC-002 recommendation]"
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "vFg6z",
-                          "name": "Annotation",
-                          "stroke": "#C026D3",
-                          "strokeWidth": 1,
-                          "strokeAlignment": "inner",
-                          "strokeDash": [
-                            3,
-                            2
-                          ],
-                          "fill": "#FDF4FF",
-                          "cornerRadius": 4,
-                          "padding": [
-                            2,
-                            6
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "VgCH9",
-                              "name": "Annotation Text",
-                              "fill": "#86198F",
-                              "fontFamily": "$--font-sans",
-                              "fontSize": 11,
-                              "fontWeight": "600",
-                              "lineHeight": 1.4545454545454546,
-                              "content": "Disabled + aria-busy from the click until success or error (no double start)"
                             }
                           ]
                         }
@@ -16985,9 +16985,9 @@
               "width": "fill_container",
               "gap": 24,
               "padding": [
-                80,
+                48,
                 64,
-                64,
+                24,
                 64
               ],
               "children": [
@@ -17083,7 +17083,7 @@
                                   "fontSize": 16,
                                   "fontWeight": "500",
                                   "lineHeight": 1.5,
-                                  "content": "Setting up your demo…"
+                                  "content": "Starting…"
                                 }
                               }
                             },
@@ -17220,6 +17220,57 @@
                         },
                         {
                           "type": "frame",
+                          "id": "vilA1",
+                          "name": "Status Region",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "P0bqv",
+                              "name": "Status Text",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Setting up your demo…"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qFLeU",
+                          "name": "Annotation",
+                          "stroke": "#C026D3",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "strokeDash": [
+                            3,
+                            2
+                          ],
+                          "fill": "#FDF4FF",
+                          "cornerRadius": 4,
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NChDt",
+                              "name": "Annotation Text",
+                              "fill": "#86198F",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4545454545454546,
+                              "content": "\"Setting up your demo…\" is a polite live region (role=status) · button stays disabled + aria-busy"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "R9BFC0",
                           "name": "Proof",
                           "width": "fill_container",
@@ -17288,37 +17339,6 @@
                                   "content": "[Assumes RFC-002 recommendation]"
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "qFLeU",
-                          "name": "Annotation",
-                          "stroke": "#C026D3",
-                          "strokeWidth": 1,
-                          "strokeAlignment": "inner",
-                          "strokeDash": [
-                            3,
-                            2
-                          ],
-                          "fill": "#FDF4FF",
-                          "cornerRadius": 4,
-                          "padding": [
-                            2,
-                            6
-                          ],
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "NChDt",
-                              "name": "Annotation Text",
-                              "fill": "#86198F",
-                              "fontFamily": "$--font-sans",
-                              "fontSize": 11,
-                              "fontWeight": "600",
-                              "lineHeight": 1.4545454545454546,
-                              "content": "Polite live region (role=status) announces \"Setting up your demo…\" · button stays disabled"
                             }
                           ]
                         }
@@ -17891,6 +17911,3908 @@
                   ]
                 }
               ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zj8wQ",
+          "x": 2720,
+          "y": 2124,
+          "name": "Screen/Landing — start error",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--background",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "GO5Mh",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "ZWuP8",
+              "name": "Public Header",
+              "width": "fill_container",
+              "height": 64,
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "padding": [
+                0,
+                64
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GERcr",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "FQz2k",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BOqD4",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "ZA1FL",
+                  "type": "ref",
+                  "ref": "qb8Jy",
+                  "name": "Owner sign-in Link",
+                  "descendants": {
+                    "zz3aw": {
+                      "content": "Owner sign-in"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FOzGi",
+              "name": "Hero",
+              "width": "fill_container",
+              "gap": 24,
+              "padding": [
+                48,
+                64,
+                24,
+                64
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "j9Ory",
+                  "name": "Hero Copy",
+                  "width": 520,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TSEBv",
+                      "name": "Hero Headline",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-display",
+                      "fontSize": 56,
+                      "fontWeight": "600",
+                      "letterSpacing": -1,
+                      "lineHeight": 1.1428571428571428,
+                      "content": "Outreach grounded in what you actually know.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NYBg2",
+                      "name": "Hero Supporting",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM is a sales copilot for freelance marketers. Paste a prospect's profile and get a research brief checked against your own notes, a first-touch email and follow-ups. You edit everything, and you send it yourself.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X4tFw",
+                      "name": "CTA Group",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": [
+                        8,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WhWkB",
+                          "name": "CTA Row",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "id": "UC9N4",
+                              "type": "ref",
+                              "ref": "S7AEs",
+                              "name": "Try the demo Button",
+                              "height": 48,
+                              "padding": [
+                                12,
+                                20
+                              ],
+                              "descendants": {
+                                "zjkJi": {
+                                  "type": "text",
+                                  "id": "t9CcK",
+                                  "name": "Label",
+                                  "fill": "$--primary-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.5,
+                                  "content": "Try the demo"
+                                },
+                                "qt3YF": {
+                                  "type": "icon",
+                                  "id": "SAVym",
+                                  "name": "Icon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "arrow-right",
+                                  "fill": "$--primary-foreground"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "X1d3LW",
+                              "name": "Turnstile Column",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "KZRxs",
+                                  "name": "Turnstile Widget",
+                                  "width": 300,
+                                  "height": 65,
+                                  "stroke": "#E0E0E0",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "fill": "#FAFAFA",
+                                  "cornerRadius": 4,
+                                  "gap": 12,
+                                  "padding": [
+                                    0,
+                                    12,
+                                    0,
+                                    16
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "aifBP",
+                                      "name": "Turnstile Checkbox",
+                                      "width": 24,
+                                      "height": 24,
+                                      "stroke": "#8B8B94",
+                                      "strokeWidth": 2,
+                                      "strokeAlignment": "inner",
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 3
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "KOuPg",
+                                      "name": "Turnstile Label",
+                                      "width": "fill_container",
+                                      "fill": "#232323",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "content": "Verify you are human",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "n8FaC",
+                                      "name": "Turnstile Brand",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "EOUa1",
+                                          "name": "Turnstile Brand Name",
+                                          "fill": "#404040",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 11,
+                                          "fontWeight": "700",
+                                          "content": "Cloudflare"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "kPYXb",
+                                          "name": "Turnstile Brand Links",
+                                          "fill": "#5C5C5C",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 9,
+                                          "fontWeight": "normal",
+                                          "content": "Privacy · Terms"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ftwW6",
+                                  "name": "Annotation RFC-003",
+                                  "stroke": "#C026D3",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "strokeDash": [
+                                    3,
+                                    2
+                                  ],
+                                  "fill": "#FDF4FF",
+                                  "cornerRadius": 4,
+                                  "gap": 4,
+                                  "padding": [
+                                    2,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Prr2E",
+                                      "name": "Annotation Text",
+                                      "fill": "#86198F",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 11,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.4545454545454546,
+                                      "content": "[Assumes RFC-003 recommendation]"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lvoJR",
+                          "type": "ref",
+                          "ref": "H6tIwN",
+                          "name": "Start Error Alert",
+                          "width": "fill_container",
+                          "descendants": {
+                            "KwCct": {
+                              "content": "Couldn't start the demo. Try again in a minute."
+                            },
+                            "yPX1r": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kc4kY",
+                          "name": "Annotation",
+                          "stroke": "#C026D3",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "strokeDash": [
+                            3,
+                            2
+                          ],
+                          "fill": "#FDF4FF",
+                          "cornerRadius": 4,
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "B2C8xo",
+                              "name": "Annotation Text",
+                              "fill": "#86198F",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4545454545454546,
+                              "content": "role=alert · Try the demo enabled again · widget resets for a fresh token"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "r3SCnJ",
+                          "name": "Proof",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CSZwd",
+                              "name": "Proof Row",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "brxoZ",
+                                  "name": "Proof Icon",
+                                  "width": 14,
+                                  "height": 14,
+                                  "library": "lucide",
+                                  "icon": "shield-check",
+                                  "fill": "$--muted-foreground"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "OoR2o",
+                                  "name": "Proof Line",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3333333333333333,
+                                  "content": "No sign-up. Your own copy of synthetic demo data, deleted within 14 days."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "M9bzhs",
+                              "name": "Annotation RFC-002",
+                              "stroke": "#C026D3",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "strokeDash": [
+                                3,
+                                2
+                              ],
+                              "fill": "#FDF4FF",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mvev4",
+                                  "name": "Annotation Text",
+                                  "fill": "#86198F",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4545454545454546,
+                                  "content": "[Assumes RFC-002 recommendation]"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zlze1",
+                  "name": "Hero Visual",
+                  "width": 608,
+                  "height": 600,
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RIHhY",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Record Card",
+                      "width": 488,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#18181B14",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$--background",
+                      "cornerRadius": "$--radius-lg",
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "k7rQap",
+                          "name": "Record Header",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            16,
+                            20
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TnJIW",
+                              "name": "Record Title",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "JQAg3",
+                                  "name": "Prospect Name",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 18,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.5555555555555556,
+                                  "content": "Lena Ortiz"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XXJdy",
+                                  "name": "Prospect Meta",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5384615384615385,
+                                  "content": "Northwind Bakery · Owner"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "SlrBX",
+                              "type": "ref",
+                              "ref": "v6YCGy",
+                              "name": "Stage Menu"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Pf8j4",
+                          "name": "Record Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 20,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Y3g2z",
+                              "name": "Brief Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "Research brief"
+                            },
+                            {
+                              "id": "z14YXs",
+                              "type": "ref",
+                              "ref": "dsAKG",
+                              "name": "Brief Panel",
+                              "width": "fill_container",
+                              "padding": 20,
+                              "descendants": {
+                                "t3hYMY": {
+                                  "type": "frame",
+                                  "id": "ra0TB",
+                                  "name": "Brief Content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 12,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "s9VHV6",
+                                      "name": "Fixed Line",
+                                      "width": "fill_container",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "vsUWn",
+                                          "name": "Fixed Line Icon",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "info",
+                                          "fill": "$--muted-foreground"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "OtCVk",
+                                          "name": "Fixed Line Text",
+                                          "width": "fill_container",
+                                          "fill": "$--muted-foreground",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 12,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.3333333333333333,
+                                          "content": "No recent signals verified. Based only on information you provided.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "PuYP5",
+                                      "name": "Verified Section",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "QMqth",
+                                          "name": "Section Label",
+                                          "fill": "$--muted-foreground",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 12,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3333333333333333,
+                                          "content": "Verified from your input"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "zdXcK",
+                                          "name": "Verified Item",
+                                          "width": "fill_container",
+                                          "stroke": "$--verified",
+                                          "strokeWidth": {
+                                            "left": 3
+                                          },
+                                          "fill": "#FFFFFF",
+                                          "layout": "vertical",
+                                          "gap": 6,
+                                          "padding": [
+                                            10,
+                                            14
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "nwp64",
+                                              "name": "Verified Header",
+                                              "gap": 6,
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "icon",
+                                                  "id": "Y6dFd8",
+                                                  "name": "Verified Icon",
+                                                  "width": 16,
+                                                  "height": 16,
+                                                  "library": "lucide",
+                                                  "icon": "circle-check",
+                                                  "fill": "$--verified-foreground"
+                                                },
+                                                {
+                                                  "type": "text",
+                                                  "id": "mWnO9",
+                                                  "name": "Verified Label",
+                                                  "fill": "$--verified-foreground",
+                                                  "fontFamily": "$--font-sans",
+                                                  "fontSize": 12,
+                                                  "fontWeight": "600",
+                                                  "content": "Verified"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "ywR4U",
+                                              "name": "Verified Fact",
+                                              "width": "fill_container",
+                                              "fill": "$--foreground",
+                                              "fontFamily": "$--font-sans",
+                                              "fontSize": 14,
+                                              "fontWeight": "500",
+                                              "lineHeight": 1.4285714285714286,
+                                              "content": "Supplies wholesale bread to six independent cafés",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "H3K3gL",
+                                              "name": "Verified Quote",
+                                              "width": "fill_container",
+                                              "fill": "$--verified-surface",
+                                              "cornerRadius": "$--radius-sm",
+                                              "padding": [
+                                                6,
+                                                10
+                                              ],
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "id": "B6jZd",
+                                                  "name": "Verified Quote Text",
+                                                  "width": "fill_container",
+                                                  "fill": "$--verified-foreground",
+                                                  "fontFamily": "$--font-sans",
+                                                  "fontSize": 12,
+                                                  "fontWeight": "normal",
+                                                  "lineHeight": 1.3333333333333333,
+                                                  "content": "Source: “supply wholesale bread to six independent cafés”",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "LKeBv",
+                                      "name": "Inferred Section",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "JP3tr",
+                                          "name": "Section Label",
+                                          "fill": "$--muted-foreground",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 12,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3333333333333333,
+                                          "content": "Inferred (not verified)"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "YRaEe",
+                                          "name": "Inferred Item",
+                                          "width": "fill_container",
+                                          "stroke": "$--inferred-border",
+                                          "strokeWidth": 1,
+                                          "strokeAlignment": "inner",
+                                          "strokeDash": [
+                                            2,
+                                            3
+                                          ],
+                                          "fill": "#FFFFFF",
+                                          "cornerRadius": "$--radius-lg",
+                                          "layout": "vertical",
+                                          "gap": 6,
+                                          "padding": [
+                                            10,
+                                            14
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "OTRkE",
+                                              "name": "Inferred Header",
+                                              "gap": 8,
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "frame",
+                                                  "id": "Rlcx8",
+                                                  "name": "Inferred Badge",
+                                                  "gap": 6,
+                                                  "alignItems": "center",
+                                                  "children": [
+                                                    {
+                                                      "type": "icon",
+                                                      "id": "VgEIo",
+                                                      "name": "Inferred Icon",
+                                                      "width": 16,
+                                                      "height": 16,
+                                                      "library": "lucide",
+                                                      "icon": "circle-question-mark",
+                                                      "fill": "$--muted-foreground"
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "id": "l9s05",
+                                                      "name": "Inferred Label",
+                                                      "fill": "$--muted-foreground",
+                                                      "fontFamily": "$--font-sans",
+                                                      "fontSize": 12,
+                                                      "fontWeight": "600",
+                                                      "content": "Inferred"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "type": "frame",
+                                                  "id": "peHhP",
+                                                  "name": "Source Not Found Chip",
+                                                  "fill": "$--warning-surface",
+                                                  "cornerRadius": "$--radius-sm",
+                                                  "gap": 4,
+                                                  "padding": [
+                                                    2,
+                                                    6
+                                                  ],
+                                                  "alignItems": "center",
+                                                  "children": [
+                                                    {
+                                                      "type": "icon",
+                                                      "id": "NBt3b",
+                                                      "name": "Source Not Found Icon",
+                                                      "width": 12,
+                                                      "height": 12,
+                                                      "library": "lucide",
+                                                      "icon": "triangle-alert",
+                                                      "fill": "$--warning-foreground"
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "id": "i67NY",
+                                                      "name": "Source Not Found Label",
+                                                      "fill": "$--warning-foreground",
+                                                      "fontFamily": "$--font-sans",
+                                                      "fontSize": 12,
+                                                      "fontWeight": "500",
+                                                      "content": "source not found"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "Ta3U4",
+                                              "name": "Inferred Fact",
+                                              "width": "fill_container",
+                                              "fill": "$--muted-foreground",
+                                              "fontFamily": "$--font-sans",
+                                              "fontSize": 14,
+                                              "fontWeight": "normal",
+                                              "lineHeight": 1.4285714285714286,
+                                              "content": "Recently won a regional baking award",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                "npidS/qt3YF": {
+                                  "content": "Save brief"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IQrDg",
+                              "name": "First-touch Section",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                12,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bN4TA",
+                                  "name": "First-touch Heading",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.5,
+                                  "content": "First-touch email"
+                                },
+                                {
+                                  "id": "w2y0XJ",
+                                  "type": "ref",
+                                  "ref": "ogC9Z",
+                                  "name": "First-touch Generation Button",
+                                  "descendants": {
+                                    "BqkrO/qt3YF": {
+                                      "content": "Generate first-touch email"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "qcaUN",
+                      "x": 0,
+                      "y": 500,
+                      "name": "Crop Fade",
+                      "width": 608,
+                      "height": 100,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF00",
+                            "position": 0
+                          },
+                          {
+                            "color": "#FFFFFF",
+                            "position": 1
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "xd1dy",
+                      "x": 437,
+                      "y": 313,
+                      "name": "Callout Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "ZL8Lr",
+                      "x": 440,
+                      "y": 316,
+                      "name": "Callout Line",
+                      "width": 72,
+                      "height": 1,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "alz70",
+                      "x": 516,
+                      "y": 308,
+                      "name": "Callout Verified",
+                      "width": 92,
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mHLkp",
+                          "name": "Callout Text",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3333333333333333,
+                          "content": "Quote found in your input",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "ZrwqD",
+                      "x": 437,
+                      "y": 404,
+                      "name": "Callout Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Mm7Yw",
+                      "x": 440,
+                      "y": 407,
+                      "name": "Callout Line",
+                      "width": 72,
+                      "height": 1,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X6iP2",
+                      "x": 516,
+                      "y": 399,
+                      "name": "Callout Inferred",
+                      "width": 92,
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EfZ34",
+                          "name": "Callout Text",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3333333333333333,
+                          "content": "Not in your input, so marked Inferred",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gbsVa",
+          "x": 0,
+          "y": 2924,
+          "name": "Screen/Landing — captcha unavailable",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--background",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "pT6FO",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "jU06d",
+              "name": "Public Header",
+              "width": "fill_container",
+              "height": 64,
+              "stroke": "$--border",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "padding": [
+                0,
+                64
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jRLxt",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "XhN5v",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yLQyL",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "Q5tHqK",
+                  "type": "ref",
+                  "ref": "qb8Jy",
+                  "name": "Owner sign-in Link",
+                  "descendants": {
+                    "zz3aw": {
+                      "content": "Owner sign-in"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cUspc",
+              "name": "Hero",
+              "width": "fill_container",
+              "gap": 24,
+              "padding": [
+                48,
+                64,
+                24,
+                64
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hUCoI",
+                  "name": "Hero Copy",
+                  "width": 520,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uUlnR",
+                      "name": "Hero Headline",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-display",
+                      "fontSize": 56,
+                      "fontWeight": "600",
+                      "letterSpacing": -1,
+                      "lineHeight": 1.1428571428571428,
+                      "content": "Outreach grounded in what you actually know.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dQPP6",
+                      "name": "Hero Supporting",
+                      "width": "fill_container",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM is a sales copilot for freelance marketers. Paste a prospect's profile and get a research brief checked against your own notes, a first-touch email and follow-ups. You edit everything, and you send it yourself.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Sdf9h",
+                      "name": "CTA Group",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": [
+                        8,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "sYTfC",
+                          "name": "CTA Row",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "id": "IM9qf",
+                              "type": "ref",
+                              "ref": "S7AEs",
+                              "name": "Try the demo Button",
+                              "height": 48,
+                              "padding": [
+                                12,
+                                20
+                              ],
+                              "opacity": 0.5,
+                              "descendants": {
+                                "zjkJi": {
+                                  "type": "text",
+                                  "id": "J2NTK",
+                                  "name": "Label",
+                                  "fill": "$--primary-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.5,
+                                  "content": "Try the demo"
+                                },
+                                "qt3YF": {
+                                  "type": "icon",
+                                  "id": "IzR2N",
+                                  "name": "Icon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "arrow-right",
+                                  "fill": "$--primary-foreground"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "RiTPM",
+                              "name": "Turnstile Column",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "mg5W3",
+                                  "name": "Turnstile Unavailable",
+                                  "width": 300,
+                                  "stroke": "$--input",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "strokeDash": [
+                                    4,
+                                    3
+                                  ],
+                                  "fill": "$--surface",
+                                  "cornerRadius": 4,
+                                  "gap": 10,
+                                  "padding": [
+                                    12,
+                                    14
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "XkYoF",
+                                      "name": "Unavailable Icon",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "shield-alert",
+                                      "fill": "$--foreground"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ywSKA",
+                                      "name": "Unavailable Text",
+                                      "width": "fill_container",
+                                      "fill": "$--foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 13,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.5384615384615385,
+                                      "content": "The verification check didn't load. Disable blockers for this page or try again later.",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "bDsmB",
+                                  "name": "Annotation RFC-003",
+                                  "stroke": "#C026D3",
+                                  "strokeWidth": 1,
+                                  "strokeAlignment": "inner",
+                                  "strokeDash": [
+                                    3,
+                                    2
+                                  ],
+                                  "fill": "#FDF4FF",
+                                  "cornerRadius": 4,
+                                  "gap": 4,
+                                  "padding": [
+                                    2,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "xDL2b",
+                                      "name": "Annotation Text",
+                                      "fill": "#86198F",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 11,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1.4545454545454546,
+                                      "content": "[Assumes RFC-003 recommendation]"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "T6htPm",
+                          "name": "Annotation",
+                          "stroke": "#C026D3",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "strokeDash": [
+                            3,
+                            2
+                          ],
+                          "fill": "#FDF4FF",
+                          "cornerRadius": 4,
+                          "padding": [
+                            2,
+                            6
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tq5FT",
+                              "name": "Annotation Text",
+                              "fill": "#86198F",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4545454545454546,
+                              "content": "Proposed copy (CLAUDE.md §8.4) · button disabled, aria-describedby → message"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yKTes",
+                          "name": "Proof",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Fvj9v",
+                              "name": "Proof Row",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "C5aGwA",
+                                  "name": "Proof Icon",
+                                  "width": 14,
+                                  "height": 14,
+                                  "library": "lucide",
+                                  "icon": "shield-check",
+                                  "fill": "$--muted-foreground"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XgoQO",
+                                  "name": "Proof Line",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3333333333333333,
+                                  "content": "No sign-up. Your own copy of synthetic demo data, deleted within 14 days."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "LXWvw",
+                              "name": "Annotation RFC-002",
+                              "stroke": "#C026D3",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "strokeDash": [
+                                3,
+                                2
+                              ],
+                              "fill": "#FDF4FF",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "XRzVY",
+                                  "name": "Annotation Text",
+                                  "fill": "#86198F",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4545454545454546,
+                                  "content": "[Assumes RFC-002 recommendation]"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EnwvU",
+                  "name": "Hero Visual",
+                  "width": 608,
+                  "height": 600,
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "z232I7",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Record Card",
+                      "width": 488,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#18181B14",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "stroke": "$--border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$--background",
+                      "cornerRadius": "$--radius-lg",
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "t1FPnr",
+                          "name": "Record Header",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            16,
+                            20
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "BNCD6",
+                              "name": "Record Title",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "n6EQp",
+                                  "name": "Prospect Name",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 18,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.5555555555555556,
+                                  "content": "Lena Ortiz"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MKSVn",
+                                  "name": "Prospect Meta",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.5384615384615385,
+                                  "content": "Northwind Bakery · Owner"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "SOzjI",
+                              "type": "ref",
+                              "ref": "v6YCGy",
+                              "name": "Stage Menu"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tLhGj",
+                          "name": "Record Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 20,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t7pme",
+                              "name": "Brief Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5,
+                              "content": "Research brief"
+                            },
+                            {
+                              "id": "w34K2V",
+                              "type": "ref",
+                              "ref": "dsAKG",
+                              "name": "Brief Panel",
+                              "width": "fill_container",
+                              "padding": 20,
+                              "descendants": {
+                                "t3hYMY": {
+                                  "type": "frame",
+                                  "id": "WfcOK",
+                                  "name": "Brief Content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 12,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "AjAlY",
+                                      "name": "Fixed Line",
+                                      "width": "fill_container",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "icon",
+                                          "id": "xeMNY",
+                                          "name": "Fixed Line Icon",
+                                          "width": 14,
+                                          "height": 14,
+                                          "library": "lucide",
+                                          "icon": "info",
+                                          "fill": "$--muted-foreground"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "DK8qq",
+                                          "name": "Fixed Line Text",
+                                          "width": "fill_container",
+                                          "fill": "$--muted-foreground",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 12,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.3333333333333333,
+                                          "content": "No recent signals verified. Based only on information you provided.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "pRz5B",
+                                      "name": "Verified Section",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "zsso5",
+                                          "name": "Section Label",
+                                          "fill": "$--muted-foreground",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 12,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3333333333333333,
+                                          "content": "Verified from your input"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "OzmZL",
+                                          "name": "Verified Item",
+                                          "width": "fill_container",
+                                          "stroke": "$--verified",
+                                          "strokeWidth": {
+                                            "left": 3
+                                          },
+                                          "fill": "#FFFFFF",
+                                          "layout": "vertical",
+                                          "gap": 6,
+                                          "padding": [
+                                            10,
+                                            14
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "zIVlg",
+                                              "name": "Verified Header",
+                                              "gap": 6,
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "icon",
+                                                  "id": "M1i3w",
+                                                  "name": "Verified Icon",
+                                                  "width": 16,
+                                                  "height": 16,
+                                                  "library": "lucide",
+                                                  "icon": "circle-check",
+                                                  "fill": "$--verified-foreground"
+                                                },
+                                                {
+                                                  "type": "text",
+                                                  "id": "M9iVHI",
+                                                  "name": "Verified Label",
+                                                  "fill": "$--verified-foreground",
+                                                  "fontFamily": "$--font-sans",
+                                                  "fontSize": 12,
+                                                  "fontWeight": "600",
+                                                  "content": "Verified"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "C71Fi",
+                                              "name": "Verified Fact",
+                                              "width": "fill_container",
+                                              "fill": "$--foreground",
+                                              "fontFamily": "$--font-sans",
+                                              "fontSize": 14,
+                                              "fontWeight": "500",
+                                              "lineHeight": 1.4285714285714286,
+                                              "content": "Supplies wholesale bread to six independent cafés",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "tcMyi",
+                                              "name": "Verified Quote",
+                                              "width": "fill_container",
+                                              "fill": "$--verified-surface",
+                                              "cornerRadius": "$--radius-sm",
+                                              "padding": [
+                                                6,
+                                                10
+                                              ],
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "id": "BdIY9",
+                                                  "name": "Verified Quote Text",
+                                                  "width": "fill_container",
+                                                  "fill": "$--verified-foreground",
+                                                  "fontFamily": "$--font-sans",
+                                                  "fontSize": 12,
+                                                  "fontWeight": "normal",
+                                                  "lineHeight": 1.3333333333333333,
+                                                  "content": "Source: “supply wholesale bread to six independent cafés”",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "wH2GN",
+                                      "name": "Inferred Section",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "BqL8o",
+                                          "name": "Section Label",
+                                          "fill": "$--muted-foreground",
+                                          "fontFamily": "$--font-sans",
+                                          "fontSize": 12,
+                                          "fontWeight": "600",
+                                          "lineHeight": 1.3333333333333333,
+                                          "content": "Inferred (not verified)"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "QZjHj",
+                                          "name": "Inferred Item",
+                                          "width": "fill_container",
+                                          "stroke": "$--inferred-border",
+                                          "strokeWidth": 1,
+                                          "strokeAlignment": "inner",
+                                          "strokeDash": [
+                                            2,
+                                            3
+                                          ],
+                                          "fill": "#FFFFFF",
+                                          "cornerRadius": "$--radius-lg",
+                                          "layout": "vertical",
+                                          "gap": 6,
+                                          "padding": [
+                                            10,
+                                            14
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "jc8Lq",
+                                              "name": "Inferred Header",
+                                              "gap": 8,
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "frame",
+                                                  "id": "jH7Xm",
+                                                  "name": "Inferred Badge",
+                                                  "gap": 6,
+                                                  "alignItems": "center",
+                                                  "children": [
+                                                    {
+                                                      "type": "icon",
+                                                      "id": "o7tMBO",
+                                                      "name": "Inferred Icon",
+                                                      "width": 16,
+                                                      "height": 16,
+                                                      "library": "lucide",
+                                                      "icon": "circle-question-mark",
+                                                      "fill": "$--muted-foreground"
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "id": "eIlEu",
+                                                      "name": "Inferred Label",
+                                                      "fill": "$--muted-foreground",
+                                                      "fontFamily": "$--font-sans",
+                                                      "fontSize": 12,
+                                                      "fontWeight": "600",
+                                                      "content": "Inferred"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "type": "frame",
+                                                  "id": "wv1SY",
+                                                  "name": "Source Not Found Chip",
+                                                  "fill": "$--warning-surface",
+                                                  "cornerRadius": "$--radius-sm",
+                                                  "gap": 4,
+                                                  "padding": [
+                                                    2,
+                                                    6
+                                                  ],
+                                                  "alignItems": "center",
+                                                  "children": [
+                                                    {
+                                                      "type": "icon",
+                                                      "id": "H6V3qc",
+                                                      "name": "Source Not Found Icon",
+                                                      "width": 12,
+                                                      "height": 12,
+                                                      "library": "lucide",
+                                                      "icon": "triangle-alert",
+                                                      "fill": "$--warning-foreground"
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "id": "w8rSM",
+                                                      "name": "Source Not Found Label",
+                                                      "fill": "$--warning-foreground",
+                                                      "fontFamily": "$--font-sans",
+                                                      "fontSize": 12,
+                                                      "fontWeight": "500",
+                                                      "content": "source not found"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "jLNmG",
+                                              "name": "Inferred Fact",
+                                              "width": "fill_container",
+                                              "fill": "$--muted-foreground",
+                                              "fontFamily": "$--font-sans",
+                                              "fontSize": 14,
+                                              "fontWeight": "normal",
+                                              "lineHeight": 1.4285714285714286,
+                                              "content": "Recently won a regional baking award",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                "npidS/qt3YF": {
+                                  "content": "Save brief"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "P3xnGv",
+                              "name": "First-touch Section",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                12,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xLFqF",
+                                  "name": "First-touch Heading",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.5,
+                                  "content": "First-touch email"
+                                },
+                                {
+                                  "id": "ZAgdj",
+                                  "type": "ref",
+                                  "ref": "ogC9Z",
+                                  "name": "First-touch Generation Button",
+                                  "descendants": {
+                                    "BqkrO/qt3YF": {
+                                      "content": "Generate first-touch email"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Sp5av",
+                      "x": 0,
+                      "y": 500,
+                      "name": "Crop Fade",
+                      "width": 608,
+                      "height": 100,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF00",
+                            "position": 0
+                          },
+                          {
+                            "color": "#FFFFFF",
+                            "position": 1
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "LDt8b",
+                      "x": 437,
+                      "y": 313,
+                      "name": "Callout Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Mfnla",
+                      "x": 440,
+                      "y": 316,
+                      "name": "Callout Line",
+                      "width": 72,
+                      "height": 1,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y3neKH",
+                      "x": 516,
+                      "y": 308,
+                      "name": "Callout Verified",
+                      "width": 92,
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "E0f93",
+                          "name": "Callout Text",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3333333333333333,
+                          "content": "Quote found in your input",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "NnNN1",
+                      "x": 437,
+                      "y": 404,
+                      "name": "Callout Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "qIRXa",
+                      "x": 440,
+                      "y": 407,
+                      "name": "Callout Line",
+                      "width": 72,
+                      "height": 1,
+                      "fill": "$--foreground"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CrmCZ",
+                      "x": 516,
+                      "y": 399,
+                      "name": "Callout Inferred",
+                      "width": 92,
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "aor02",
+                          "name": "Callout Text",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3333333333333333,
+                          "content": "Not in your input, so marked Inferred",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DoIXE",
+          "type": "ref",
+          "ref": "EVT8d",
+          "name": "Screen/Demo — seed failure",
+          "x": 1360,
+          "y": 2924,
+          "placeholder": false,
+          "descendants": {
+            "O16VhV": {
+              "type": "frame",
+              "id": "oVOfE",
+              "name": "Content Slot",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "giDry",
+                  "name": "Seed Failure Card",
+                  "width": "fill_container",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0000000d",
+                    "offset": {
+                      "x": 0,
+                      "y": 1
+                    },
+                    "blur": 1.75
+                  },
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "gap": 16,
+                  "padding": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zBfgU",
+                      "name": "Seed Icon Frame",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "$--destructive-surface",
+                      "cornerRadius": "$--radius-md",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "w5DuR",
+                          "name": "Seed Icon",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "database",
+                          "fill": "$--destructive"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "nVsGs",
+                      "name": "Seed Failure Text",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.5,
+                      "content": "Your demo data couldn't be created. Try again.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "MGj2B",
+                      "type": "ref",
+                      "ref": "S7AEs",
+                      "name": "Retry Button",
+                      "opacity": 1,
+                      "descendants": {
+                        "zjkJi": {
+                          "icon": "refresh-cw"
+                        },
+                        "qt3YF": {
+                          "content": "Retry"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WBgVN",
+                  "name": "Annotation",
+                  "stroke": "#C026D3",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    3,
+                    2
+                  ],
+                  "fill": "#FDF4FF",
+                  "cornerRadius": 4,
+                  "padding": [
+                    2,
+                    6
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DZhop",
+                      "name": "Annotation Text",
+                      "fill": "#86198F",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4545454545454546,
+                      "content": "Session exists; seed failed · role=alert · Retry calls the idempotent seed again (RFC-026) · the app stays usable; prospects added meanwhile survive the retry"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "U3W9h",
+          "type": "ref",
+          "ref": "EVT8d",
+          "name": "Screen/Demo — seed failure (retrying)",
+          "x": 2720,
+          "y": 2924,
+          "placeholder": false,
+          "descendants": {
+            "O16VhV": {
+              "type": "frame",
+              "id": "VTSHl",
+              "name": "Content Slot",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VBpmE",
+                  "name": "Seed Failure Card",
+                  "width": "fill_container",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0000000d",
+                    "offset": {
+                      "x": 0,
+                      "y": 1
+                    },
+                    "blur": 1.75
+                  },
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "gap": 16,
+                  "padding": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IYp41",
+                      "name": "Seed Icon Frame",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "$--destructive-surface",
+                      "cornerRadius": "$--radius-md",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "UjkVO",
+                          "name": "Seed Icon",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "database",
+                          "fill": "$--destructive"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "gxgyD",
+                      "name": "Seed Failure Text",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.5,
+                      "content": "Your demo data couldn't be created. Try again.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "sc0yS",
+                      "type": "ref",
+                      "ref": "S7AEs",
+                      "name": "Retry Button",
+                      "opacity": 0.5,
+                      "descendants": {
+                        "zjkJi": {
+                          "icon": "loader-circle"
+                        },
+                        "qt3YF": {
+                          "content": "Retrying…"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "s8Om5",
+                  "name": "Annotation",
+                  "stroke": "#C026D3",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    3,
+                    2
+                  ],
+                  "fill": "#FDF4FF",
+                  "cornerRadius": 4,
+                  "padding": [
+                    2,
+                    6
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R5iFdR",
+                      "name": "Annotation Text",
+                      "fill": "#86198F",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4545454545454546,
+                      "content": "Retry busy: disabled + aria-busy until the reset finishes (idempotent seed, RFC-026) · role=status"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "knlFd",
+          "x": 0,
+          "y": 3724,
+          "name": "Notes — Landing states",
+          "width": 1280,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-lg",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "g5917",
+              "name": "Notes Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 1.4285714285714286,
+              "content": "Notes — Landing states"
+            },
+            {
+              "type": "text",
+              "id": "Hscwr",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Uses #8 for the alert styling, #11 for the toast, #1 for the demo shell. At 360 px the alerts are full width under the button.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "x3xIF",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Review Focus 3 (double click): Try the demo is disabled and aria-busy from the click until success or error: Verifying… → Starting… → app, or → start error with the button enabled again.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "YdYTN",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Starting: the button shows \"Starting…\" and the exact RFC-026 copy \"Setting up your demo…\" sits in a polite live region under it, so the button width doesn't push the widget aside.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "S7y89C",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Review Focus 2 (blocked script): \"CAPTCHA unavailable\" replaces the widget; Try the demo stays disabled. Proposed copy, low risk (CLAUDE.md §8.4).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Dj3Jj",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Seed failure Retry busy label \"Retrying…\" is proposed copy (Plan 1 busy pattern). No toast is used in these states.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "K05k1Z",
+          "x": 0,
+          "y": 4012,
+          "name": "Screen/Sign-in — idle",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--surface",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "Lk9fq",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "OxaR4",
+              "name": "Sign-in Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                48,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pOCPf",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "vpgup",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hJphL",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "NkEKw",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Sign-in Card",
+                  "width": 400,
+                  "descendants": {
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "hRjO0",
+                      "name": "Card Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "id": "yPwFx",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Email Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "IN2EB": {
+                              "content": "you@example.com",
+                              "fill": "$--muted-foreground"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O1SL0",
+                          "name": "Turnstile Column",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "quRY8",
+                              "name": "Turnstile Widget",
+                              "width": 300,
+                              "height": 65,
+                              "stroke": "#E0E0E0",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#FAFAFA",
+                              "cornerRadius": 4,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12,
+                                0,
+                                16
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "SEqlX",
+                                  "name": "Turnstile Checkbox",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#8B8B94",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "inner",
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "sVjnC",
+                                  "name": "Turnstile Label",
+                                  "width": "fill_container",
+                                  "fill": "#232323",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Verify you are human",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "rulJZ",
+                                  "name": "Turnstile Brand",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "VXF0Z",
+                                      "name": "Turnstile Brand Name",
+                                      "fill": "#404040",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 11,
+                                      "fontWeight": "700",
+                                      "content": "Cloudflare"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "oAoGt",
+                                      "name": "Turnstile Brand Links",
+                                      "fill": "#5C5C5C",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "content": "Privacy · Terms"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "S4lXkA",
+                              "name": "Annotation RFC-003",
+                              "stroke": "#C026D3",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "strokeDash": [
+                                3,
+                                2
+                              ],
+                              "fill": "#FDF4FF",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rU9lX",
+                                  "name": "Annotation Text",
+                                  "fill": "#86198F",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4545454545454546,
+                                  "content": "[Assumes RFC-003 recommendation]"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "gSpx3",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Send sign-in link Button",
+                          "width": "fill_container",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "mail"
+                            },
+                            "qt3YF": {
+                              "content": "Send sign-in link"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "Ot6nt",
+                  "name": "Visiting Row",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zwhox",
+                      "name": "Visiting Text",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Visiting? "
+                    },
+                    {
+                      "id": "vTopG",
+                      "type": "ref",
+                      "ref": "qb8Jy",
+                      "name": "Try the demo Link",
+                      "padding": [
+                        10,
+                        0
+                      ],
+                      "descendants": {
+                        "zz3aw": {
+                          "content": "Try the demo",
+                          "fontWeight": "600"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "agska",
+                      "name": "Visiting Suffix",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": " instead."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ctsFa",
+          "x": 1360,
+          "y": 4012,
+          "name": "Screen/Sign-in — sending",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--surface",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "yeh2g",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "DtPBw",
+              "name": "Sign-in Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                48,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Ste4E",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "h03iQ",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eZC8n",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "FKJ1D",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Sign-in Card",
+                  "width": 400,
+                  "descendants": {
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "e6re1",
+                      "name": "Card Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "id": "tLb6p",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Email Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "IN2EB": {
+                              "fill": "$--foreground",
+                              "content": "sam@example.com"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YIuFj",
+                          "name": "Turnstile Column",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "I8afw",
+                              "name": "Turnstile Widget",
+                              "width": 300,
+                              "height": 65,
+                              "stroke": "#E0E0E0",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#FAFAFA",
+                              "cornerRadius": 4,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12,
+                                0,
+                                16
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "E6casF",
+                                  "name": "Turnstile Tick",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "#15803D",
+                                  "cornerRadius": 12,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "tywWt",
+                                      "name": "Tick Icon",
+                                      "width": 16,
+                                      "height": 16,
+                                      "library": "lucide",
+                                      "icon": "check",
+                                      "fill": "#FFFFFF"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XHCTA",
+                                  "name": "Turnstile Label",
+                                  "width": "fill_container",
+                                  "fill": "#232323",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Success!",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "TWW8K",
+                                  "name": "Turnstile Brand",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "v5E5aN",
+                                      "name": "Turnstile Brand Name",
+                                      "fill": "#404040",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 11,
+                                      "fontWeight": "700",
+                                      "content": "Cloudflare"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "L3wCDO",
+                                      "name": "Turnstile Brand Links",
+                                      "fill": "#5C5C5C",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "content": "Privacy · Terms"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "J3BC4v",
+                              "name": "Annotation RFC-003",
+                              "stroke": "#C026D3",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "strokeDash": [
+                                3,
+                                2
+                              ],
+                              "fill": "#FDF4FF",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cSQ5C",
+                                  "name": "Annotation Text",
+                                  "fill": "#86198F",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4545454545454546,
+                                  "content": "[Assumes RFC-003 recommendation]"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ybEIm",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Send sign-in link Button",
+                          "width": "fill_container",
+                          "opacity": 0.5,
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "loader-circle"
+                            },
+                            "qt3YF": {
+                              "content": "Sending…"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "i1bxD",
+                  "name": "Visiting Row",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xNvcB",
+                      "name": "Visiting Text",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Visiting? "
+                    },
+                    {
+                      "id": "BR2Y4",
+                      "type": "ref",
+                      "ref": "qb8Jy",
+                      "name": "Try the demo Link",
+                      "padding": [
+                        10,
+                        0
+                      ],
+                      "descendants": {
+                        "zz3aw": {
+                          "content": "Try the demo",
+                          "fontWeight": "600"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "czfy7",
+                      "name": "Visiting Suffix",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": " instead."
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QAd6t",
+                  "name": "Annotation",
+                  "stroke": "#C026D3",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    3,
+                    2
+                  ],
+                  "fill": "#FDF4FF",
+                  "cornerRadius": 4,
+                  "padding": [
+                    2,
+                    6
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eTL9h",
+                      "name": "Annotation Text",
+                      "fill": "#86198F",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4545454545454546,
+                      "content": "Button disabled + aria-busy · email field read-only while sending"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "H1ZPW",
+          "x": 2720,
+          "y": 4012,
+          "name": "Screen/Sign-in — sent",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--surface",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "thuc8",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "CTKSd",
+              "name": "Sign-in Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                48,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "U7egr",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "a8oFbf",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ALBru",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "OdKKj",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Sign-in Card",
+                  "width": 400,
+                  "descendants": {
+                    "bCEPG": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "SsTgP",
+                      "name": "Card Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        8,
+                        24,
+                        24,
+                        24
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wHQyY",
+                          "name": "Sent Icon Frame",
+                          "width": 48,
+                          "height": 48,
+                          "fill": "$--muted",
+                          "cornerRadius": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "QWCdt",
+                              "name": "Sent Icon",
+                              "width": 24,
+                              "height": 24,
+                              "library": "lucide",
+                              "icon": "mail-check",
+                              "fill": "$--foreground"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "fCjFb",
+                          "name": "Sent Message",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 1.5,
+                          "textAlign": "center",
+                          "content": "Check your email for a sign-in link",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "id": "Z1Sr70",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Use a different email Button",
+                          "descendants": {
+                            "okjDT": {
+                              "icon": "arrow-left"
+                            },
+                            "lNK27": {
+                              "content": "Use a different email"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "ateGF",
+                  "name": "Visiting Row",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W4gQ8",
+                      "name": "Visiting Text",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Visiting? "
+                    },
+                    {
+                      "id": "OGl1b",
+                      "type": "ref",
+                      "ref": "qb8Jy",
+                      "name": "Try the demo Link",
+                      "padding": [
+                        10,
+                        0
+                      ],
+                      "descendants": {
+                        "zz3aw": {
+                          "content": "Try the demo",
+                          "fontWeight": "600"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "mPboc",
+                      "name": "Visiting Suffix",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": " instead."
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iKJEk",
+                  "name": "Annotation",
+                  "stroke": "#C026D3",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    3,
+                    2
+                  ],
+                  "fill": "#FDF4FF",
+                  "cornerRadius": 4,
+                  "padding": [
+                    2,
+                    6
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J1j2b",
+                      "name": "Annotation Text",
+                      "fill": "#86198F",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4545454545454546,
+                      "content": "Review Focus 4: shown for every submitted email; never reveals whether it's the owner's · role=status, focus moves to the message"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TPnPX",
+          "x": 0,
+          "y": 4812,
+          "name": "Screen/Sign-in — error",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--surface",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "GgevR",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "bArry",
+              "name": "Sign-in Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                48,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qFHF3",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "L4V2oF",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "c8PM6",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "CgZHf",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Sign-in Card",
+                  "width": 400,
+                  "descendants": {
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "NKvkB",
+                      "name": "Card Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "id": "W8OfN",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Email Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "IN2EB": {
+                              "fill": "$--foreground",
+                              "content": "sam@example.com"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YqjFv",
+                          "name": "Turnstile Column",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "r0KwT",
+                              "name": "Turnstile Widget",
+                              "width": 300,
+                              "height": 65,
+                              "stroke": "#E0E0E0",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#FAFAFA",
+                              "cornerRadius": 4,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12,
+                                0,
+                                16
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Bb6Dz",
+                                  "name": "Turnstile Checkbox",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#8B8B94",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "inner",
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "yxvFW",
+                                  "name": "Turnstile Label",
+                                  "width": "fill_container",
+                                  "fill": "#232323",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Verify you are human",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ljPyR",
+                                  "name": "Turnstile Brand",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "XLAoA",
+                                      "name": "Turnstile Brand Name",
+                                      "fill": "#404040",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 11,
+                                      "fontWeight": "700",
+                                      "content": "Cloudflare"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "bAcmU",
+                                      "name": "Turnstile Brand Links",
+                                      "fill": "#5C5C5C",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "content": "Privacy · Terms"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Aztqu",
+                              "name": "Annotation RFC-003",
+                              "stroke": "#C026D3",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "strokeDash": [
+                                3,
+                                2
+                              ],
+                              "fill": "#FDF4FF",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ccb1I",
+                                  "name": "Annotation Text",
+                                  "fill": "#86198F",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4545454545454546,
+                                  "content": "[Assumes RFC-003 recommendation]"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "Hkutg",
+                          "type": "ref",
+                          "ref": "H6tIwN",
+                          "name": "Send Error Alert",
+                          "width": "fill_container",
+                          "descendants": {
+                            "KwCct": {
+                              "content": "Couldn't send the link. Try again."
+                            },
+                            "yPX1r": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "E5ts3j",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Send sign-in link Button",
+                          "width": "fill_container",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "mail"
+                            },
+                            "qt3YF": {
+                              "content": "Send sign-in link"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "Q8XkXi",
+                  "name": "Visiting Row",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V1eubJ",
+                      "name": "Visiting Text",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Visiting? "
+                    },
+                    {
+                      "id": "oPoyE",
+                      "type": "ref",
+                      "ref": "qb8Jy",
+                      "name": "Try the demo Link",
+                      "padding": [
+                        10,
+                        0
+                      ],
+                      "descendants": {
+                        "zz3aw": {
+                          "content": "Try the demo",
+                          "fontWeight": "600"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "blrfS",
+                      "name": "Visiting Suffix",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": " instead."
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HTuJr",
+                  "name": "Annotation",
+                  "stroke": "#C026D3",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    3,
+                    2
+                  ],
+                  "fill": "#FDF4FF",
+                  "cornerRadius": 4,
+                  "padding": [
+                    2,
+                    6
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c7tJR6",
+                      "name": "Annotation Text",
+                      "fill": "#86198F",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4545454545454546,
+                      "content": "role=alert · form aria-describedby → alert · email kept · widget reset for a fresh token · button enabled"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "SaEeS",
+          "x": 1360,
+          "y": 4812,
+          "name": "Screen/Sign-in — expired link",
+          "width": 1280,
+          "height": 720,
+          "fill": "$--surface",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "UuJ8Z",
+              "type": "ref",
+              "ref": "CDtGM",
+              "name": "Demo Notice",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "WzCk9",
+              "name": "Sign-in Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                24,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ChXJD",
+                  "name": "Wordmark",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "i9QZ3",
+                      "name": "Wordmark Dot",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "$--brand"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mp0BA",
+                      "name": "Wordmark Text",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "lineHeight": 1.5,
+                      "content": "Nexus CRM"
+                    }
+                  ]
+                },
+                {
+                  "id": "UHIX1",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Sign-in Card",
+                  "width": 400,
+                  "descendants": {
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "j1nBkU",
+                      "name": "Card Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "id": "tmc5c",
+                          "type": "ref",
+                          "ref": "ozad1",
+                          "name": "Expired Link Alert",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YQX7k": {
+                              "content": "This link has expired or was already used. Request a new one."
+                            },
+                            "WOrH3": {
+                              "content": "Open the link in the same browser you requested it from."
+                            }
+                          }
+                        },
+                        {
+                          "id": "gXeN2",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Email Field",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "IN2EB": {
+                              "fill": "$--muted-foreground",
+                              "content": "you@example.com"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "crSVL",
+                          "name": "Turnstile Column",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "idGQE",
+                              "name": "Turnstile Widget",
+                              "width": 300,
+                              "height": 65,
+                              "stroke": "#E0E0E0",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "#FAFAFA",
+                              "cornerRadius": 4,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12,
+                                0,
+                                16
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Vwewl",
+                                  "name": "Turnstile Checkbox",
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "#8B8B94",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "inner",
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "cIE4J",
+                                  "name": "Turnstile Label",
+                                  "width": "fill_container",
+                                  "fill": "#232323",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Verify you are human",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "QZRrx",
+                                  "name": "Turnstile Brand",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "B2isa5",
+                                      "name": "Turnstile Brand Name",
+                                      "fill": "#404040",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 11,
+                                      "fontWeight": "700",
+                                      "content": "Cloudflare"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "HD33m",
+                                      "name": "Turnstile Brand Links",
+                                      "fill": "#5C5C5C",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal",
+                                      "content": "Privacy · Terms"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jam3x",
+                              "name": "Annotation RFC-003",
+                              "stroke": "#C026D3",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "strokeDash": [
+                                3,
+                                2
+                              ],
+                              "fill": "#FDF4FF",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kBm2v",
+                                  "name": "Annotation Text",
+                                  "fill": "#86198F",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.4545454545454546,
+                                  "content": "[Assumes RFC-003 recommendation]"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "SLXqA",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Send sign-in link Button",
+                          "width": "fill_container",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "mail"
+                            },
+                            "qt3YF": {
+                              "content": "Send sign-in link"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "mAxHn",
+                  "name": "Visiting Row",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q0JOdD",
+                      "name": "Visiting Text",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Visiting? "
+                    },
+                    {
+                      "id": "hrfkn",
+                      "type": "ref",
+                      "ref": "qb8Jy",
+                      "name": "Try the demo Link",
+                      "padding": [
+                        10,
+                        0
+                      ],
+                      "descendants": {
+                        "zz3aw": {
+                          "content": "Try the demo",
+                          "fontWeight": "600"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ddfpi",
+                      "name": "Visiting Suffix",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": " instead."
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EgGrF",
+                  "name": "Annotation",
+                  "stroke": "#C026D3",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "strokeDash": [
+                    3,
+                    2
+                  ],
+                  "fill": "#FDF4FF",
+                  "cornerRadius": 4,
+                  "padding": [
+                    2,
+                    6
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "u6yT6p",
+                      "name": "Annotation Text",
+                      "fill": "#86198F",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "lineHeight": 1.4545454545454546,
+                      "content": "/sign-in?error=link_expired · Review Focus 5: link opened in another browser lands here · alert above the form"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "D4apZ",
+          "x": 2720,
+          "y": 4812,
+          "name": "Notes — Sign-in",
+          "width": 1280,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-lg",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "T9PUo7",
+              "name": "Notes Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 1.4285714285714286,
+              "content": "Notes — Sign-in"
+            },
+            {
+              "type": "text",
+              "id": "o8wV8",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "At 360 px the card is full width with 16 px margins, the button is 44 px, and the widget fits 300 px.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "qWxqk",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "No password field and no reset link anywhere (F1). Email: visible label, type=email, autocomplete=email; \"you@example.com\" is placeholder text only.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "m25jMO",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Sent replaces the card body (description hidden); \"Use a different email\" returns to idle with the email kept and a fresh widget.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "NCtuh",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Turnstile carries [Assumes RFC-003 recommendation] on every state that shows it.",
+              "textGrowth": "fixed-width"
             }
           ]
         }
