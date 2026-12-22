@@ -13481,6 +13481,179 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "qr1f7",
+          "x": 0,
+          "y": 17547,
+          "name": "Components/Prospect Row",
+          "width": 1280,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 64,
+          "children": [
+            {
+              "type": "text",
+              "id": "K31Em7",
+              "name": "Section Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "Prospect Row"
+            },
+            {
+              "type": "text",
+              "id": "OMPRF",
+              "name": "Section Description",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "One list row for #14 (list and by-stage views). 56 px, white, bottom divider (strokeWidth 0 on the last row). Override Row Name, Row Meta (\"Company · Role\", truncated to one line) and the Stage Badge inside Stage Menu (replace it with the matching #3 Stage badge). The whole row links to the record; the stage menu is its own target.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "O6Mum",
+              "name": "Row Examples",
+              "width": 1152,
+              "stroke": "$--border",
+              "strokeWidth": 1,
+              "strokeAlignment": "inner",
+              "fill": "$--background",
+              "cornerRadius": "$--radius-lg",
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "D40HyI",
+                  "name": "Prospect Row",
+                  "width": "fill_container",
+                  "height": 56,
+                  "stroke": "$--border",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "reusable": true,
+                  "gap": 16,
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "e9oyV",
+                      "name": "Row Identity",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SZqjE",
+                          "name": "Row Name",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Lena Ortiz"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w2wq0f",
+                          "name": "Row Meta",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.3846,
+                          "content": "Northwind Bakery · Owner"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HHTrN",
+                      "name": "Stage Cell",
+                      "width": 150,
+                      "children": [
+                        {
+                          "id": "tNy1n",
+                          "type": "ref",
+                          "ref": "v6YCGy",
+                          "name": "Stage Menu"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "AhvRg",
+                      "name": "Last Activity",
+                      "width": 120,
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "textAlign": "right",
+                      "content": "2 days ago",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "id": "r667V",
+                  "type": "ref",
+                  "ref": "D40HyI",
+                  "name": "Prospect Row — long name override",
+                  "width": "fill_container",
+                  "strokeWidth": 0,
+                  "descendants": {
+                    "SZqjE": {
+                      "content": "Marcus Hale"
+                    },
+                    "w2wq0f": {
+                      "content": "Hale & Finch Dental Practice and Orthodontic Studio for Family, Cosmetic and Emergency Dentistry serving Harrogate, Knaresbor…"
+                    },
+                    "tNy1n/q4zIHw": {
+                      "id": "H4HF7Z",
+                      "type": "ref",
+                      "ref": "zSh0u",
+                      "name": "Stage Badge"
+                    },
+                    "AhvRg": {
+                      "content": "6 days ago"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "VDxVG",
+              "name": "Caption",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "lineHeight": 1.3333,
+              "content": "Prospect Row (default: Lena Ortiz, Contacted) · long-name override: 200-character company, Row Meta cut to one line with \"…\" (min-w-0 truncate, full text in title); Stage Cell keeps 150 px.",
+              "textGrowth": "fixed-width"
+            }
+          ]
         }
       ]
     },
@@ -21812,6 +21985,2771 @@
               "fontWeight": "normal",
               "lineHeight": 1.4285714285714286,
               "content": "Turnstile carries [Assumes RFC-003 recommendation] on every state that shows it.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "id": "jU1Rg",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect list — list view",
+          "x": 0,
+          "y": 5692,
+          "height": 800,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "Vp8U6",
+              "name": "Prospect List Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QVVL0",
+                  "name": "Title Row",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZHr65",
+                      "name": "Page Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 30,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Prospects"
+                    },
+                    {
+                      "type": "text",
+                      "id": "G59H4D",
+                      "name": "Result Count",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.7,
+                      "content": "7 prospects"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IHlCu",
+                  "name": "Toolbar",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "id": "B2Kgm",
+                      "type": "ref",
+                      "ref": "fFjhD",
+                      "name": "Search Field",
+                      "width": 360,
+                      "descendants": {
+                        "gSnOj": {
+                          "content": "Search prospects"
+                        },
+                        "fqboC": {
+                          "type": "frame",
+                          "id": "S7h2g6",
+                          "name": "Control",
+                          "width": "fill_container",
+                          "stroke": "$--input",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-md",
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "rSuxN",
+                              "name": "Search Icon",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "search",
+                              "fill": "$--muted-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OR2KP",
+                              "name": "Search Value",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Name or company"
+                            }
+                          ]
+                        },
+                        "EzhUc": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "zIPrC",
+                      "type": "ref",
+                      "ref": "L1m4U",
+                      "name": "Stage Filter",
+                      "width": 200,
+                      "descendants": {
+                        "UQuZy": {
+                          "content": "Stage"
+                        },
+                        "CybPX": {
+                          "content": "All stages"
+                        },
+                        "YKqiB": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GlOuk",
+                      "name": "Toolbar Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "id": "u6BX4",
+                      "type": "ref",
+                      "ref": "b7jBz6",
+                      "name": "View Toggle"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kfjw6",
+                  "name": "Prospect Rows",
+                  "width": "fill_container",
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "layout": "vertical",
+                  "clip": true,
+                  "children": [
+                    {
+                      "id": "zCdGq",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Aiko Tanaka",
+                      "width": "fill_container",
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Aiko Tanaka"
+                        },
+                        "w2wq0f": {
+                          "content": "Brightwater Yoga · Studio owner"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "nhzh2",
+                          "type": "ref",
+                          "ref": "RLLnS",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "2 hours ago"
+                        }
+                      }
+                    },
+                    {
+                      "id": "jMkmS",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Tomás Reyes",
+                      "width": "fill_container",
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Tomás Reyes"
+                        },
+                        "w2wq0f": {
+                          "content": "Copperline Cycles · Founder"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "sWO8M",
+                          "type": "ref",
+                          "ref": "H1Y00e",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "Yesterday"
+                        }
+                      }
+                    },
+                    {
+                      "id": "MyJmk",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Lena Ortiz",
+                      "width": "fill_container",
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Lena Ortiz"
+                        },
+                        "w2wq0f": {
+                          "content": "Northwind Bakery · Owner"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "OSUlf",
+                          "type": "ref",
+                          "ref": "bTdOK",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "2 days ago"
+                        }
+                      }
+                    },
+                    {
+                      "id": "FC2oI",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Jonah Weller",
+                      "width": "fill_container",
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Jonah Weller"
+                        },
+                        "w2wq0f": {
+                          "content": "Weller Joinery · Director"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "MVWAx",
+                          "type": "ref",
+                          "ref": "gIeeS",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "4 days ago"
+                        }
+                      }
+                    },
+                    {
+                      "id": "on6q1",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Marcus Hale",
+                      "width": "fill_container",
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Marcus Hale"
+                        },
+                        "w2wq0f": {
+                          "content": "Hale & Finch Dental Practice and Orthodontic Studio for Family, Cosmetic and Emergency Dentistry serving Harrogate, Knaresbor…"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "VZpNF",
+                          "type": "ref",
+                          "ref": "zSh0u",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "6 days ago"
+                        }
+                      }
+                    },
+                    {
+                      "id": "f5bT1M",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Sofia Brandt",
+                      "width": "fill_container",
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Sofia Brandt"
+                        },
+                        "w2wq0f": {
+                          "content": "Kettle & Crumb Café · Co-owner"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "w9vML",
+                          "type": "ref",
+                          "ref": "UpfR5",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "12 Nov 2026"
+                        }
+                      }
+                    },
+                    {
+                      "id": "vGtA8",
+                      "type": "ref",
+                      "ref": "D40HyI",
+                      "name": "Prospect Row — Daniel Osei",
+                      "width": "fill_container",
+                      "strokeWidth": 0,
+                      "descendants": {
+                        "SZqjE": {
+                          "content": "Daniel Osei"
+                        },
+                        "w2wq0f": {
+                          "content": "Osei Accounting · Partner"
+                        },
+                        "tNy1n/q4zIHw": {
+                          "id": "ZvPfC",
+                          "type": "ref",
+                          "ref": "VzJhw",
+                          "name": "Stage Badge"
+                        },
+                        "AhvRg": {
+                          "content": "3 Nov 2026"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "FII4A",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect list — by stage",
+          "x": 1360,
+          "y": 5692,
+          "height": 1060,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "xOdtK",
+              "name": "Prospect List Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UHL5i",
+                  "name": "Title Row",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BhsYA",
+                      "name": "Page Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 30,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Prospects"
+                    },
+                    {
+                      "type": "text",
+                      "id": "V7nJnC",
+                      "name": "Result Count",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.7,
+                      "content": "7 prospects"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sjlLE",
+                  "name": "Toolbar",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "id": "mtNuF",
+                      "type": "ref",
+                      "ref": "fFjhD",
+                      "name": "Search Field",
+                      "width": 360,
+                      "descendants": {
+                        "gSnOj": {
+                          "content": "Search prospects"
+                        },
+                        "fqboC": {
+                          "type": "frame",
+                          "id": "OO7GO",
+                          "name": "Control",
+                          "width": "fill_container",
+                          "stroke": "$--input",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-md",
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "bCIef",
+                              "name": "Search Icon",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "search",
+                              "fill": "$--muted-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "u7ig8",
+                              "name": "Search Value",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Name or company"
+                            }
+                          ]
+                        },
+                        "EzhUc": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "vMadi",
+                      "type": "ref",
+                      "ref": "L1m4U",
+                      "name": "Stage Filter",
+                      "width": 200,
+                      "descendants": {
+                        "UQuZy": {
+                          "content": "Stage"
+                        },
+                        "CybPX": {
+                          "content": "All stages"
+                        },
+                        "YKqiB": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y1FeGx",
+                      "name": "Toolbar Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "id": "bcBze",
+                      "type": "ref",
+                      "ref": "b7jBz6",
+                      "name": "View Toggle",
+                      "descendants": {
+                        "scyxC": {
+                          "fill": []
+                        },
+                        "scyxC/Q1P14": {
+                          "fill": "$--muted-foreground"
+                        },
+                        "scyxC/qFxFX": {
+                          "fontWeight": "400",
+                          "fill": "$--muted-foreground"
+                        },
+                        "jtMud": {
+                          "fill": "$--muted"
+                        },
+                        "jtMud/Q1P14": {
+                          "fill": "$--foreground"
+                        },
+                        "jtMud/qFxFX": {
+                          "fontWeight": "600",
+                          "fill": "$--foreground"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U39So",
+                  "name": "Stage Groups",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XXD2v",
+                      "name": "Stage Section — New",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Hfm08",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "B7QAmK",
+                              "type": "ref",
+                              "ref": "zSh0u",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "WilLB",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "khjwg",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "Hiibu",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Marcus Hale",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Marcus Hale"
+                                },
+                                "w2wq0f": {
+                                  "content": "Hale & Finch Dental · Practice manager"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "H40qhD",
+                                  "type": "ref",
+                                  "ref": "zSh0u",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "6 days ago"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tSpbf",
+                      "name": "Stage Section — Drafted",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OUOGA",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "F3Uc5F",
+                              "type": "ref",
+                              "ref": "gIeeS",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KdNX1",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B9u09",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "M9k19",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Jonah Weller",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Jonah Weller"
+                                },
+                                "w2wq0f": {
+                                  "content": "Weller Joinery · Director"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "opSMh",
+                                  "type": "ref",
+                                  "ref": "gIeeS",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "4 days ago"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "neaT2",
+                      "name": "Stage Section — Contacted",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "d6d44",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "D4Luio",
+                              "type": "ref",
+                              "ref": "bTdOK",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Nnc3y",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HSQrg",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "y3lFyG",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Lena Ortiz",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Lena Ortiz"
+                                },
+                                "w2wq0f": {
+                                  "content": "Northwind Bakery · Owner"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "pbv69",
+                                  "type": "ref",
+                                  "ref": "bTdOK",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "2 days ago"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WGj5t",
+                      "name": "Stage Section — Replied",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eC8OM",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "X1L0Ue",
+                              "type": "ref",
+                              "ref": "H1Y00e",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yJ7GA",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CFeZu",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "XShDb",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Tomás Reyes",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Tomás Reyes"
+                                },
+                                "w2wq0f": {
+                                  "content": "Copperline Cycles · Founder"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "M95wi",
+                                  "type": "ref",
+                                  "ref": "H1Y00e",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "Yesterday"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f66EUL",
+                      "name": "Stage Section — Meeting",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "W4pirJ",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "JPAkF",
+                              "type": "ref",
+                              "ref": "RLLnS",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "dUGPi",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "H0J24",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "fiZ5J",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Aiko Tanaka",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Aiko Tanaka"
+                                },
+                                "w2wq0f": {
+                                  "content": "Brightwater Yoga · Studio owner"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "vte4F",
+                                  "type": "ref",
+                                  "ref": "RLLnS",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "2 hours ago"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I3r6q",
+                      "name": "Stage Section — Won",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xCgki",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "fc61j",
+                              "type": "ref",
+                              "ref": "UpfR5",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hp67S",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nT5VF",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "g5dLAf",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Sofia Brandt",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Sofia Brandt"
+                                },
+                                "w2wq0f": {
+                                  "content": "Kettle & Crumb Café · Co-owner"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "q4DvaY",
+                                  "type": "ref",
+                                  "ref": "UpfR5",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "12 Nov 2026"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TogNy",
+                      "name": "Stage Section — Lost",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Nqm4q",
+                          "name": "Section Heading",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "dbAyO",
+                              "type": "ref",
+                              "ref": "VzJhw",
+                              "name": "Section Stage Badge"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gEbMV",
+                              "name": "Section Count",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "· 1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "j2XDH8",
+                          "name": "Section Rows",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "id": "h8O15",
+                              "type": "ref",
+                              "ref": "D40HyI",
+                              "name": "Prospect Row — Daniel Osei",
+                              "width": "fill_container",
+                              "strokeWidth": 0,
+                              "descendants": {
+                                "SZqjE": {
+                                  "content": "Daniel Osei"
+                                },
+                                "w2wq0f": {
+                                  "content": "Osei Accounting · Partner"
+                                },
+                                "tNy1n/q4zIHw": {
+                                  "id": "QhnNT",
+                                  "type": "ref",
+                                  "ref": "VzJhw",
+                                  "name": "Stage Badge"
+                                },
+                                "AhvRg": {
+                                  "content": "3 Nov 2026"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "fqQj9",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect list — no prospects",
+          "x": 2720,
+          "y": 5692,
+          "height": 720,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "y0sgVs",
+              "name": "Prospect List Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "BGZbd",
+                  "name": "Title Row",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Mx0JD",
+                      "name": "Page Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 30,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Prospects"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WWofS",
+                      "name": "Result Count",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.7,
+                      "content": "0 prospects"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oeOHA",
+                  "name": "Toolbar",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "id": "k5Kos",
+                      "type": "ref",
+                      "ref": "fFjhD",
+                      "name": "Search Field",
+                      "width": 360,
+                      "descendants": {
+                        "gSnOj": {
+                          "content": "Search prospects"
+                        },
+                        "fqboC": {
+                          "type": "frame",
+                          "id": "q7Py9t",
+                          "name": "Control",
+                          "width": "fill_container",
+                          "stroke": "$--input",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-md",
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "WEH4A",
+                              "name": "Search Icon",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "search",
+                              "fill": "$--muted-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Q1rIv",
+                              "name": "Search Value",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Name or company"
+                            }
+                          ]
+                        },
+                        "EzhUc": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "j1hbd0",
+                      "type": "ref",
+                      "ref": "L1m4U",
+                      "name": "Stage Filter",
+                      "width": 200,
+                      "descendants": {
+                        "UQuZy": {
+                          "content": "Stage"
+                        },
+                        "CybPX": {
+                          "content": "All stages"
+                        },
+                        "YKqiB": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nuZGf",
+                      "name": "Toolbar Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "id": "BiSr9",
+                      "type": "ref",
+                      "ref": "b7jBz6",
+                      "name": "View Toggle"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Dnz1n",
+                  "name": "Empty Line",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "No prospects yet."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "VHfe3",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect list — no matches",
+          "x": 2720,
+          "y": 6492,
+          "height": 720,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "uRFqr",
+              "name": "Prospect List Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "svNeS",
+                  "name": "Title Row",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W0L1i",
+                      "name": "Page Title",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 30,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Prospects"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tJjCn",
+                      "name": "Result Count",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.7,
+                      "content": "0 prospects"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T3Xrr",
+                  "name": "Toolbar",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "id": "WS8YJ",
+                      "type": "ref",
+                      "ref": "fFjhD",
+                      "name": "Search Field",
+                      "width": 360,
+                      "descendants": {
+                        "gSnOj": {
+                          "content": "Search prospects"
+                        },
+                        "fqboC": {
+                          "type": "frame",
+                          "id": "useFV",
+                          "name": "Control",
+                          "width": "fill_container",
+                          "stroke": "$--input",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-md",
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Zt2ly",
+                              "name": "Search Icon",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "search",
+                              "fill": "$--muted-foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oucxX",
+                              "name": "Search Value",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "50%"
+                            }
+                          ]
+                        },
+                        "EzhUc": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "T9k7xU",
+                      "type": "ref",
+                      "ref": "L1m4U",
+                      "name": "Stage Filter",
+                      "width": 200,
+                      "descendants": {
+                        "UQuZy": {
+                          "content": "Stage"
+                        },
+                        "CybPX": {
+                          "content": "Won"
+                        },
+                        "YKqiB": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yAB6m",
+                      "name": "Toolbar Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "id": "N3UxD",
+                      "type": "ref",
+                      "ref": "b7jBz6",
+                      "name": "View Toggle"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "iJBHJ",
+                  "name": "No Match Line",
+                  "fill": "$--muted-foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4285714285714286,
+                  "content": "No prospects match these filters."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "kzRUS",
+          "x": 0,
+          "y": 6572,
+          "name": "Notes — Prospect list",
+          "width": 1280,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-lg",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "MFGLD",
+              "name": "Notes Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 1.4285714285714286,
+              "content": "Notes — Prospect list"
+            },
+            {
+              "type": "text",
+              "id": "BA3IH",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Loading uses #11 Skeleton/List; error uses #11 Error boundary; stage change pending and error use #4.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "PQaPT",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "At 360 px: the toolbar stacks (search, then stage and view on one row); rows become cards with name and company over a full-width 44 px stage menu and the last activity; groups stack.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Mnh2w",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Result count (\"7 prospects\"): a polite live region, announced after search or the stage filter changes the results.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "d3IFK2",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "URL state: search → ?q=, stage filter → ?stage=, view toggle → ?view=by-stage (list is the default, no param). Search is treated literally: % and _ match themselves (\"50%\" in the no-matches frame).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "VtLq6",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Rows: sorted by last activity, newest first. The whole row links to the record; the #4 stage menu is its own target (accessible name \"Change stage for {name}\", e.g. \"Change stage for Lena Ortiz\") and never triggers the row link. No pagination, next-action or stalled column (C1; F51 not built).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "d3R2v1",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Long text (Review Focus 1): Marcus Hale's row in the list view carries a 200-character company. \"Company · Role\" truncates to one line with an ellipsis (min-w-0 truncate; full text in a title attribute); the stage menu column never shrinks.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "K4Pv4",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "By stage: one <section> per non-empty stage in pipeline order (New → Lost); the heading (h2) is the stage badge plus its count (\"Contacted · 1\"); empty groups are hidden; rows are identical to the list view.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "ZXVLP",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Empty states are plain text lines only: \"No prospects yet.\" and \"No prospects match these filters.\" No illustration and no clear-filters button (F11, v1.0).",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "id": "rCsFy",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — manual",
+          "x": 0,
+          "y": 7292,
+          "height": 1432,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "g0YEk",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oeNmV",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "NJ0Ny",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "UX1eG",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "S3TlwP",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "TgxWL",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Manual Form Card",
+                  "width": 640,
+                  "descendants": {
+                    "ByKj5": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "OfLor",
+                      "name": "Form Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "id": "G7DHHn",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Name",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Name (required)"
+                            },
+                            "IN2EB": {
+                              "content": "Marcus Hale"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "pDbVu",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Company",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Company"
+                            },
+                            "IN2EB": {
+                              "content": "Hale & Finch Dental"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "YZIJC",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Role",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Role"
+                            },
+                            "IN2EB": {
+                              "content": "Practice manager"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "ZEHIS",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "IN2EB": {
+                              "content": "marcus.hale@halefinch.example"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "AhwnX",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Website",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Website"
+                            },
+                            "IN2EB": {
+                              "content": "https://halefinch.example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "id": "fRbpf",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL"
+                            },
+                            "IN2EB": {
+                              "content": "https://www.linkedin.com/in/marcus-hale-example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vPh4C",
+                          "name": "Group Company details",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "vfYmD",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "Myz83",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Company details"
+                                },
+                                "DQvmh": {
+                                  "content": "Hale & Finch Dental is a two-dentist practice in Harrogate. They are adding Saturday appointments in the new year."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "Ma0Wz",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "rb6nh",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "Bd8jM",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "114 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c40dl9",
+                          "name": "Group Notes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "q72BTM",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "N3lt5",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Notes"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "tegHI",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "tuzHP",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "THTCK",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "type": "frame",
+                      "id": "HU8Eu",
+                      "name": "Form Actions",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "GBKan",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Cancel Button",
+                          "descendants": {
+                            "okjDT": {
+                              "enabled": false
+                            },
+                            "lNK27": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "X2xYR",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Create Button",
+                          "descendants": {
+                            "zjkJi": {
+                              "enabled": false
+                            },
+                            "qt3YF": {
+                              "content": "Create prospect"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "e5TtG",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — manual, field errors",
+          "x": 1360,
+          "y": 7292,
+          "height": 1488,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "m7oSV",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "R7auZe",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "DMlb9",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "oFuZT",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "SkSc2",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "M2u7F",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Manual Form Card",
+                  "width": 640,
+                  "descendants": {
+                    "ByKj5": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "N43sQu",
+                      "name": "Form Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "id": "D9RfBw",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Name",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Name (required)"
+                            },
+                            "fqboC": {
+                              "stroke": "$--destructive"
+                            },
+                            "IN2EB": {
+                              "content": "",
+                              "fill": "$--muted-foreground"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            },
+                            "PtZKf": {
+                              "enabled": true
+                            },
+                            "vccRY": {
+                              "content": "Name is required"
+                            }
+                          }
+                        },
+                        {
+                          "id": "CCCYe",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Company",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Company"
+                            },
+                            "IN2EB": {
+                              "content": "Hale & Finch Dental"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "pEvrV",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Role",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Role"
+                            },
+                            "IN2EB": {
+                              "content": "Practice manager"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "P8Yd6f",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "IN2EB": {
+                              "content": "marcus.halefinch"
+                            },
+                            "EzhUc": {
+                              "type": "frame",
+                              "id": "uVaVU",
+                              "name": "Warning Description",
+                              "width": "fill_container",
+                              "stroke": "$--warning-foreground",
+                              "strokeWidth": 1,
+                              "strokeAlignment": "inner",
+                              "fill": "$--warning-surface",
+                              "cornerRadius": "$--radius-md",
+                              "gap": 6,
+                              "padding": [
+                                6,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "BmH6R",
+                                  "name": "Warning Icon",
+                                  "width": 14,
+                                  "height": 14,
+                                  "library": "lucide",
+                                  "icon": "triangle-alert",
+                                  "fill": "$--warning-foreground"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hxo1Z",
+                                  "name": "Warning Text",
+                                  "width": "fill_container",
+                                  "fill": "$--warning-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3333,
+                                  "content": "This doesn't look like an email address. You can still save.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "id": "D7OWo5",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Website",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Website"
+                            },
+                            "IN2EB": {
+                              "content": "https://halefinch.example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "id": "D7eR5",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL"
+                            },
+                            "IN2EB": {
+                              "content": "https://www.linkedin.com/in/marcus-hale-example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ymDtl",
+                          "name": "Group Company details",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "uA65a",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "HIYNx",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Company details"
+                                },
+                                "DQvmh": {
+                                  "content": "Hale & Finch Dental is a two-dentist practice in Harrogate. They are adding Saturday appointments in the new year."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "bvf4S",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "upxQ5",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "lgESb",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "114 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DGdN8",
+                          "name": "Group Notes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "A0qLD",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "S3zgyU",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Notes"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "CbcLh",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "U3hhGS",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "dy0vA",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "type": "frame",
+                      "id": "nducB",
+                      "name": "Form Actions",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "YKvKT",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Cancel Button",
+                          "descendants": {
+                            "okjDT": {
+                              "enabled": false
+                            },
+                            "lNK27": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "x0hCW",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Create Button",
+                          "descendants": {
+                            "zjkJi": {
+                              "enabled": false
+                            },
+                            "qt3YF": {
+                              "content": "Create prospect"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "MyYBk",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — manual, submitting",
+          "x": 2720,
+          "y": 7292,
+          "height": 1432,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "S7p2rd",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Mb7l4",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "ekAz8",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "H71MmV",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "yXgSk",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "E2063",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Manual Form Card",
+                  "width": 640,
+                  "descendants": {
+                    "ByKj5": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "EbQ9n",
+                      "name": "Form Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "id": "mpaw2",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Name",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Name (required)"
+                            },
+                            "fqboC": {
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": "Marcus Hale"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "f9e6HS",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Company",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Company"
+                            },
+                            "fqboC": {
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": "Hale & Finch Dental"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "ugyzG",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Role",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Role"
+                            },
+                            "fqboC": {
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": "Practice manager"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "y4LwfW",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "fqboC": {
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": "marcus.hale@halefinch.example"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "wi0I8",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Website",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Website"
+                            },
+                            "fqboC": {
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": "https://halefinch.example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "id": "SGNC6",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL"
+                            },
+                            "fqboC": {
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": "https://www.linkedin.com/in/marcus-hale-example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "T1Nax",
+                          "name": "Group Company details",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "a6IOvW",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "k2boe",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Company details"
+                                },
+                                "m237A": {
+                                  "fill": "$--muted"
+                                },
+                                "DQvmh": {
+                                  "content": "Hale & Finch Dental is a two-dentist practice in Harrogate. They are adding Saturday appointments in the new year."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "X5fFX5",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "n7BDU",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "CyXBe",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "114 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q5wfHG",
+                          "name": "Group Notes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "HMSUE",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "rkOBa",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Notes"
+                                },
+                                "m237A": {
+                                  "fill": "$--muted"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "wkrDS",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "G3tja",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "E0rfa",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "type": "frame",
+                      "id": "etqbz",
+                      "name": "Form Actions",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        24,
+                        24,
+                        24
+                      ],
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "ax1Za",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Cancel Button",
+                          "opacity": 0.5,
+                          "descendants": {
+                            "okjDT": {
+                              "enabled": false
+                            },
+                            "lNK27": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "rXm2B",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Create Button",
+                          "opacity": 0.5,
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "loader-circle"
+                            },
+                            "qt3YF": {
+                              "content": "Creating…"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "J91aDi",
+          "x": 0,
+          "y": 8804,
+          "name": "Notes — Add prospect manual",
+          "width": 1280,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-lg",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "UcGE5",
+              "name": "Notes Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 1.4285714285714286,
+              "content": "Notes — Add prospect manual"
+            },
+            {
+              "type": "text",
+              "id": "i0PHz",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Over-limit company details uses #5 over-limit. Success navigates to the record. At 360 px: single column, the tabs span the full width, buttons are full-width 44 px, Create on top.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "a3jafv",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Server error: uses component #8 Save error; values kept.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "bp9Nt",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Tabs: Paste profile | Enter manually (Paste profile is the default tab; this surface shows Enter manually selected). Field order is fixed: Name, Company, Role, Email, Website, LinkedIn URL, Company details, Notes. \"(required)\" is visible text in the Name label, not an asterisk.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "uOEqp",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Limits (RFC-007 LIMITS, src/lib/limits.ts): name, company, role 200; email 320; URLs 2,048; company details and notes 10,000. Counters are #5, linked by aria-describedby.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "r044nK",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Website and LinkedIn URL: hint \"Stored only. We never open links.\" They are never fetched (invariant 2).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Tgpe7",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Field errors: Name empty → \"Name is required\" (aria-invalid, error linked by aria-describedby; focus moves to the first invalid field). Email without \"@\" → a soft warning in Alert/Warning styling, not an error; Create stays enabled (F15).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "yK5fo",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Submitting: Create shows Spinner + \"Creating…\", aria-busy, disabled; fields are read-only (muted fill), Cancel disabled. Cancel (ghost) returns to the prospect list.",
               "textGrowth": "fixed-width"
             }
           ]
