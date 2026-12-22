@@ -110,6 +110,7 @@ Events `artifact_saved` and `artifact_replaced` are deferred to v1.0 (owner deci
 ### UI Components
 - `features/briefs/components/brief-editor.tsx` (client): editable lists with labelled textareas per item (counters at 500), remove buttons labelled "Remove fact: {first words}", fit rationale (1,500) and angles (300 each).
 - `features/briefs/components/saved-brief-card.tsx` (Server for display, with a client Edit island): uses `brief-view.tsx` from RFC-019 plus the fixed line, "Saved {date}" and an "Edited" badge when `was_edited`.
+- **Per-item "Edited by you" marker** (owner decision 2026-12-22): any brief item (Verified or Inferred) with item-level `was_edited: true` shows "Edited by you" (`pencil` icon plus text, muted) next to its Verified or Inferred label. It appears in the editor as soon as the item's text differs from the generated original, and on the saved card. It is text plus icon, never colour alone. UI only: the per-item flag already exists. The artifact-level "Edited" badge stays.
 - `features/briefs/components/replace-brief-dialog.tsx` (AlertDialog).
 - `BriefPanel` (RFC-019) now composes the saved card, the suggestion and the actions.
 - States: saving (busy); saved (toast "Brief saved"; the panel resets to idle with the saved card); replace pending; save error with Retry; validation error (an empty edited item shows a field message).
@@ -154,7 +155,7 @@ Integration criteria:
   - A simulated database failure leaves the saved brief unchanged
   - Editing `profile_paste` after save leaves `content` unchanged
   - Nothing persisted before Save: after generation and discard, no artifact rows
-- **Component:** the Replace dialog names the prospect; the editor keeps edits on save failure; keyboard-only edit and save path.
+- **Component:** an item with `was_edited: true` shows "Edited by you" in the editor and on the saved card, and an unedited item doesn't; the Replace dialog names the prospect; the editor keeps edits on save failure; keyboard-only edit and save path.
 - **E2E:** none in v0.1. J1.3 becomes testable in v1.0.
 
 > Skill reference: supabase-postgres-best-practices — used for the single-statement function, unique-violation handling and the invoker security model.
@@ -170,3 +171,5 @@ CLAUDE.md §2.4, §2.5, §2.6 (no stage change on save), §5 "Actions and errors
 
 ## Open Questions
 None. Resolved 2026-12-16: editing a saved brief (`update_saved`) doesn't update `last_activity_at`; only Save (`create`) and Replace do.
+
+Decided 2026-12-22 (owner, UI design review): an edited Verified fact keeps its label, but the re-check on save tests the source quote, not the edited text. To make the edit visible, every item with `was_edited: true` shows a per-item "Edited by you" marker in the editor and on the saved card (see UI Components).

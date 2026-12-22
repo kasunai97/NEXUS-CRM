@@ -244,6 +244,12 @@ If the owner picks a different option in a decision RFC, re-check these feature 
 | 026 | Cleanup runs weekly as a manual script, with no secret key in GitHub. The seed exists only in the demo: app code gated by `DEMO_MODE`, **no database function** (see below) |
 | 003 | Crons run on demo production only |
 
+**UI design review decisions (2026-12-22):**
+
+| RFC | Decision |
+|---|---|
+| 020 | Brief items with item-level `was_edited: true` show an "Edited by you" marker (pencil icon plus text) next to their Verified or Inferred label, in the editor and on the saved card. UI only; the artifact-level "Edited" badge stays |
+
 **Follow-up decisions (2026-12-16):**
 - **RFC-026 seed exception approved.** The seed is app code with deterministic IDs and an idempotent reset, not a Postgres function. CLAUDE.md §5 now notes this exception next to the multi-row write rule.
 - **PRD 7.3:** the brief output schema now includes `kind` (`facts[{text, source_quote, kind}]`), consistent with PRD 7.2.
