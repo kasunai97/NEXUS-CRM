@@ -24753,6 +24753,2170 @@
               "textGrowth": "fixed-width"
             }
           ]
+        },
+        {
+          "id": "iPQOq",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — paste step",
+          "x": 0,
+          "y": 9188,
+          "height": 864,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "L7OW9",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "urkEj",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "B061h",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "dEutO",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "x9LN1r",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "gmPYl",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Paste Card",
+                  "width": 640,
+                  "descendants": {
+                    "ByKj5": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "WF4SN",
+                      "name": "Paste Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ve5al",
+                          "name": "Group Profile text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "PR8DT",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "wDdii",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Profile text",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Profile text"
+                                },
+                                "m237A": {
+                                  "height": 256
+                                },
+                                "DQvmh": {
+                                  "content": "Lena Ortiz, Owner, Northwind Bakery (Leeds). We're a three-person bakery in Leeds baking sourdough and seasonal pastries every morning. Since 2023 we also supply wholesale bread to six independent cafés around Headingley. I handle the ordering, the Instagram and most of the 5 a.m. shifts. Next spring we're launching a rye and spelt range for our wholesale customers."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "oq2dT",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "oMx3F",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "S77XW",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "368 / 20,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "J9kas8",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL (optional)",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL (optional)"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X3WGH",
+                          "name": "Parse Row",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "w2nEbC",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Parse Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Parse profile"
+                                },
+                                "Pbu5z": {
+                                  "content": "12 generations left today"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "kWUJa",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — parsing",
+          "x": 1360,
+          "y": 9188,
+          "height": 864,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "L7FXmv",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "I5XM3",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "RWkHx",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "lc88a",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "VZfJD",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "IWF5K",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Paste Card",
+                  "width": 640,
+                  "descendants": {
+                    "ByKj5": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "k1dPA1",
+                      "name": "Paste Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "K4wqWY",
+                          "name": "Group Profile text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "T82jGP",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "t7OlKj",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Profile text",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Profile text"
+                                },
+                                "m237A": {
+                                  "height": 256,
+                                  "fill": "$--muted"
+                                },
+                                "DQvmh": {
+                                  "content": "Lena Ortiz, Owner, Northwind Bakery (Leeds). We're a three-person bakery in Leeds baking sourdough and seasonal pastries every morning. Since 2023 we also supply wholesale bread to six independent cafés around Headingley. I handle the ordering, the Instagram and most of the 5 a.m. shifts. Next spring we're launching a rye and spelt range for our wholesale customers."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "zeF3G",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "hnPeN",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "c89ifw",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "368 / 20,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "TvYOa",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL (optional)",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL (optional)"
+                            },
+                            "fqboC": {
+                              "clip": true,
+                              "fill": "$--muted"
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jJM2S",
+                          "name": "Parse Row",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "T4VnZ",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Parse Button",
+                              "descendants": {
+                                "BqkrO": {
+                                  "opacity": 0.5
+                                },
+                                "BqkrO/zjkJi": {
+                                  "icon": "loader-circle"
+                                },
+                                "BqkrO/qt3YF": {
+                                  "content": "Parsing…"
+                                },
+                                "Pbu5z": {
+                                  "content": "12 generations left today"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "a2XUQ",
+                              "name": "Live Region",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "gsx1t",
+                                  "type": "ref",
+                                  "ref": "Uw2C7",
+                                  "name": "Spinner"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "LkcjE",
+                                  "name": "Live Region Text",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "Reading the profile…"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "jvG1V",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — review",
+          "x": 2720,
+          "y": 9188,
+          "height": 1528,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "uV803",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UoYMq",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "Vxyx5",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "ZkyVu",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "dvbPX",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "x59tx",
+                  "name": "Review Heading",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4,
+                  "content": "Review the details"
+                },
+                {
+                  "type": "frame",
+                  "id": "wCzdf",
+                  "name": "Collapsed Paste",
+                  "width": 640,
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "gap": 8,
+                  "padding": [
+                    4,
+                    4,
+                    4,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "w2jJo",
+                      "name": "Paste Icon",
+                      "width": 16,
+                      "height": 16,
+                      "library": "lucide",
+                      "icon": "file-text",
+                      "fill": "$--muted-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "taiif",
+                      "name": "Collapsed Paste Label",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Profile text · 368 characters",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "wPNyB",
+                      "type": "ref",
+                      "ref": "OAW8l",
+                      "name": "Show Paste Button",
+                      "descendants": {
+                        "okjDT": {
+                          "icon": "chevron-down"
+                        },
+                        "lNK27": {
+                          "content": "Show"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "YgjwY",
+                  "type": "ref",
+                  "ref": "dsAKG",
+                  "name": "Review Panel",
+                  "width": 640,
+                  "descendants": {
+                    "GG4cM/T1Nu9": {
+                      "content": "Suggested: review before saving"
+                    },
+                    "khxjv": {
+                      "enabled": false
+                    },
+                    "t3hYMY": {
+                      "type": "frame",
+                      "id": "FS7pa",
+                      "name": "Review Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "id": "Mo341",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Name",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Name (required)"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": "Lena Ortiz"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "P9notJ",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Company",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Company"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": "Northwind Bakery"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "BpdnK",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Role",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Role"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": "Owner"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "xSHxR",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "t307c8",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Website",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Website"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "id": "h8pCCp",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cHtN1",
+                          "name": "Group Company details",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "b8aRQ",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "ulWdT",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Company details"
+                                },
+                                "DQvmh": {
+                                  "content": "Three-person bakery in Leeds baking sourdough and seasonal pastries. Supplies wholesale bread to six independent cafés around Headingley since 2023. Launching a rye and spelt range for wholesale customers next spring."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "PL8AI",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "g91cC",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "T8X3J",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "217 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lD0zd",
+                          "name": "Group Notes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "A6EDC",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "wqMAq",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Notes"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "aHBhg",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "kyJhz",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "g7w7tc",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "OcJ0t": {
+                      "type": "frame",
+                      "id": "XTg6s",
+                      "name": "Review Actions",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "wPXpz",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Save Prospect Button",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "check"
+                            },
+                            "qt3YF": {
+                              "content": "Save prospect"
+                            }
+                          }
+                        },
+                        {
+                          "id": "laE7q",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Discard Button",
+                          "descendants": {
+                            "okjDT": {
+                              "icon": "x"
+                            },
+                            "lNK27": {
+                              "content": "Discard"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sxL8N",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — URL only",
+          "x": 0,
+          "y": 10796,
+          "height": 1008,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "bLMxg",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bLArJ",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "MkDsW",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "EMveF",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "C39BT",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "Y0vvnq",
+                  "type": "ref",
+                  "ref": "r63zQ",
+                  "name": "Paste Card",
+                  "width": 640,
+                  "descendants": {
+                    "ByKj5": {
+                      "enabled": false
+                    },
+                    "AeD5G": {
+                      "type": "frame",
+                      "id": "EYG2j",
+                      "name": "Paste Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KT2hD",
+                          "name": "Group Profile text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "OJHDr",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "pT7lq",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Profile text",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Profile text"
+                                },
+                                "m237A": {
+                                  "height": 256
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "Cjqcd",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "FgsPc",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "R9LcGv",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 20,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "EnVVv",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL (optional)",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL (optional)"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": "https://www.linkedin.com/in/lena-ortiz-example"
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wo0ej",
+                          "name": "Parse Row",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "zwGOO",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Parse Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Parse profile"
+                                },
+                                "Pbu5z": {
+                                  "content": "12 generations left today"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "QxWwF",
+                          "type": "ref",
+                          "ref": "xsVJc",
+                          "name": "URL Only Alert",
+                          "width": "fill_container",
+                          "descendants": {
+                            "STEIm": {
+                              "icon": "link-2-off"
+                            },
+                            "m9G6zU": {
+                              "enabled": false
+                            },
+                            "YpcGQ": {
+                              "content": "We never open links. Paste the profile text to fill the form, or continue and fill it in by hand.",
+                              "fill": "$--foreground"
+                            },
+                            "v3HLR": {
+                              "enabled": true
+                            },
+                            "D4pWrL": {
+                              "id": "CuBqP",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Continue Manually Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "pencil"
+                                },
+                                "K3MKe": {
+                                  "content": "Continue manually"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "r28MPT": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ULvwk",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — parse failed",
+          "x": 1360,
+          "y": 10796,
+          "height": 1568,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "cG2ZY",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MTBG6",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "KR6h4",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "IhqEd",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "gDocR",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "ndEsG",
+                  "name": "Review Heading",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4,
+                  "content": "Review the details"
+                },
+                {
+                  "type": "frame",
+                  "id": "WGy9u",
+                  "name": "Collapsed Paste",
+                  "width": 640,
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "gap": 8,
+                  "padding": [
+                    4,
+                    4,
+                    4,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "SIdnc",
+                      "name": "Paste Icon",
+                      "width": 16,
+                      "height": 16,
+                      "library": "lucide",
+                      "icon": "file-text",
+                      "fill": "$--muted-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zrinm",
+                      "name": "Collapsed Paste Label",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Profile text · 368 characters",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "s8S3wD",
+                      "type": "ref",
+                      "ref": "OAW8l",
+                      "name": "Show Paste Button",
+                      "descendants": {
+                        "okjDT": {
+                          "icon": "chevron-down"
+                        },
+                        "lNK27": {
+                          "content": "Show"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "y9Bgkp",
+                  "type": "ref",
+                  "ref": "dsAKG",
+                  "name": "Review Panel",
+                  "width": 640,
+                  "descendants": {
+                    "GG4cM/T1Nu9": {
+                      "content": "Suggested: review before saving"
+                    },
+                    "khxjv": {
+                      "enabled": false
+                    },
+                    "t3hYMY": {
+                      "type": "frame",
+                      "id": "IBhEd",
+                      "name": "Review Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nwd3M",
+                          "name": "Parse Failed Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "IIaRF",
+                              "name": "Info Icon",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "info",
+                              "fill": "$--foreground"
+                            },
+                            {
+                              "type": "text",
+                              "id": "A13tz",
+                              "name": "Parse Failed Text",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "Couldn't fill the form from this text. Fill in the details below."
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ISZBA",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Name",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Name (required)"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "mjN5g",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Company",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Company"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "hAEZm",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Role",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Role"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "MuRCe",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "H1A7F",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Website",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Website"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "id": "B3ybf",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MefD2",
+                          "name": "Group Company details",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "sxQyr",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "a3wR6",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Company details"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "n91SLs",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "Brcnt",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "I3Kj6",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RwWp6",
+                          "name": "Group Notes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "j3haTJ",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "iVWXJ",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Notes"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "s1fBed",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "J8VM0R",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "GDVk0",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "OcJ0t": {
+                      "type": "frame",
+                      "id": "To0uE",
+                      "name": "Review Actions",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "HIa1y",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Save Prospect Button",
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "check"
+                            },
+                            "qt3YF": {
+                              "content": "Save prospect"
+                            }
+                          }
+                        },
+                        {
+                          "id": "r03NO",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Discard Button",
+                          "descendants": {
+                            "okjDT": {
+                              "icon": "x"
+                            },
+                            "lNK27": {
+                              "content": "Discard"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "KkwXy",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Add prospect — over-limit field",
+          "x": 2720,
+          "y": 10796,
+          "height": 1572,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "o2OEp",
+              "name": "Add Prospect Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rLYf8",
+                  "name": "Page Title",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 30,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Add prospect"
+                },
+                {
+                  "id": "o9Htz",
+                  "type": "ref",
+                  "ref": "L7UMD3",
+                  "name": "Add Prospect Tabs",
+                  "descendants": {
+                    "v8yMb": {
+                      "id": "j6O0S",
+                      "type": "ref",
+                      "ref": "fMfOm",
+                      "name": "Tab Paste profile",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Paste profile"
+                        }
+                      }
+                    },
+                    "szCjz": {
+                      "id": "IpMO3",
+                      "type": "ref",
+                      "ref": "p6E4Z",
+                      "name": "Tab Enter manually",
+                      "descendants": {
+                        "feYid": {
+                          "content": "Enter manually"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "dtmBX",
+                  "name": "Review Heading",
+                  "fill": "$--foreground",
+                  "fontFamily": "$--font-sans",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "lineHeight": 1.4,
+                  "content": "Review the details"
+                },
+                {
+                  "type": "frame",
+                  "id": "I5Smbq",
+                  "name": "Collapsed Paste",
+                  "width": 640,
+                  "stroke": "$--border",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "fill": "$--background",
+                  "cornerRadius": "$--radius-lg",
+                  "gap": 8,
+                  "padding": [
+                    4,
+                    4,
+                    4,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "E6VhbO",
+                      "name": "Paste Icon",
+                      "width": 16,
+                      "height": 16,
+                      "library": "lucide",
+                      "icon": "file-text",
+                      "fill": "$--muted-foreground"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Xwodt",
+                      "name": "Collapsed Paste Label",
+                      "width": "fill_container",
+                      "fill": "$--foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.4285714285714286,
+                      "content": "Profile text · 368 characters",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "Tc7sr",
+                      "type": "ref",
+                      "ref": "OAW8l",
+                      "name": "Show Paste Button",
+                      "descendants": {
+                        "okjDT": {
+                          "icon": "chevron-down"
+                        },
+                        "lNK27": {
+                          "content": "Show"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "uw6BN",
+                  "type": "ref",
+                  "ref": "dsAKG",
+                  "name": "Review Panel",
+                  "width": 640,
+                  "descendants": {
+                    "GG4cM/T1Nu9": {
+                      "content": "Suggested: review before saving"
+                    },
+                    "khxjv": {
+                      "enabled": false
+                    },
+                    "t3hYMY": {
+                      "type": "frame",
+                      "id": "Moa4S",
+                      "name": "Review Fields",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "id": "uYnUv",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Name",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Name (required)"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": "Lena Ortiz"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "wsYTl",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Company",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Company"
+                            },
+                            "fqboC": {
+                              "clip": true,
+                              "stroke": "$--destructive"
+                            },
+                            "IN2EB": {
+                              "content": "Northwind Bakery (Leeds), a three-person sourdough and seasonal pastry bakery supplying wholesale bread to six independent cafés around Headingley since 2023, launching a rye and spelt range for wholesale custome"
+                            },
+                            "EzhUc": {
+                              "type": "frame",
+                              "id": "V47PIr",
+                              "name": "Counter Row",
+                              "width": "fill_container",
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "btzqA",
+                                  "type": "ref",
+                                  "ref": "BbfYd",
+                                  "name": "Counter",
+                                  "descendants": {
+                                    "ugpMW": {
+                                      "enabled": false
+                                    },
+                                    "xEwQo": {
+                                      "content": "212 / 200"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            "PtZKf": {
+                              "enabled": true
+                            },
+                            "vccRY": {
+                              "content": "Company is 212 characters; the limit is 200. Shorten it to save."
+                            }
+                          }
+                        },
+                        {
+                          "id": "sQ1kD",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Role",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Role"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": "Owner"
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "pxv2F",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Email"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "RUBLN",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field Website",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "Website"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "id": "OIF61",
+                          "type": "ref",
+                          "ref": "fFjhD",
+                          "name": "Field LinkedIn URL",
+                          "width": "fill_container",
+                          "descendants": {
+                            "gSnOj": {
+                              "content": "LinkedIn URL"
+                            },
+                            "fqboC": {
+                              "clip": true
+                            },
+                            "IN2EB": {
+                              "content": ""
+                            },
+                            "EzhUc": {
+                              "content": "Stored only. We never open links."
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fJwb6",
+                          "name": "Group Company details",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "UHXEC",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "TUvLD",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Company details"
+                                },
+                                "DQvmh": {
+                                  "content": "Three-person bakery in Leeds baking sourdough and seasonal pastries. Supplies wholesale bread to six independent cafés around Headingley since 2023. Launching a rye and spelt range for wholesale customers next spring."
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "D657v",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "PoRgA",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "Kn90h",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "217 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LNZyv",
+                          "name": "Group Notes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "f473n",
+                              "type": "ref",
+                              "ref": "cT4y6",
+                              "name": "Paste Notice",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "BAZ6L",
+                              "type": "ref",
+                              "ref": "smvjs",
+                              "name": "Field Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "NjOmV": {
+                                  "content": "Notes"
+                                },
+                                "DQvmh": {
+                                  "content": ""
+                                },
+                                "wqZQA": {
+                                  "type": "frame",
+                                  "id": "UEQTL",
+                                  "name": "Footer Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                "s799Y": {
+                                  "type": "frame",
+                                  "id": "owfvy",
+                                  "name": "Counter Slot",
+                                  "layout": "vertical",
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "id": "inCaA",
+                                      "type": "ref",
+                                      "ref": "KaCcc",
+                                      "name": "Counter",
+                                      "descendants": {
+                                        "xEwQo": {
+                                          "content": "0 / 10,000"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "OcJ0t": {
+                      "type": "frame",
+                      "id": "YKrdo",
+                      "name": "Review Actions",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "gZyOZ",
+                          "type": "ref",
+                          "ref": "S7AEs",
+                          "name": "Save Prospect Button",
+                          "opacity": 0.5,
+                          "descendants": {
+                            "zjkJi": {
+                              "icon": "check"
+                            },
+                            "qt3YF": {
+                              "content": "Save prospect"
+                            }
+                          }
+                        },
+                        {
+                          "id": "Zgfko",
+                          "type": "ref",
+                          "ref": "OAW8l",
+                          "name": "Discard Button",
+                          "descendants": {
+                            "okjDT": {
+                              "icon": "x"
+                            },
+                            "lNK27": {
+                              "content": "Discard"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "ooC4O",
+          "x": 0,
+          "y": 12448,
+          "name": "Notes — Paste import",
+          "width": 1280,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-lg",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "eLbJZ",
+              "name": "Notes Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 1.4285714285714286,
+              "content": "Notes — Paste import"
+            },
+            {
+              "type": "text",
+              "id": "d2tOPC",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Cap reached uses #8 Cap reached on the Parse button (disabled); the demo limit uses #8 Demo limit; leaving with an unsaved review arms beforeunload only (#9 isn't shown on this page). At 360 px the paste flow works but isn't optimized (FR-U4): full-width textarea, single-column review form.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "O3VbWX",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Paste step is the default tab. Parse profile is a #7 generation (small model tier) and counts toward the daily cap; the counter reads \"12 generations left today\". Profile text limit 20,000 (#5 counter).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "nvh7b",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Parsing: Parse is busy (Spinner + \"Parsing…\", disabled, aria-busy); the paste and URL are read-only. \"Reading the profile…\" sits in a polite live region.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "sjejb",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Review: focus moves to the \"Review the details\" heading after the parse. The parsed fields sit in #6 Suggestion panel with the badge \"Suggested: review before saving\"; nothing is persisted until Save prospect (invariant 4). The paste stays above the panel, collapsed (\"Profile text · 368 characters · Show\"), and stays editable when shown. Discard returns to the paste step with the paste kept.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Kfyfz",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "URL only (paste empty, URL filled): Alert/Default with link-2-off and \"We never open links. Paste the profile text to fill the form, or continue and fill it in by hand.\" Continue manually (outline) switches to Enter manually with the URL carried into LinkedIn URL. The URL is never fetched (invariant 2).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "o3JkeW",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Parse failed or empty result: the review form with empty fields, the paste kept, and the line \"Couldn't fill the form from this text. Fill in the details below.\" (proposed, low-risk). A provider error uses component #8 Generation error instead.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "I9pQmG",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Over-limit parsed field (RFC-016): the value is shown unchanged, never truncated. Company 212 characters → aria-invalid, \"Company is 212 characters; the limit is 200. Shorten it to save.\" and #5 counter 212 / 200 (over-limit). Save prospect is disabled until every field is within its limit; it re-enables as soon as Company is 200 or fewer.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "TkVXN",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "The collapsed paste count uses the canonical Lena Ortiz paste (368 characters), not the plan's example figure of 1,482, so the number matches the text.",
+              "textGrowth": "fixed-width"
+            }
+          ]
         }
       ]
     },
