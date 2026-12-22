@@ -13654,6 +13654,166 @@
               "textGrowth": "fixed-width"
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "Sau7k",
+          "x": 0,
+          "y": 18003,
+          "name": "Components/Expandable text",
+          "width": 1280,
+          "fill": "$--background",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 64,
+          "children": [
+            {
+              "type": "text",
+              "id": "xNjWq",
+              "name": "Section Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 24,
+              "fontWeight": "600",
+              "lineHeight": 1.3333,
+              "content": "Expandable text"
+            },
+            {
+              "type": "text",
+              "id": "K0C7QU",
+              "name": "Section Description",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Long saved text on the prospect record (#17). Collapsed to 12 lines (240 px at 14/20) with a Show all button (aria-expanded=\"false\", aria-controls the text); expanded shows the full text with Show less. Text under 12 lines hides the button. Plain text only: no links, no Markdown.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "U3SOrf",
+              "name": "Examples",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tEFiP",
+                  "name": "Expandable text",
+                  "width": 320,
+                  "reusable": true,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "f31Ae",
+                      "name": "Label",
+                      "fill": "$--muted-foreground",
+                      "fontFamily": "$--font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "lineHeight": 1.3333,
+                      "content": "Profile text"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bQdy7",
+                      "name": "Text Clip",
+                      "width": "fill_container",
+                      "height": 240,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y9oFvb",
+                          "name": "Text",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Lena Ortiz, Owner, Northwind Bakery (Leeds). We're a three-person bakery in Leeds baking sourdough and seasonal pastries every morning. Since 2023 we also supply wholesale bread to six independent cafés around Headingley. I handle the ordering, the Instagram and most of the 5 a.m. shifts. Next spring we're launching a rye and spelt range for our wholesale customers.\n\nAbout the bakery: we started as a Saturday market stall in 2019 and moved into a small unit off Otley Road in 2021. Everything is baked on site in a single deck oven, so we plan the week around oven time. Our best sellers are the country sourdough, the cardamom buns and a seasonal fruit galette that changes every few weeks.\n\nWholesale: our café partners order by text the evening before, and we deliver by bike before 8 a.m. We'd like to add two or three more cafés within cycling distance, but only once the new range is settled, because the oven is already close to full on weekdays.\n\nWhat I'm looking for: help planning a short launch campaign for the rye and spelt range, mostly email to our café partners and a few Instagram posts for regulars. I don't have time to write much, so anything that keeps it simple and in our own voice would be welcome. We'd rather sound like a neighbourhood bakery than a brand.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "stP6g",
+                      "type": "ref",
+                      "ref": "OAW8l",
+                      "name": "Toggle Button",
+                      "padding": [
+                        6,
+                        8
+                      ],
+                      "descendants": {
+                        "okjDT": {
+                          "icon": "chevron-down"
+                        },
+                        "lNK27": {
+                          "content": "Show all"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "rbJ8I",
+                  "type": "ref",
+                  "ref": "tEFiP",
+                  "name": "Expandable text — expanded",
+                  "descendants": {
+                    "bQdy7": {
+                      "height": "fit_content"
+                    },
+                    "stP6g/okjDT": {
+                      "icon": "chevron-up"
+                    },
+                    "stP6g/lNK27": {
+                      "content": "Show less"
+                    }
+                  }
+                },
+                {
+                  "id": "F71VzS",
+                  "type": "ref",
+                  "ref": "tEFiP",
+                  "name": "Expandable text — short",
+                  "descendants": {
+                    "f31Ae": {
+                      "content": "Notes"
+                    },
+                    "bQdy7": {
+                      "height": "fit_content"
+                    },
+                    "Y9oFvb": {
+                      "content": "Met at the Leeds indie food fair in October. Prefers email before 9 a.m."
+                    },
+                    "stP6g": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "r8Nbv",
+              "name": "Caption",
+              "width": "fill_container",
+              "fill": "$--muted-foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "lineHeight": 1.3333,
+              "content": "Expandable text (collapsed, Show all) · expanded override: Text Clip height fit_content, Show less + chevron-up · short override: button hidden.",
+              "textGrowth": "fixed-width"
+            }
+          ]
         }
       ]
     },
@@ -26914,6 +27074,2486 @@
               "fontWeight": "normal",
               "lineHeight": 1.4285714285714286,
               "content": "The collapsed paste count uses the canonical Lena Ortiz paste (368 characters), not the plan's example figure of 1,482, so the number matches the text.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "id": "USD6C",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect record — view",
+          "x": 0,
+          "y": 12960,
+          "height": 1177,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "aOCiS",
+              "name": "Record Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "b38v3",
+                  "name": "Record Header",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rH57m",
+                      "name": "Header Identity",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "BUx5h",
+                          "type": "ref",
+                          "ref": "qb8Jy",
+                          "name": "Breadcrumb Prospects",
+                          "descendants": {
+                            "YEwwE": {
+                              "icon": "chevron-left"
+                            },
+                            "zz3aw": {
+                              "content": "Prospects"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "p9Nvw",
+                          "name": "Prospect Name",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Lena Ortiz",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UKR5Z",
+                          "name": "Prospect Meta",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Northwind Bakery · Owner",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u2iXHw",
+                          "name": "Last Activity",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Last activity 2 days ago"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "o1Erl",
+                      "type": "ref",
+                      "ref": "v6YCGy",
+                      "name": "Header Stage Menu",
+                      "descendants": {
+                        "q4zIHw": {
+                          "id": "Nm4it",
+                          "type": "ref",
+                          "ref": "bTdOK",
+                          "name": "Stage Badge"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e6bXSH",
+                  "name": "Record Columns",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VFRtY",
+                      "name": "Main Column",
+                      "width": 760,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bNyTS",
+                          "name": "Section Research brief",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "G790Pa",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Research brief"
+                            },
+                            {
+                              "id": "hhlCq",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Brief Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate research brief"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "un1at",
+                          "name": "Section First-touch draft",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "F7Qd5E",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "First-touch draft"
+                            },
+                            {
+                              "id": "Rzxit",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Draft Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate first-touch draft"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "d4fRdN",
+                          "name": "Section Follow-ups",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "padhc",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Follow-ups"
+                            },
+                            {
+                              "id": "kImFG",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Suggest Follow-up Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "sparkles"
+                                },
+                                "K3MKe": {
+                                  "content": "Suggest follow-up"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Un7Qf",
+                          "name": "Section Activity",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f456HV",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Activity"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "AGOy0",
+                              "name": "Activity List",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "i5zR7J",
+                                  "name": "Activity Item — stage change",
+                                  "width": "fill_container",
+                                  "stroke": "$--border",
+                                  "strokeWidth": {
+                                    "top": 1
+                                  },
+                                  "strokeAlignment": "inner",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "padding": [
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "BWQvF",
+                                      "name": "Activity Text",
+                                      "fill": "$--foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.4285714285714286,
+                                      "content": "Stage changed: New → Contacted"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "AYQwg",
+                                      "name": "Activity Time",
+                                      "fill": "$--muted-foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.3333,
+                                      "content": "20 Dec 2026, 09:14 UTC · 2 days ago"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "iP1rx",
+                      "type": "ref",
+                      "ref": "r63zQ",
+                      "name": "Details Card",
+                      "width": 368,
+                      "descendants": {
+                        "ByKj5": {
+                          "type": "frame",
+                          "id": "J0ZelS",
+                          "name": "Card Header",
+                          "width": "fill_container",
+                          "padding": 24,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "p7njXO",
+                              "name": "Card Title",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Details"
+                            },
+                            {
+                              "id": "yzcHa",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Edit Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "pencil"
+                                },
+                                "K3MKe": {
+                                  "content": "Edit"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "AeD5G": {
+                          "type": "frame",
+                          "id": "UJ5Vp",
+                          "name": "Card Content",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": [
+                            0,
+                            24,
+                            24,
+                            24
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "g8i0P",
+                              "name": "Detail Email",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "otuhx",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "Email"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XngSX",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "lena@northwindbakery.example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "n2yDq",
+                              "name": "Detail Website",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bw1DF",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "Website"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "rXzos",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "https://northwindbakery.example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pCBhC",
+                              "name": "Detail LinkedIn URL",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cxeKt",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "LinkedIn URL"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "SmVjk",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "https://www.linkedin.com/in/lena-ortiz-example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "g8ITel",
+                              "type": "ref",
+                              "ref": "KEjyW",
+                              "name": "Details Separator",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "Z1dwK",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Company details"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Three-person bakery in Leeds baking sourdough and seasonal pastries. Supplies wholesale bread to six independent cafés around Headingley since 2023. Launching a rye and spelt range for wholesale customers next spring."
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "S8txw2",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Notes"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Met at the Leeds indie food fair in October. Prefers email before 9 a.m."
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "HPcPB",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Profile text",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Profile text"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Lena Ortiz, Owner, Northwind Bakery (Leeds). We're a three-person bakery in Leeds baking sourdough and seasonal pastries every morning. Since 2023 we also supply wholesale bread to six independent cafés around Headingley. I handle the ordering, the Instagram and most of the 5 a.m. shifts. Next spring we're launching a rye and spelt range for our wholesale customers.\n\nAbout the bakery: we started as a Saturday market stall in 2019 and moved into a small unit off Otley Road in 2021. Everything is baked on site in a single deck oven, so we plan the week around oven time. Our best sellers are the country sourdough, the cardamom buns and a seasonal fruit galette that changes every few weeks.\n\nWholesale: our café partners order by text the evening before, and we deliver by bike before 8 a.m. We'd like to add two or three more cafés within cycling distance, but only once the new range is settled, because the oven is already close to full on weekdays.\n\nWhat I'm looking for: help planning a short launch campaign for the rye and spelt range, mostly email to our café partners and a few Instagram posts for regulars. I don't have time to write much, so anything that keeps it simple and in our own voice would be welcome. We'd rather sound like a neighbourhood bakery than a brand."
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "r28MPT": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "RAZEQ",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect record — edit mode",
+          "x": 1360,
+          "y": 12960,
+          "height": 1930,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "yk8fg",
+              "name": "Record Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zPu4T",
+                  "name": "Record Header",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jt9Uu",
+                      "name": "Header Identity",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "QM8Oc",
+                          "type": "ref",
+                          "ref": "qb8Jy",
+                          "name": "Breadcrumb Prospects",
+                          "descendants": {
+                            "YEwwE": {
+                              "icon": "chevron-left"
+                            },
+                            "zz3aw": {
+                              "content": "Prospects"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qgzhs",
+                          "name": "Prospect Name",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Lena Ortiz",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "eeekY",
+                          "name": "Prospect Meta",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Northwind Bakery · Owner",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hq9x7",
+                          "name": "Last Activity",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Last activity 2 days ago"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "poMFq",
+                      "type": "ref",
+                      "ref": "v6YCGy",
+                      "name": "Header Stage Menu",
+                      "descendants": {
+                        "q4zIHw": {
+                          "id": "E9CQAy",
+                          "type": "ref",
+                          "ref": "bTdOK",
+                          "name": "Stage Badge"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x6nemR",
+                  "name": "Record Columns",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fuBVt",
+                      "name": "Main Column",
+                      "width": 760,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "iP5wm",
+                          "name": "Section Research brief",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "keMvq",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Research brief"
+                            },
+                            {
+                              "id": "RbaOk",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Brief Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate research brief"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ogh29",
+                          "name": "Section First-touch draft",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "afjHs",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "First-touch draft"
+                            },
+                            {
+                              "id": "tEs1F",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Draft Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate first-touch draft"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LUKHD",
+                          "name": "Section Follow-ups",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kck59",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Follow-ups"
+                            },
+                            {
+                              "id": "QfxKt",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Suggest Follow-up Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "sparkles"
+                                },
+                                "K3MKe": {
+                                  "content": "Suggest follow-up"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nKkH1",
+                          "name": "Section Activity",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NcSzX",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Activity"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xci03",
+                              "name": "Activity List",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "o6MKL",
+                                  "name": "Activity Item — stage change",
+                                  "width": "fill_container",
+                                  "stroke": "$--border",
+                                  "strokeWidth": {
+                                    "top": 1
+                                  },
+                                  "strokeAlignment": "inner",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "padding": [
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "fBDwk",
+                                      "name": "Activity Text",
+                                      "fill": "$--foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.4285714285714286,
+                                      "content": "Stage changed: New → Contacted"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ZdPSc",
+                                      "name": "Activity Time",
+                                      "fill": "$--muted-foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.3333,
+                                      "content": "20 Dec 2026, 09:14 UTC · 2 days ago"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "lxonp",
+                      "type": "ref",
+                      "ref": "r63zQ",
+                      "name": "Details Card",
+                      "width": 368,
+                      "descendants": {
+                        "ByKj5": {
+                          "type": "frame",
+                          "id": "N0S0Nu",
+                          "name": "Card Header",
+                          "width": "fill_container",
+                          "padding": 24,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f7lici",
+                              "name": "Card Title",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Edit details"
+                            }
+                          ]
+                        },
+                        "AeD5G": {
+                          "type": "frame",
+                          "id": "ldN35",
+                          "name": "Card Content",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": [
+                            0,
+                            24,
+                            24,
+                            24
+                          ],
+                          "children": [
+                            {
+                              "id": "jCuZg",
+                              "type": "ref",
+                              "ref": "fFjhD",
+                              "name": "Field Name",
+                              "width": "fill_container",
+                              "descendants": {
+                                "gSnOj": {
+                                  "content": "Name (required)"
+                                },
+                                "fqboC": {
+                                  "clip": true
+                                },
+                                "IN2EB": {
+                                  "content": "Lena Ortiz"
+                                },
+                                "EzhUc": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "ozCVH",
+                              "type": "ref",
+                              "ref": "fFjhD",
+                              "name": "Field Company",
+                              "width": "fill_container",
+                              "descendants": {
+                                "gSnOj": {
+                                  "content": "Company"
+                                },
+                                "fqboC": {
+                                  "clip": true
+                                },
+                                "IN2EB": {
+                                  "content": "Northwind Bakery"
+                                },
+                                "EzhUc": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "jTaCX",
+                              "type": "ref",
+                              "ref": "fFjhD",
+                              "name": "Field Role",
+                              "width": "fill_container",
+                              "descendants": {
+                                "gSnOj": {
+                                  "content": "Role"
+                                },
+                                "fqboC": {
+                                  "clip": true
+                                },
+                                "IN2EB": {
+                                  "content": "Owner"
+                                },
+                                "EzhUc": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "M8kRk",
+                              "type": "ref",
+                              "ref": "fFjhD",
+                              "name": "Field Email",
+                              "width": "fill_container",
+                              "descendants": {
+                                "gSnOj": {
+                                  "content": "Email"
+                                },
+                                "fqboC": {
+                                  "clip": true
+                                },
+                                "IN2EB": {
+                                  "content": "lena@northwindbakery.example"
+                                },
+                                "EzhUc": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "wpbXE",
+                              "type": "ref",
+                              "ref": "fFjhD",
+                              "name": "Field Website",
+                              "width": "fill_container",
+                              "descendants": {
+                                "gSnOj": {
+                                  "content": "Website"
+                                },
+                                "fqboC": {
+                                  "clip": true
+                                },
+                                "IN2EB": {
+                                  "content": "https://northwindbakery.example"
+                                },
+                                "EzhUc": {
+                                  "content": "Stored only. We never open links."
+                                }
+                              }
+                            },
+                            {
+                              "id": "B1rLLL",
+                              "type": "ref",
+                              "ref": "fFjhD",
+                              "name": "Field LinkedIn URL",
+                              "width": "fill_container",
+                              "descendants": {
+                                "gSnOj": {
+                                  "content": "LinkedIn URL"
+                                },
+                                "fqboC": {
+                                  "clip": true
+                                },
+                                "IN2EB": {
+                                  "content": "https://www.linkedin.com/in/lena-ortiz-example"
+                                },
+                                "EzhUc": {
+                                  "content": "Stored only. We never open links."
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vbCKl",
+                              "name": "Group Company details",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "id": "ePMld",
+                                  "type": "ref",
+                                  "ref": "cT4y6",
+                                  "name": "Paste Notice",
+                                  "width": "fill_container"
+                                },
+                                {
+                                  "id": "R6my8B",
+                                  "type": "ref",
+                                  "ref": "smvjs",
+                                  "name": "Field Company details",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "NjOmV": {
+                                      "content": "Company details"
+                                    },
+                                    "m237A": {
+                                      "clip": true,
+                                      "height": 144
+                                    },
+                                    "DQvmh": {
+                                      "content": "Three-person bakery in Leeds baking sourdough and seasonal pastries. Supplies wholesale bread to six independent cafés around Headingley since 2023. Launching a rye and spelt range for wholesale customers next spring."
+                                    },
+                                    "wqZQA": {
+                                      "type": "frame",
+                                      "id": "jzPC4",
+                                      "name": "Footer Spacer",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    "s799Y": {
+                                      "type": "frame",
+                                      "id": "VTAsK",
+                                      "name": "Counter Slot",
+                                      "layout": "vertical",
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "id": "qPhIo",
+                                          "type": "ref",
+                                          "ref": "KaCcc",
+                                          "name": "Counter",
+                                          "descendants": {
+                                            "xEwQo": {
+                                              "content": "217 / 10,000"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "OsRz3",
+                              "name": "Group Notes",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "id": "C2nPb",
+                                  "type": "ref",
+                                  "ref": "cT4y6",
+                                  "name": "Paste Notice",
+                                  "width": "fill_container"
+                                },
+                                {
+                                  "id": "MFy5K",
+                                  "type": "ref",
+                                  "ref": "smvjs",
+                                  "name": "Field Notes",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "NjOmV": {
+                                      "content": "Notes"
+                                    },
+                                    "m237A": {
+                                      "clip": true
+                                    },
+                                    "DQvmh": {
+                                      "content": "Met at the Leeds indie food fair in October. Prefers email before 9 a.m."
+                                    },
+                                    "wqZQA": {
+                                      "type": "frame",
+                                      "id": "ydNUR",
+                                      "name": "Footer Spacer",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    "s799Y": {
+                                      "type": "frame",
+                                      "id": "mM5nv",
+                                      "name": "Counter Slot",
+                                      "layout": "vertical",
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "id": "ThmXP",
+                                          "type": "ref",
+                                          "ref": "KaCcc",
+                                          "name": "Counter",
+                                          "descendants": {
+                                            "xEwQo": {
+                                              "content": "72 / 10,000"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bUxze",
+                              "name": "Group Profile text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "id": "crvfb",
+                                  "type": "ref",
+                                  "ref": "cT4y6",
+                                  "name": "Paste Notice",
+                                  "width": "fill_container"
+                                },
+                                {
+                                  "id": "hD9z2",
+                                  "type": "ref",
+                                  "ref": "smvjs",
+                                  "name": "Field Profile text",
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "NjOmV": {
+                                      "content": "Profile text"
+                                    },
+                                    "m237A": {
+                                      "height": 240,
+                                      "clip": true
+                                    },
+                                    "DQvmh": {
+                                      "content": "Lena Ortiz, Owner, Northwind Bakery (Leeds). We're a three-person bakery in Leeds baking sourdough and seasonal pastries every morning. Since 2023 we also supply wholesale bread to six independent cafés around Headingley. I handle the ordering, the Instagram and most of the 5 a.m. shifts. Next spring we're launching a rye and spelt range for our wholesale customers.\n\nAbout the bakery: we started as a Saturday market stall in 2019 and moved into a small unit off Otley Road in 2021. Everything is baked on site in a single deck oven, so we plan the week around oven time. Our best sellers are the country sourdough, the cardamom buns and a seasonal fruit galette that changes every few weeks.\n\nWholesale: our café partners order by text the evening before, and we deliver by bike before 8 a.m. We'd like to add two or three more cafés within cycling distance, but only once the new range is settled, because the oven is already close to full on weekdays.\n\nWhat I'm looking for: help planning a short launch campaign for the rye and spelt range, mostly email to our café partners and a few Instagram posts for regulars. I don't have time to write much, so anything that keeps it simple and in our own voice would be welcome. We'd rather sound like a neighbourhood bakery than a brand."
+                                    },
+                                    "wqZQA": {
+                                      "type": "frame",
+                                      "id": "PEUoO",
+                                      "name": "Footer Spacer",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    "s799Y": {
+                                      "type": "frame",
+                                      "id": "S7oTR",
+                                      "name": "Counter Slot",
+                                      "layout": "vertical",
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "id": "e3ebjd",
+                                          "type": "ref",
+                                          "ref": "KaCcc",
+                                          "name": "Counter",
+                                          "descendants": {
+                                            "xEwQo": {
+                                              "content": "1,286 / 20,000"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        "r28MPT": {
+                          "type": "frame",
+                          "id": "VBvRK",
+                          "name": "Card Footer",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24,
+                            24,
+                            24
+                          ],
+                          "justifyContent": "end",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "k0NAP7",
+                              "type": "ref",
+                              "ref": "OAW8l",
+                              "name": "Cancel Button",
+                              "descendants": {
+                                "okjDT": {
+                                  "enabled": false
+                                },
+                                "lNK27": {
+                                  "content": "Cancel"
+                                }
+                              }
+                            },
+                            {
+                              "id": "lFeZI",
+                              "type": "ref",
+                              "ref": "S7AEs",
+                              "name": "Save Button",
+                              "descendants": {
+                                "zjkJi": {
+                                  "icon": "check"
+                                },
+                                "qt3YF": {
+                                  "content": "Save"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "cZfDx",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect record — long name",
+          "x": 2720,
+          "y": 12960,
+          "height": 930,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "UFkn4",
+              "name": "Record Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VRHhx",
+                  "name": "Record Header",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mI44F",
+                      "name": "Header Identity",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "CGbCK",
+                          "type": "ref",
+                          "ref": "qb8Jy",
+                          "name": "Breadcrumb Prospects",
+                          "descendants": {
+                            "YEwwE": {
+                              "icon": "chevron-left"
+                            },
+                            "zz3aw": {
+                              "content": "Prospects"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "m4Lhu",
+                          "name": "Prospect Name",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Marcus Hale",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KJXNM",
+                          "name": "Prospect Meta",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Hale & Finch Dental Practice and Orthodontic Studio for Family, Cosmetic and Emergency Dentistry serving Harrogate, Knaresborough, Ripon, Wetherby and the surrounding villages of North Yorkshire (UK). · Practice manager",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B4VwF",
+                          "name": "Last Activity",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Last activity 6 days ago"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "Jqly0",
+                      "type": "ref",
+                      "ref": "v6YCGy",
+                      "name": "Header Stage Menu",
+                      "descendants": {
+                        "q4zIHw": {
+                          "id": "S07Ab",
+                          "type": "ref",
+                          "ref": "zSh0u",
+                          "name": "Stage Badge"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "S5rLb",
+                  "name": "Record Columns",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k7yww9",
+                      "name": "Main Column",
+                      "width": 760,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Y1ytP",
+                          "name": "Section Research brief",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VIFRi",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Research brief"
+                            },
+                            {
+                              "id": "Bd8a0",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Brief Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate research brief"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "e6KC2z",
+                          "name": "Section First-touch draft",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Bp3I3",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "First-touch draft"
+                            },
+                            {
+                              "id": "ds2nk",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Draft Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate first-touch draft"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EUkoA",
+                          "name": "Section Follow-ups",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Y1czc",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Follow-ups"
+                            },
+                            {
+                              "id": "utiF0",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Suggest Follow-up Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "sparkles"
+                                },
+                                "K3MKe": {
+                                  "content": "Suggest follow-up"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X3cj7",
+                          "name": "Section Activity",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lOdOm",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Activity"
+                            },
+                            {
+                              "type": "text",
+                              "id": "de7iZ",
+                              "name": "Activity Empty",
+                              "fill": "$--muted-foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.4285714285714286,
+                              "content": "No activity yet."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "J57MI",
+                      "type": "ref",
+                      "ref": "r63zQ",
+                      "name": "Details Card",
+                      "width": 368,
+                      "descendants": {
+                        "ByKj5": {
+                          "type": "frame",
+                          "id": "YBGXf",
+                          "name": "Card Header",
+                          "width": "fill_container",
+                          "padding": 24,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gxPIA",
+                              "name": "Card Title",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Details"
+                            },
+                            {
+                              "id": "h6N1j",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Edit Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "pencil"
+                                },
+                                "K3MKe": {
+                                  "content": "Edit"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "AeD5G": {
+                          "type": "frame",
+                          "id": "MFFh1",
+                          "name": "Card Content",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": [
+                            0,
+                            24,
+                            24,
+                            24
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "NBc7r",
+                              "name": "Detail Email",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "VXhC5",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "Email"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "SRRFE",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "marcus.hale@halefinch.example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "k5INXQ",
+                              "name": "Detail Website",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FaMkQ",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "Website"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "vrEF4",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "https://halefinch.example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "DjVrd",
+                              "name": "Detail LinkedIn URL",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "G2pmk",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "LinkedIn URL"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZYBZs",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "https://www.linkedin.com/in/marcus-hale-example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "AHVEs",
+                              "type": "ref",
+                              "ref": "KEjyW",
+                              "name": "Details Separator",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "A9XK4N",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Company details"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Hale & Finch Dental is a two-dentist practice in Harrogate. They are adding Saturday appointments in the new year."
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "yZmUc",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Notes"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Not added",
+                                  "fill": "$--muted-foreground"
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "s0890T",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Profile text",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Profile text"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Not added",
+                                  "fill": "$--muted-foreground"
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "r28MPT": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "MWPsp",
+          "type": "ref",
+          "ref": "BG7JK",
+          "name": "Screen/Prospect record — expanded text",
+          "x": 0,
+          "y": 14970,
+          "height": 1617,
+          "placeholder": false,
+          "descendants": {
+            "nkwpS": {
+              "type": "frame",
+              "id": "BmSs4",
+              "name": "Record Page",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iuhTM",
+                  "name": "Record Header",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bN20K",
+                      "name": "Header Identity",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "ngWDe",
+                          "type": "ref",
+                          "ref": "qb8Jy",
+                          "name": "Breadcrumb Prospects",
+                          "descendants": {
+                            "YEwwE": {
+                              "icon": "chevron-left"
+                            },
+                            "zz3aw": {
+                              "content": "Prospects"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "y8wMT",
+                          "name": "Prospect Name",
+                          "width": "fill_container",
+                          "fill": "$--foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Lena Ortiz",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yr6dV",
+                          "name": "Prospect Meta",
+                          "width": "fill_container",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.5,
+                          "content": "Northwind Bakery · Owner",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tD9NQ",
+                          "name": "Last Activity",
+                          "fill": "$--muted-foreground",
+                          "fontFamily": "$--font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.4285714285714286,
+                          "content": "Last activity 2 days ago"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "RUBel",
+                      "type": "ref",
+                      "ref": "v6YCGy",
+                      "name": "Header Stage Menu",
+                      "descendants": {
+                        "q4zIHw": {
+                          "id": "V5dJK",
+                          "type": "ref",
+                          "ref": "bTdOK",
+                          "name": "Stage Badge"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gpLAc",
+                  "name": "Record Columns",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cvVmr",
+                      "name": "Main Column",
+                      "width": 760,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hTJAm",
+                          "name": "Section Research brief",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nXQIA",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Research brief"
+                            },
+                            {
+                              "id": "jwtbT",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Brief Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate research brief"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wwrwH",
+                          "name": "Section First-touch draft",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FFyCK",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "First-touch draft"
+                            },
+                            {
+                              "id": "HYlcY",
+                              "type": "ref",
+                              "ref": "ogC9Z",
+                              "name": "Draft Generation Button",
+                              "descendants": {
+                                "BqkrO/qt3YF": {
+                                  "content": "Generate first-touch draft"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FU67B",
+                          "name": "Section Follow-ups",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wJRI1",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Follow-ups"
+                            },
+                            {
+                              "id": "U6TtNi",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Suggest Follow-up Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "sparkles"
+                                },
+                                "K3MKe": {
+                                  "content": "Suggest follow-up"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Ec8rq",
+                          "name": "Section Activity",
+                          "width": "fill_container",
+                          "stroke": "$--border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$--background",
+                          "cornerRadius": "$--radius-lg",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 24,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t3Jcin",
+                              "name": "Section Heading",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Activity"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gxta0",
+                              "name": "Activity List",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ji8Mt",
+                                  "name": "Activity Item — stage change",
+                                  "width": "fill_container",
+                                  "stroke": "$--border",
+                                  "strokeWidth": {
+                                    "top": 1
+                                  },
+                                  "strokeAlignment": "inner",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "padding": [
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "x0JecU",
+                                      "name": "Activity Text",
+                                      "fill": "$--foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 14,
+                                      "fontWeight": "500",
+                                      "lineHeight": 1.4285714285714286,
+                                      "content": "Stage changed: New → Contacted"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "cCjlH",
+                                      "name": "Activity Time",
+                                      "fill": "$--muted-foreground",
+                                      "fontFamily": "$--font-sans",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1.3333,
+                                      "content": "20 Dec 2026, 09:14 UTC · 2 days ago"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "Xojrs",
+                      "type": "ref",
+                      "ref": "r63zQ",
+                      "name": "Details Card",
+                      "width": 368,
+                      "descendants": {
+                        "ByKj5": {
+                          "type": "frame",
+                          "id": "wXtAG",
+                          "name": "Card Header",
+                          "width": "fill_container",
+                          "padding": 24,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MK3ML",
+                              "name": "Card Title",
+                              "fill": "$--foreground",
+                              "fontFamily": "$--font-sans",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.5556,
+                              "content": "Details"
+                            },
+                            {
+                              "id": "soi2g",
+                              "type": "ref",
+                              "ref": "LrJ64",
+                              "name": "Edit Button",
+                              "descendants": {
+                                "UYdHH": {
+                                  "icon": "pencil"
+                                },
+                                "K3MKe": {
+                                  "content": "Edit"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "AeD5G": {
+                          "type": "frame",
+                          "id": "qmW2T",
+                          "name": "Card Content",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": [
+                            0,
+                            24,
+                            24,
+                            24
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "qC3Gl",
+                              "name": "Detail Email",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nEa8z",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "Email"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZRE8g",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "lena@northwindbakery.example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MaLqn",
+                              "name": "Detail Website",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "luTh0",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "Website"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "kG3Hf",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "https://northwindbakery.example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "uKZDj",
+                              "name": "Detail LinkedIn URL",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "EcN4w",
+                                  "name": "Detail Label",
+                                  "fill": "$--muted-foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.3333,
+                                  "content": "LinkedIn URL"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "UV9mA",
+                                  "name": "Detail Value",
+                                  "width": "fill_container",
+                                  "fill": "$--foreground",
+                                  "fontFamily": "$--font-sans",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.4285714285714286,
+                                  "content": "https://www.linkedin.com/in/lena-ortiz-example",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "RDAUa",
+                              "type": "ref",
+                              "ref": "KEjyW",
+                              "name": "Details Separator",
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "EEZ26",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Company details",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Company details"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Three-person bakery in Leeds baking sourdough and seasonal pastries. Supplies wholesale bread to six independent cafés around Headingley since 2023. Launching a rye and spelt range for wholesale customers next spring."
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "zGPpT",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Notes",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Notes"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Met at the Leeds indie food fair in October. Prefers email before 9 a.m."
+                                },
+                                "stP6g": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "nhuNw",
+                              "type": "ref",
+                              "ref": "tEFiP",
+                              "name": "Expandable Profile text",
+                              "width": "fill_container",
+                              "descendants": {
+                                "f31Ae": {
+                                  "content": "Profile text"
+                                },
+                                "bQdy7": {
+                                  "height": "fit_content"
+                                },
+                                "Y9oFvb": {
+                                  "content": "Lena Ortiz, Owner, Northwind Bakery (Leeds). We're a three-person bakery in Leeds baking sourdough and seasonal pastries every morning. Since 2023 we also supply wholesale bread to six independent cafés around Headingley. I handle the ordering, the Instagram and most of the 5 a.m. shifts. Next spring we're launching a rye and spelt range for our wholesale customers.\n\nAbout the bakery: we started as a Saturday market stall in 2019 and moved into a small unit off Otley Road in 2021. Everything is baked on site in a single deck oven, so we plan the week around oven time. Our best sellers are the country sourdough, the cardamom buns and a seasonal fruit galette that changes every few weeks.\n\nWholesale: our café partners order by text the evening before, and we deliver by bike before 8 a.m. We'd like to add two or three more cafés within cycling distance, but only once the new range is settled, because the oven is already close to full on weekdays.\n\nWhat I'm looking for: help planning a short launch campaign for the rye and spelt range, mostly email to our café partners and a few Instagram posts for regulars. I don't have time to write much, so anything that keeps it simple and in our own voice would be welcome. We'd rather sound like a neighbourhood bakery than a brand."
+                                },
+                                "stP6g/okjDT": {
+                                  "icon": "chevron-up"
+                                },
+                                "stP6g/lNK27": {
+                                  "content": "Show less"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "r28MPT": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "aMmLS",
+          "x": 1360,
+          "y": 14970,
+          "name": "Notes — Prospect record",
+          "width": 1280,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-lg",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "T50JO",
+              "name": "Notes Title",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 1.4285714285714286,
+              "content": "Notes — Prospect record"
+            },
+            {
+              "type": "text",
+              "id": "J9drF",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Loading uses #11 Skeleton/Record; save error uses #8 Save error with edits kept; Saved toast uses #11. At 360 px: a single column with the header, then Details (collapsed card), then the main sections in the same order; the stage menu is full width.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "MLcrV",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Not found: uses component #11 Not found.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "nZiOy",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Header: breadcrumb link \"Prospects\" back to the list (keeps the list's ?q / ?stage / ?view), name as h1, \"Company · Role\", #4 Stage menu (\"Change stage for Lena Ortiz\"). \"Last activity …\" is raised only by saves, logged activities and stage changes, never by field edits (FR-L6 / F48).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "z1yJP5",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Long name (Review Focus 1): a 200-character company wraps in the header under the name; the stage menu stays top-right at its own width (shrink-0) and never moves or overlaps.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "zuhbF",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Main column (760), in RFC order; each idle section is replaced in place by its Plan 4 panel: Research brief → #19 Research brief panel (and #20 brief editor / saved brief); First-touch draft → #21 First-touch draft panel (and #22 draft editor / saved first-touch); Follow-ups → #23 follow-up panel and saved follow-ups; Activity → #24 log activity form and activity list (\"No activity yet.\" is its empty line).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "w9Zgq",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Details card (368): Email, Website and LinkedIn URL are plain text, not links: stored only, never fetched (invariant 2). Company details, Notes and Profile text use the Expandable text component: collapsed to 12 lines with Show all (aria-expanded=\"false\"), expanded with Show less; text under 12 lines shows no button. Empty values read \"Not added\".",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "yHg9C",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Review Focus 5: a paste up to 20,000 characters collapses to 12 lines in the same way; the frames show a 1,286-character synthetic profile so the expanded state stays readable.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "e1pUwr",
+              "name": "Notes Body",
+              "width": "fill_container",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "lineHeight": 1.4285714285714286,
+              "content": "Edit mode: the Details card becomes the Task 2 field set plus Profile text (#5 counter / 20,000, paste notice), with Cancel (ghost) and Save. Focus moves to Name on entering edit mode and back to Edit on Save or Cancel. Textareas scroll inside their box; nothing is truncated.",
               "textGrowth": "fixed-width"
             }
           ]
